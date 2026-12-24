@@ -652,6 +652,39 @@
    "x": "巴黎天文台（法語：Observatoire de Paris，法語發音：[ɔbsɛʁvatwaʁ də paʁi]）是巴黎文理大學的一個研究機構，是法國最重要的天文台，也是世界上最大的天文中心之一。 它的歷史建築位於巴黎市中心塞納河左岸，但大多數員工在巴黎西南郊區默東的衛星園區工作。 巴黎天文台成立於1667年。"
   },
   {
+   "n": "瑪摩丹莫內美術館",
+   "d": "收藏《印象·日出》。",
+   "town": "法國/巴黎",
+   "rank": 60,
+   "lng": 2.2673,
+   "lat": 48.8593,
+   "wiki": "瑪摩丹美術館",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Mus%C3%A9e_Marmottan_Monet%2C_Paris%2C_from_street.jpg/500px-Mus%C3%A9e_Marmottan_Monet%2C_Paris%2C_from_street.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "瑪摩丹美術館（Musée Marmottan Monet）位於法國巴黎十六區，館藏逾3百件印象派和後印象派作品，還有丹尼爾·威爾頓斯坦收藏的泥金裝飾手抄本、拿破崙時代的藝術品、家具以及義大利和佛蘭芒的繪畫。"
+  },
+  {
+   "n": "雅克馬爾-安德烈博物館",
+   "d": "十九世紀豪宅中的私人收藏。",
+   "town": "法國/巴黎",
+   "rank": 61,
+   "lng": 2.3105,
+   "lat": 48.8754,
+   "wiki": "雅克馬爾-安德烈博物館",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Mus%C3%A9e_Jacquemart_Andr%C3%A9_2007_-_Recoura.jpg/500px-Mus%C3%A9e_Jacquemart_Andr%C3%A9_2007_-_Recoura.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "雅克馬爾-安德烈博物館（法語：Musée Jacquemart-André）是位於法國巴黎第8區的一座博物館。該博物館曾是愛德華·弗朗索瓦·安德烈（Édouard François André）和內莉·雅克馬爾（Nélie Jacquemart）的住宅，藏品也主要來自這兩個人收藏的畫作。"
+  },
+  {
+   "n": "皮諾收藏館",
+   "d": "安藤忠雄改造的舊商業交易所。",
+   "town": "法國/巴黎",
+   "rank": 62,
+   "lng": 2.3428,
+   "lat": 48.8627,
+   "wiki": "巴黎商業交易所",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Bourse_Commerce_-_Paris_I_%28FR75%29_-_2021-06-05_-_1.jpg/500px-Bourse_Commerce_-_Paris_I_%28FR75%29_-_2021-06-05_-_1.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "巴黎商業交易所（法語：Bourse de commerce de Paris）是一座位於法國巴黎第一區的一座公共建築，該建築最初用作談判糧食和其他商品貿易的場所，在20世紀後期被巴黎商會用來為企業提供服務。該建築現被列為歷史古蹟。 自2021年以來，該建築一直是皮諾收藏在巴黎的展覽場地。並以巴黎商業交易所─皮諾私人美術館之名開幕。"
+  },
+  {
    "n": "凡爾賽宮",
    "d": "路易十四的宮殿，鏡廳與花園最有名。",
    "town": "法國/凡爾賽",
@@ -683,6 +716,26 @@
    "wiki": "小特里亚农宫",
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Petit_Trianon%2C_fa%C3%A7ades_sud_et_ouest_-_DSC_0284.jpg/500px-Petit_Trianon%2C_fa%C3%A7ades_sud_et_ouest_-_DSC_0284.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "x": "小特里亞農宮（法語：Petit Trianon，法語發音：[pəti tʁijanɔ̃]）是一個小城堡，位法國凡爾賽凡爾賽宮的庭院。是由安熱-雅克·加布里埃爾設計，18世紀洛可可風格、新古典主義風格，系路易十五為他的長期情婦龐巴度夫人，而下令於1762年到1768年修建。"
+  },
+  {
+   "n": "凡爾賽花園",
+   "d": "勒諾特設計的法式庭園與噴泉。",
+   "town": "法國/凡爾賽",
+   "rank": 3,
+   "lng": 2.1083,
+   "lat": 48.8081,
+   "wiki": "凡尔赛花园",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Chateau-de-versailles-Rotonde.jpg/500px-Chateau-de-versailles-Rotonde.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "凡爾賽花園（法語：Jardins du château de Versailles）曾經是凡爾賽皇家領地的一部分，位於凡爾賽宮以西，面積800公頃，為經典的法國園林，園內是精心修剪整齊的草坪，花壇，雕塑噴泉。其周圍是林地，以及凡爾賽市區。"
+  },
+  {
+   "n": "王后農莊",
+   "d": "瑪麗·安東妮的田園小村。",
+   "town": "法國/凡爾賽",
+   "rank": 4,
+   "lng": 2.1129,
+   "lat": 48.8187,
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Hameau_de_la_Reine%2C_Versailles%2C_France.jpg/500px-Hameau_de_la_Reine%2C_Versailles%2C_France.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
    "n": "英國人散步大道",
@@ -762,6 +815,28 @@
    "wiki": "埃兹",
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Mediterranean_coast_-_Eze%2C_France_-_panoramio.jpg/500px-Mediterranean_coast_-_Eze%2C_France_-_panoramio.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "x": "埃茲（法語：Èze，法語發音：[ɛz]），法國東南部城市，普羅旺斯-阿爾卑斯-蔚藍海岸大區濱海阿爾卑斯省的一個市鎮，隸屬於尼斯區，其市鎮面積為9.47平方公里，2025年1月1日時人口數量為2,164人，在法國城市中排名第5,012位。"
+  },
+  {
+   "n": "艾弗西別墅",
+   "d": "粉紅色宅邸與九座主題花園。",
+   "town": "法國/尼斯",
+   "rank": 8,
+   "lng": 7.3285,
+   "lat": 43.6967,
+   "wiki": "罗斯柴尔德花园别墅",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Villa_Ephrussi_de_Rothschild_BW_2011-06-10_11-42-29a.jpg/500px-Villa_Ephrussi_de_Rothschild_BW_2011-06-10_11-42-29a.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "羅斯柴爾德花園別墅（Villa Ephrussi de Rothschild），是一座玫瑰色的海濱別墅，位於法國南部蔚藍海岸濱海阿爾卑斯省的聖讓卡普費拉，俯瞰地中海的地峽。 這座別墅是由法國建築師阿龍·彌賽亞設計，由銀行家的妻子貝亞特麗斯·羅斯柴爾德男爵夫人建於1905年到1912年。"
+  },
+  {
+   "n": "濱海自由城",
+   "d": "彩色屋舍環繞的深水海灣。",
+   "town": "法國/尼斯",
+   "rank": 9,
+   "lng": 7.3125,
+   "lat": 43.705,
+   "wiki": "滨海自由城",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Villefranche-sur-Mer.jpg/500px-Villefranche-sur-Mer.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "濱海自由城（法語：Villefranche-sur-Mer，法語發音：[vilfʁɑ̃ʃ syʁ mɛʁ]；奧克語：Vilafranca de Mar；義大利語：Villafranca Marittima）是法國普羅旺斯-阿爾卑斯-蔚藍海岸大區濱海阿爾卑斯省的一個市鎮，位於蔚藍海岸，摩納哥公國西南部，法義邊境以西。"
   },
   {
    "n": "富維耶聖母院",
@@ -1226,6 +1301,28 @@
    "x": "聖托菲姆教堂（法語：Saint-Trophime d'Arles）是法國南部普羅旺斯地區阿爾勒城內的一座羅曼式教堂，其帶有古羅馬遺風的西立面為普羅旺斯羅曼建築藝術的代表作之一，教堂南側的迴廊同它一起見證了阿爾勒這座曾經浸潤在古羅馬文明中的古城融入西歐中世紀文化的進程，並以此於1981年連同城中的競技場、古劇場等古羅馬遺蹟一起被列入聯合國教…"
   },
   {
+   "n": "阿利斯康",
+   "d": "梵谷與高更畫過的羅馬墓園。",
+   "town": "法國/亞爾",
+   "rank": 3,
+   "lng": 4.6369,
+   "lat": 43.6714,
+   "wiki": "阿利斯康",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Alyscamps_road.jpg/500px-Alyscamps_road.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "阿利斯康（Alyscamps）是一個大古羅馬墓地，位於法國普羅旺斯-阿爾卑斯-藍色海岸大區隆河河口省亞爾舊城牆外。這是古代世界最著名的墓地之一。這個名字為普羅旺斯方言，源自於拉丁語Elisii Campi（意為「至福樂土」，法語「Champs-Élysées」 (香榭麗舍) 亦源於此）。"
+  },
+  {
+   "n": "卡馬格",
+   "d": "白馬、火鶴與鹽田的濕地。",
+   "town": "法國/亞爾",
+   "rank": 4,
+   "lng": 4.5,
+   "lat": 43.5333,
+   "wiki": "卡马格",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Camargue_map.png/500px-Camargue_map.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "卡馬格（法語：Camargue，法語發音：[kamaʁɡ]；奧克語：Camarga）是一個位於法國南部亞爾附近的傳統地區，地處隆河注入地中海處的三角洲地帶，也是法國少見的種植水稻的地區。在行政區劃上，卡馬爾格的大部分地區屬亞爾管轄，因此亞爾成為法國面積最大的市。"
+  },
+  {
    "n": "節慶宮",
    "d": "坎城影展的主會場。",
    "town": "法國/坎城",
@@ -1337,6 +1434,17 @@
    "wiki": "勒布雷旺山",
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Br%C3%A9vent_Depuis_Chamonix_19082008.jpg/500px-Br%C3%A9vent_Depuis_Chamonix_19082008.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "x": "勒布雷旺山（法語：Le Brévent），是法國的山峰，位於該國東南部，由上薩瓦省負責管轄，屬於魯日峰的一部分，海拔高度2,525米，每年平均降雨量1,567毫米。"
+  },
+  {
+   "n": "勃朗峰電車",
+   "d": "法國最高的齒軌鐵道。",
+   "town": "法國/霞慕尼",
+   "rank": 4,
+   "lng": 6.7111,
+   "lat": 45.898,
+   "wiki": "勃朗峰登山列車",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Tramway_Mont-Blanc.jpg/500px-Tramway_Mont-Blanc.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "勃朗峰登山列車（法語：Mont Blanc Tramway） 是位於法國上薩瓦省的一個前往法國最高峰勃朗峰的登山列車，也是法國非常受歡迎的觀光景點之一。自車窗可以看到勃朗峰的風景。勃朗峰登山列車也是法國高度最高的鐵路交通系統。勃朗峰登山列車在1914年全線通車。"
   },
   {
    "n": "卡比托利歐廣場",
@@ -1455,6 +1563,15 @@
    "x": "聖勒彌爵聖殿 (法語：Basilique Saint-Remi)是一座中世紀修道院教堂、羅馬天主教宗座聖殿，位於法國馬恩省漢斯 該堂創建於11世紀，原址是聖勒彌爵安葬的小堂。 它是法國北部最大的羅馬式教堂。 該建築自1840年列為法國歷史遺蹟，1991年列為世界遺產漢斯主教座堂、聖勒彌爵隱修院和塔烏宮的一部分。"
   },
   {
+   "n": "藤田嗣治禮拜堂",
+   "d": "畫家晚年繪製的濕壁畫。",
+   "town": "法國/漢斯",
+   "rank": 3,
+   "lng": 4.0381,
+   "lat": 49.2642,
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Chapelle_FOujita_2025_1566509.jpg/500px-Chapelle_FOujita_2025_1566509.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
    "n": "莫內花園",
    "d": "莫內的故居與睡蓮池。",
    "town": "法國/吉維尼",
@@ -1519,6 +1636,17 @@
    "wiki": "圣女贞德教堂 (鲁昂)",
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Vitraux_de_l%27%C3%A9glise_Sainte-Jeanne_d%27Arc%2C_Rouen%2C_france_05.jpg/500px-Vitraux_de_l%27%C3%A9glise_Sainte-Jeanne_d%27Arc%2C_Rouen%2C_france_05.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "x": "聖女貞德教堂（Église Sainte-Jeanne-d'Arc）是法國魯昂市中心老集市廣場上的一座天主教堂。 聖女貞德教堂是建築師Louis Arretche的作品。這個教堂建築造型如同海盜船和魚，花窗玻璃則屬於1944年被毀的的聖文生教堂，位於貞德街（Rue Jeanne-d'Arc）底。"
+  },
+  {
+   "n": "朱米耶日修道院",
+   "d": "法國最美的廢墟之一。",
+   "town": "法國/盧昂",
+   "rank": 3,
+   "lng": 0.8192,
+   "lat": 49.4319,
+   "wiki": "瑞米耶日修道院",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Normandie_Seine_Jumieges1_tango7174.jpg/500px-Normandie_Seine_Jumieges1_tango7174.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "瑞米耶日修道院（Jumièges Abbey）是一個本篤會修道院，位於法國諾曼第地區濱海塞納省小鎮瑞米耶日。 瑞米耶日修道院毀於法國大革命期間，只留下規模宏大的雙塔和立面。"
   },
   {
    "n": "布列塔尼公爵城堡",
@@ -1600,6 +1728,15 @@
    "x": "亞眠主教座堂（法語：Cathédrale Notre-Dame d'Amiens），位於法國皮卡第地區，索姆省的亞眠市，距離巴黎以北100公里處。是法國哥德式建築頂峰時期的代表作。同時也是法國最大的教堂。並在1981年被聯合國教科文組織列入世界文化遺產。"
   },
   {
+   "n": "水上花園",
+   "d": "搭平底船遊覽的運河菜園。",
+   "town": "法國/亞眠",
+   "rank": 1,
+   "lng": 2.3322,
+   "lat": 49.8926,
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Hortillonnages_d%27Amiens.JPG/500px-Hortillonnages_d%27Amiens.JPG?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
    "n": "沙特爾主教座堂",
    "d": "以藍色彩繪玻璃聞名的世界遺產。",
    "town": "法國/沙特爾",
@@ -1622,6 +1759,17 @@
    "x": "楓丹白露宮（法語：Château de Fontainebleau，法語發音：[ʃɑto d(ə) fɔ̃tɛnblo]），位於法國北部法蘭西島地區塞納-馬恩省的楓丹白露鎮，從12世紀起用作法國國王狩獵的行宮，也是法國最大的王宮之一，曾是路易七世到拿破崙三世等法國君主的住所。"
   },
   {
+   "n": "子爵城堡",
+   "d": "凡爾賽宮的靈感來源。",
+   "town": "法國/楓丹白露",
+   "rank": 1,
+   "lng": 2.714,
+   "lat": 48.5649,
+   "wiki": "沃子爵城堡",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/0_Maincy_-_Ch%C3%A2teau_de_Vaux-le-Vicomte_%282%29.JPG/500px-0_Maincy_-_Ch%C3%A2teau_de_Vaux-le-Vicomte_%282%29.JPG?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "沃子爵城堡（法語：Château de Vaux-le-Vicomte，法語發音：[ʃato də vo lə vikɔ̃t]），又被稱為沃樂維康宮，是一座巴洛克風格的法國城堡，位於法國塞納-馬恩省，默倫附近的曼西，在巴黎東南方55公里處。它興建於1658年到1661年，主人是路易十四的財政大臣，貝勒島侯爵，默倫和沃子爵尼古拉·富凱。"
+  },
+  {
    "n": "尼姆競技場",
    "d": "保存完好的古羅馬圓形劇場。",
    "town": "法國/尼姆",
@@ -1642,6 +1790,15 @@
    "wiki": "方形神殿",
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Maison_Carree_in_Nimes_%2816%29.jpg/500px-Maison_Carree_in_Nimes_%2816%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "x": "方形神殿（法語：Maison Carrée）是位於法國南部尼姆的一座古代建築，是保存狀態最為良好的古羅馬時期神殿建築之一。方形神殿建設於西元前16年。4世紀後，這裡成為基督教的教堂。1823年後，方形神殿成為一座美術館。"
+  },
+  {
+   "n": "噴泉花園",
+   "d": "法國最早的公共花園之一，有古羅馬遺跡。",
+   "town": "法國/尼姆",
+   "rank": 2,
+   "lng": 4.3497,
+   "lat": 43.8414,
+   "img": "https://upload.wikimedia.org/wikipedia/commons/5/51/NimesJardins.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
   },
   {
    "n": "聖馬洛城牆",
@@ -1715,6 +1872,28 @@
    "wiki": "露德圣母朝圣地",
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Sanctuary_NDL_2.jpg/500px-Sanctuary_NDL_2.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "x": "露德聖母朝聖地是天主教會一處敬禮露德聖母的朝聖地，位於法國露德。它包括馬撒比耶石洞、附近的流出盧爾德聖水的泉流，以及露德醫學委員會（Lourdes Medical Bureau）的辦事處，以及若干教堂和宗座聖殿如聖母無玷始胎聖殿、玫瑰聖母聖殿和聖庇護十世聖殿。它占地面積為51公頃，包括22個不同的崇拜地點。"
+  },
+  {
+   "n": "加瓦爾尼冰斗",
+   "d": "四百公尺瀑布與巨大岩壁。",
+   "town": "法國/盧爾德",
+   "rank": 1,
+   "lng": -0.0081,
+   "lat": 42.6969,
+   "wiki": "加瓦尔尼冰斗",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Cirque_de_Gavarnie-Photochrom-Restored.jpg/500px-Cirque_de_Gavarnie-Photochrom-Restored.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "加瓦爾尼冰斗（法語：Cirque de Gavarnie，法語發音：[siʁk də ɡavaʁni]）是庇里牛斯山脈中部的一個冰斗，位於法國西南部加瓦爾尼與庇里牛斯國家公園，靠近法西邊境。該冰斗寬800公尺（最深處），頂部寬約3,000公尺，周圍岩壁高出地面1,500公尺。其主要景點為羅蘭豁口和加瓦爾尼瀑布。"
+  },
+  {
+   "n": "比戈爾南峰",
+   "d": "搭纜車登上的高山天文台。",
+   "town": "法國/盧爾德",
+   "rank": 2,
+   "lng": 0.1428,
+   "lat": 42.9364,
+   "wiki": "南比戈爾峰",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/2/22/Pic_du_Midi_du_Bigorre.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "x": "南比戈爾峰（Pic du Midi de Bigorre）是法國庇里牛斯山脈山峰，也是南比戈爾峰天文台所在地。"
   },
   {
    "n": "昂布瓦斯城堡",
@@ -1921,6 +2100,17 @@
    "x": "斯坦尼斯拉斯廣場（Place Stanislas）是法國洛林大區城市南錫的一個大型的行人廣場。1983年，斯坦尼斯拉斯廣場及其軸線的延伸- 卡里耶爾廣場和阿利揚斯廣場，被列為世界遺產。"
   },
   {
+   "n": "南錫派博物館",
+   "d": "新藝術運動的家具與玻璃。",
+   "town": "法國/南錫",
+   "rank": 1,
+   "lng": 6.1658,
+   "lat": 48.6803,
+   "wiki": "南錫派美術館",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Mus%C3%A9e_%C3%A9cole_Nancy.jpg/500px-Mus%C3%A9e_%C3%A9cole_Nancy.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "南錫派美術館（法語：Musée de l'École de Nancy) 是位於法國城市南錫的一座美術館，成立於1964年，主要收藏南錫派的美術作品。除了繪畫之外，南錫派美術館也收藏眾多工藝品等美術作品。"
+  },
+  {
    "n": "貝桑松城堡",
    "d": "沃邦設計的要塞。",
    "town": "法國/貝桑松",
@@ -1987,6 +2177,37 @@
    "x": "阿雅克肖（法語：Ajaccio，發音：[aʒaksjo]；科西嘉語：Aiacciu，科西嘉語發音：[aˈjattʃu]），法國東南部科西嘉島上的城市，南科西嘉省的一個市鎮，也是該省的省會以及整個科西嘉集體的首府，下轄阿雅克肖區，其市鎮面積為82.03平方公里，2025年1月1日時人口數量為76,706人，是科西嘉人口最多的城市，在法國城市…"
   },
   {
+   "n": "皮亞納卡蘭什",
+   "d": "夕陽下火紅的海岸岩柱。",
+   "town": "法國/科西嘉",
+   "rank": 2,
+   "lng": 8.6572,
+   "lat": 42.2525,
+   "wiki": "皮亞納海灣",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/02_Calanche_Piana.jpg/500px-02_Calanche_Piana.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "皮亞納海灣（科西嘉語：calanchi di Piana或calanche di Piana）是法國科西嘉的海灘，位於波爾托灣的阿雅克肖和卡爾維之間的皮亞納。它與波爾托灣等地一道被列為聯合國教科文組織世界遺產。當地海洋生物具有多樣性，並且皮亞納海灣還有獨特的馬基斯灌叢帶。"
+  },
+  {
+   "n": "斯康多拉自然保護區",
+   "d": "只能搭船到達的火山海岸。",
+   "town": "法國/科西嘉",
+   "rank": 3,
+   "lng": 8.5667,
+   "lat": 42.3569,
+   "wiki": "斯康多拉保護區",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Corsica_Girolata_Punta_Scandola.jpg/500px-Corsica_Girolata_Punta_Scandola.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "斯康多拉保護區（法語：Réserve naturelle de Scandola）是法國的一處自然保護區，位於科西嘉島。面積19.19平方公里。創建於1975年12月。是科西嘉地區公園的一部分。1983年，斯康多拉保護區被聯合國列入世界自然遺產。斯康多拉位於科西嘉島西海岸的中部，保護區內有眾多斷崖和洞窟。"
+  },
+  {
+   "n": "巴韋拉山口",
+   "d": "針狀岩峰的高山公路。",
+   "town": "法國/科西嘉",
+   "rank": 4,
+   "lng": 9.225,
+   "lat": 41.7959,
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Zonza_Bavelle_5JPG.jpg/500px-Zonza_Bavelle_5JPG.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
    "n": "康城紀念館",
    "d": "二戰與和平的博物館。",
    "town": "法國/康城",
@@ -2004,6 +2225,26 @@
    "wiki": "奥马哈海滩",
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Into_the_Jaws_of_Death_23-0455M_edit.jpg/500px-Into_the_Jaws_of_Death_23-0455M_edit.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "x": "奧馬哈海灘（英語：Omaha Beach）是1944年6月6日，第二次世界大戰諾曼第戰役中盟軍四個主要登陸地點之一的代號名稱，盟軍於此日在諾曼第地區登陸，試圖深入歐洲內陸以解放被納粹德國所統治的民眾。"
+  },
+  {
+   "n": "諾曼第美軍公墓",
+   "d": "俯瞰奧馬哈海灘的白色十字架。",
+   "town": "法國/康城",
+   "rank": 2,
+   "lng": -0.8575,
+   "lat": 49.36,
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Normandy_American_Cemetery.png/500px-Normandy_American_Cemetery.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+   "n": "奧克角",
+   "d": "遊騎兵攀崖突襲的彈坑遺址。",
+   "town": "法國/康城",
+   "rank": 3,
+   "lng": -0.9889,
+   "lat": 49.3958,
+   "wiki": "奥克角",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Pointeduhoc1.jpg/500px-Pointeduhoc1.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "奧克角（法語：Pointe du Hoc，法語發音：[pwɛ̃t dy ɔk]）是位於法國下諾曼第大區卡巴度斯省沿海的一處懸崖，距離奧馬哈海灘約6.4公里，高約30公尺。 第二次世界大戰諾曼第戰役期間，奧克角是美軍登陸地點的最高點，以西是猶他海灘，以東是奧馬哈海灘，因此成為美軍攻擊的一處重點。"
   },
   {
    "n": "里克維爾",
@@ -2026,6 +2267,676 @@
    "wiki": "韦尔东峡谷",
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Verdon_Gorge_1.jpg/500px-Verdon_Gorge_1.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "x": "韋爾東峽谷（法語： Gorges du Verdon）是位於法國東南部普羅旺斯-阿爾卑斯-蔚藍海岸大區的峽谷。峽谷全長約25公里，最深處達700米。這道峽谷由韋爾東河侵蝕而成，河水切穿石灰岩山體，形成了深達700米的溝壑。"
+  },
+  {
+   "n": "聖十字湖",
+   "d": "峽谷出口的藍綠色湖泊。",
+   "town": "法國/韋爾東",
+   "rank": 1,
+   "lng": 6.1839,
+   "lat": 43.7636,
+   "wiki": "圣十字湖",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Aerial_image_of_Lake_of_Sainte-Croix_%28view_from_the_west%29.jpg/500px-Aerial_image_of_Lake_of_Sainte-Croix_%28view_from_the_west%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "聖十字湖（法語：Lac de Sainte Croix）是普羅旺斯省蔚藍海岸地區的一個湖泊。該湖泊呈不規則淚滴狀，湖水為藍綠色。該湖不是天然湖泊，而是修建水壩後形成的。同時，該湖也是法國第三大人工湖。與此同時，該湖的蓄水量為7.61億立方米，面積為22平方公里，最大深度為93米，還建有一座水力發電站。"
+  },
+  {
+   "n": "穆斯捷聖瑪麗",
+   "d": "懸崖間掛著星星的陶瓷小鎮。",
+   "town": "法國/韋爾東",
+   "rank": 2,
+   "lng": 6.2219,
+   "lat": 43.8483,
+   "wiki": "穆斯捷圣玛丽",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Aerial_view_of_Moustiers-Sainte-Marie%2C_France_%2851695233528%29.jpg/500px-Aerial_view_of_Moustiers-Sainte-Marie%2C_France_%2851695233528%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "穆斯捷聖瑪麗（法語：Moustiers-Sainte-Marie，法語發音：[mustje sɛ̃t maʁi]；奧克語：Mostiers Santa Maria）是法國普羅旺斯-阿爾卑斯-藍色海岸大區上阿爾卑斯省的一個市鎮，屬於迪涅萊班區。"
+  },
+  {
+   "n": "尚蒂伊城堡",
+   "d": "收藏僅次於羅浮宮的古典繪畫。",
+   "town": "法國/尚蒂伊",
+   "rank": 0,
+   "lng": 2.4858,
+   "lat": 49.1939,
+   "wiki": "尚蒂伊城堡",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Ch%C3%A2teau_Chantilly_1.jpg/500px-Ch%C3%A2teau_Chantilly_1.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "香堤伊城堡（Château de Chantilly，發音：[ʃɑ.to də ʃɑ̃.ti.ji]）是一座古老的城堡，位於法國香堤伊。它包括兩座附屬的建築：大城堡毀於法國革命期間，1870年代重建，小城堡於大約1560年為蒙莫朗西公爵修建。"
+  },
+  {
+   "n": "普羅萬",
+   "d": "香檳集市時代的中世紀城牆小鎮。",
+   "town": "法國/普羅萬",
+   "rank": 0,
+   "lng": 3.299,
+   "lat": 48.5604,
+   "wiki": "普罗万",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/0_Provins_-_Le_centre_historique_de_la_ville_basse.JPG/500px-0_Provins_-_Le_centre_historique_de_la_ville_basse.JPG?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "普羅萬（法語：Provins，法語：[pʁɔvɛ̃] ）是法國塞納-馬恩省的一個市鎮，也是該省的副省會。位於巴黎東南77公里處。普羅萬在中世紀是一座屬於香檳伯爵的防禦城鎮。由於交通便利，普羅萬在12—13世紀成為香檳地區乃至整個歐洲的重要市集，曾一度發展成為僅次於巴黎和盧昂的法國第三大城市。"
+  },
+  {
+   "n": "戈爾德",
+   "d": "層疊在山崖上的石頭小鎮。",
+   "town": "法國/戈爾德",
+   "rank": 0,
+   "lng": 5.2008,
+   "lat": 43.9119,
+   "wiki": "戈尔德",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/0_Gordes_sur_son_piton_rocheux.jpg/500px-0_Gordes_sur_son_piton_rocheux.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "戈爾德（法語：Gordes，法語發音：[ɡɔʁd]；奧克語：Gòrda）是法國普羅旺斯-阿爾卑斯-藍色海岸大區沃克呂茲省的一個市鎮，位於該省南部，屬於阿普特區。"
+  },
+  {
+   "n": "塞農克修道院",
+   "d": "六、七月薰衣草田環繞。",
+   "town": "法國/戈爾德",
+   "rank": 1,
+   "lng": 5.1869,
+   "lat": 43.9283,
+   "wiki": "塞南克修道院",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Abbaye_de_S%C3%A9nanque_-_002.jpg/500px-Abbaye_de_S%C3%A9nanque_-_002.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "塞南克修道院（法語: Abbaye Notre-Dame de Sénanque）是一個熙篤會修道院，位於法國普羅旺斯沃克呂茲省村莊戈爾德附近。"
+  },
+  {
+   "n": "魯西永",
+   "d": "赭紅色懸崖與屋牆。",
+   "town": "法國/魯西永",
+   "rank": 0,
+   "lng": 5.2936,
+   "lat": 43.9031,
+   "wiki": "鲁西永 (沃克吕兹省)",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Roussillon_%28Vaucluse%29.JPG/500px-Roussillon_%28Vaucluse%29.JPG?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "魯西永（法語：Roussillon，法語發音：[ʁusijɔ̃] ；奧克語：Rossilhon），旅遊圈常稱「紅土城」，是法國普羅旺斯-阿爾卑斯-藍色海岸大區沃克呂茲省的一個市鎮，屬於阿普特區。"
+  },
+  {
+   "n": "瓦倫索勒高原",
+   "d": "法國最大片的薰衣草田。",
+   "town": "法國/瓦倫索勒",
+   "rank": 0,
+   "lng": 5.9844,
+   "lat": 43.8389,
+   "wiki": "瓦朗索勒",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Panorama_sur_Valensole%2C_depuis_la_route_de_Riez._2016-04-18.jpg/500px-Panorama_sur_Valensole%2C_depuis_la_route_de_Riez._2016-04-18.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "瓦朗索勒（法語：Valensole，法語發音：[valɑ̃sɔl]），法國東南部城市，普羅旺斯-阿爾卑斯-藍色海岸大區上普羅旺斯阿爾卑斯省的一個市鎮，隸屬於福卡爾基耶區，其市鎮面積為127.77平方公里，2025年1月1日時人口數量為3,128人，在法國城市中排名第3,515位。"
+  },
+  {
+   "n": "萊博城堡",
+   "d": "岩山頂上的中世紀要塞。",
+   "town": "法國/萊博德普羅旺斯",
+   "rank": 0,
+   "lng": 4.7971,
+   "lat": 43.7443,
+   "wiki": "莱博德城堡",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/4490_BAUX1066_C_Recoura.jpg/500px-4490_BAUX1066_C_Recoura.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "萊博德城堡（Château des Baux）是法國南部普羅旺斯-阿爾卑斯-藍色海岸大區羅訥河口省村莊普羅旺斯地區萊博的一座10世紀城堡。城堡和小鎮由萊博德領主統治了五百年，經歷了蹂躪普羅旺斯的不斷衝突。 在受法國國王控制之前，是城堡的黃金時代。從16世紀起，家族爭鬥和宗教戰爭導致該鎮的衰落，最終在1633年路易十三下令拆除城堡。"
+  },
+  {
+   "n": "光之採石場",
+   "d": "巨大石洞中的光影藝術展。",
+   "town": "法國/萊博德普羅旺斯",
+   "rank": 1,
+   "lng": 4.7972,
+   "lat": 43.7489
+  },
+  {
+   "n": "聖保羅修道院",
+   "d": "梵谷畫下《星夜》的療養院。",
+   "town": "法國/聖雷米",
+   "rank": 0,
+   "lng": 4.8334,
+   "lat": 43.7765,
+   "img": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Hospital_in_Saint-Remy.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  {
+   "n": "格拉努姆",
+   "d": "古希臘羅馬的城市遺址。",
+   "town": "法國/聖雷米",
+   "rank": 1,
+   "lng": 4.8325,
+   "lat": 43.7739,
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Site_de_Glanum_Nord_2006-07-16.jpg/500px-Site_de_Glanum_Nord_2006-07-16.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+   "n": "卡西斯",
+   "d": "通往卡蘭克峽灣的漁港。",
+   "town": "法國/卡西斯",
+   "rank": 0,
+   "lng": 5.5389,
+   "lat": 43.2167,
+   "wiki": "卡西 (罗讷河口省)",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Falaises_Soubeyranes_10.jpg/500px-Falaises_Soubeyranes_10.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "卡西（法語：Cassis，發音：[kasi]），法國東南部城市，普羅旺斯-阿爾卑斯-藍色海岸大區隆河河口省的一個市鎮，隸屬於馬賽區，其市鎮面積為26.86平方公里，2025年1月1日時人口數量為6,583人，在法國市鎮中排名第1,642位（2023年）。"
+  },
+  {
+   "n": "聖保羅德旺斯",
+   "d": "藝術家聚集的山頂石城。",
+   "town": "法國/聖保羅德旺斯",
+   "rank": 0,
+   "lng": 7.122,
+   "lat": 43.698,
+   "wiki": "圣保罗德旺斯",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/St-Paul-de-Vence_%28Lunon%29.jpg/500px-St-Paul-de-Vence_%28Lunon%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "聖保羅德旺斯（法語：Saint-Paul-de-Vence，發音：[sɛ̃ pɔl də vɑ̃s]，意為「旺斯的聖保羅」；奧克語：Sant Pau；義大利語：San Paolo di Venza）是法國濱海阿爾卑斯省的一個市鎮，位於該省南部，屬於格拉斯區。"
+  },
+  {
+   "n": "瑪格基金會",
+   "d": "米羅與賈科梅蒂的戶外雕塑。",
+   "town": "法國/聖保羅德旺斯",
+   "rank": 1,
+   "lng": 7.1151,
+   "lat": 43.7006,
+   "img": "https://thumb.wikimedia.org/wikipedia/en/thumb/6/64/02_Fondation_Maeght.JPG/500px-02_Fondation_Maeght.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+   "n": "艾格莫爾特",
+   "d": "完整城牆與粉紅鹽田。",
+   "town": "法國/艾格莫爾特",
+   "rank": 0,
+   "lng": 4.1933,
+   "lat": 43.5675,
+   "wiki": "艾格莫尔特",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Aigues-Mortes%2C_France_2022.jpg/500px-Aigues-Mortes%2C_France_2022.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "艾格莫爾特（法語：Aigues-Mortes，法語發音：[ɛɡ mɔʁt]；奧克語：Aigasmòrtas）是法國加爾省的一個市鎮，位於該省中南部，屬於尼姆區。該市鎮的名字在法語中意為「死水」，因其四周環布沼澤與不流動的湖水而得名。"
+  },
+  {
+   "n": "埃吉桑",
+   "d": "同心圓巷弄的花團錦簇酒村。",
+   "town": "法國/埃吉桑",
+   "rank": 0,
+   "lng": 7.3067,
+   "lat": 48.0436,
+   "wiki": "埃吉赛姆",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Eguisheim_%28Haut-Rhin%29_-_51100401827.jpg/500px-Eguisheim_%28Haut-Rhin%29_-_51100401827.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "埃吉賽姆（法語：Eguisheim；發音：[egisaim] ），法國東北部市鎮，位於大東部大區上萊茵省，隸屬於科爾馬-里博維萊區，其市鎮面積為14.13平方公里，2023年1月1日時人口數量為1,729人，在法國市鎮中排名第6,196位（2022年）。"
+  },
+  {
+   "n": "凱塞爾貝格",
+   "d": "史懷哲的故鄉，城堡下的木筋屋小鎮。",
+   "town": "法國/凱塞爾貝格",
+   "rank": 0,
+   "lng": 7.26,
+   "lat": 48.14,
+   "wiki": "凯瑟斯贝格",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Kaysersberg.jpg/500px-Kaysersberg.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "凱瑟斯貝格（法語：Kaysersberg，發音：[kaizəʁsbɛʁɡ]；亞爾薩斯語：Kaisersbari）是法國上萊茵省的一個舊市鎮，屬於科爾馬-里博維萊區。2016年1月1日，凱瑟斯貝格與鄰近的2個市鎮合併為新市鎮凱瑟斯貝格-維尼奧布勒，並成為了凱瑟斯貝格-維尼奧布勒的委派市鎮與政府駐地。"
+  },
+  {
+   "n": "上柯尼斯堡城堡",
+   "d": "俯瞰亞爾薩斯平原的山頂城堡。",
+   "town": "法國/奧爾什維萊",
+   "rank": 0,
+   "lng": 7.3442,
+   "lat": 48.2494,
+   "wiki": "国王城堡",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Ch%C3%A2teau_du_Haut-K%C5%93nigsbourg%2C_Alsace.jpg/500px-Ch%C3%A2teau_du_Haut-K%C5%93nigsbourg%2C_Alsace.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "國王城堡（Château du Haut-Kœnigsbourg）是一座中世紀的城堡，位於法國阿爾薩斯下萊茵省的奧什維萊爾。它也位於塞萊斯塔以西的孚日山脈。"
+  },
+  {
+   "n": "國家汽車博物館",
+   "d": "世界最大的布加迪收藏。",
+   "town": "法國/牟羅茲",
+   "rank": 0,
+   "lng": 7.3286,
+   "lat": 47.7608,
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Cit%C3%A9_de_l%27automobile_de_Mulhouse.jpg/500px-Cit%C3%A9_de_l%27automobile_de_Mulhouse.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+   "n": "比拉沙丘",
+   "d": "歐洲最高的沙丘，俯瞰海灣與松林。",
+   "town": "法國/阿卡雄",
+   "rank": 0,
+   "lng": -1.2117,
+   "lat": 44.59,
+   "wiki": "皮拉沙丘",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/DunePyla.JPG/500px-DunePyla.JPG?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "皮拉沙丘（法語：Dune du Pilat，發音：[dyn dy pila]）是歐洲最高的沙丘。該沙丘位於法國阿卡雄灣地區的拉泰斯特德比什，距波爾多60公里。沙丘體積約6000萬立方公尺，東西寬約500公尺，南北長2.7公里。截至2018年，沙丘的海拔高度為106.60公尺。 皮拉沙丘是著名的旅遊勝地，每年有超過一百萬名遊客前來。"
+  },
+  {
+   "n": "拉斯科洞窟",
+   "d": "史前壁畫的完整複製洞窟。",
+   "town": "法國/蒙蒂尼亞克",
+   "rank": 0,
+   "lng": 1.17,
+   "lat": 45.0536,
+   "wiki": "拉斯科洞窟壁画",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Lascaux_painting.jpg/500px-Lascaux_painting.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "拉斯科洞窟（法語：Grotte de Lascaux，法語發音：[ɡʁɔt də lasko]）位於法國西南部多多涅省蒙蒂尼亞克鎮的韋澤爾峽谷，內有超過600幅石器時代洞穴壁畫。壁畫的內容主要為舊石器時代晚期活動於該地區的大型動物，例如野牛、大角鹿、野馬等。"
+  },
+  {
+   "n": "羅卡馬杜爾",
+   "d": "貼著峭壁而建的朝聖地。",
+   "town": "法國/羅卡馬杜爾",
+   "rank": 0,
+   "lng": 1.6186,
+   "lat": 44.8003,
+   "wiki": "罗卡马杜尔",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Rocamadour%2C_Lot%2C_Midi-Pyr%C3%A9n%C3%A9es%2C_france.jpg/500px-Rocamadour%2C_Lot%2C_Midi-Pyr%C3%A9n%C3%A9es%2C_france.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "羅卡馬杜爾（法語：Rocamadour，法語發音：[ʁɔkamaduʁ]；奧克語：Ròcamador）是法國洛特省的一個市鎮，位於該省東北部，屬於古爾東區。羅卡馬杜爾因其特殊的山城結構和所產的奶酪而聞名。"
+  },
+  {
+   "n": "帕迪拉克洞穴",
+   "d": "搭船遊覽的地下河。",
+   "town": "法國/羅卡馬杜爾",
+   "rank": 1,
+   "lng": 1.7501,
+   "lat": 44.858,
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Gouffre-v-hdr.jpg/500px-Gouffre-v-hdr.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+   "n": "拉羅屈埃加雅克",
+   "d": "多爾多涅河畔的懸崖村落。",
+   "town": "法國/拉羅屈埃加雅克",
+   "rank": 0,
+   "lng": 1.1833,
+   "lat": 44.8272,
+   "wiki": "拉罗克加雅克",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Gageac01.jpg/500px-Gageac01.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "拉羅克加雅克（法語：La Roque-Gageac，法語發音：[la ʁɔk ɡaʒak]；奧克語：La Ròca de Gajac）是法國多多涅省的一個市鎮，位於該省東南部，屬於薩拉拉卡內達區。"
+  },
+  {
+   "n": "貝納克城堡",
+   "d": "扼守河谷的中世紀城堡。",
+   "town": "法國/拉羅屈埃加雅克",
+   "rank": 1,
+   "lng": 1.1467,
+   "lat": 44.8406,
+   "wiki": "貝納克城堡",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Beynac_chateau_1.jpg/500px-Beynac_chateau_1.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "貝納克城堡（法語：Château de Beynac) 是位於法國村莊貝奈克和卡澤奈克的一座城堡。貝納克城堡是這一地區保存最完整，最知名的城堡，為中世紀建築。貝納克城堡建築在一個石灰岩懸崖之上。城堡修建於12世紀。"
+  },
+  {
+   "n": "馬奎薩克花園",
+   "d": "十五萬株修剪黃楊的空中花園。",
+   "town": "法國/拉羅屈埃加雅克",
+   "rank": 2,
+   "lng": 1.1708,
+   "lat": 44.8265,
+   "img": "https://upload.wikimedia.org/wikipedia/commons/4/47/Marqueyssac_bastion.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  {
+   "n": "聖西爾拉波皮",
+   "d": "洛特河上的懸崖小鎮。",
+   "town": "法國/聖西爾拉波皮",
+   "rank": 0,
+   "lng": 1.6706,
+   "lat": 44.4653,
+   "wiki": "圣西尔克拉波皮",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Rue_de_la_Pelissaria.jpg/500px-Rue_de_la_Pelissaria.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "聖西爾克拉波皮（法語：Saint-Cirq-Lapopie，法語發音：[sɛ̃ siʁk lapɔpi]；奧克語：Sent Circ de la Pòpia）是法國洛特省的一個市鎮，位於該省東南部，洛特河谷中，屬於卡奧爾區。"
+  },
+  {
+   "n": "聖富瓦修道院教堂",
+   "d": "朝聖路上的羅馬式傑作與黃金聖像。",
+   "town": "法國/孔克",
+   "rank": 0,
+   "lng": 2.3981,
+   "lat": 44.5992,
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Conques_eglise_face_ter.jpg/500px-Conques_eglise_face_ter.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+   "n": "米約高架橋",
+   "d": "世界最高的橋樑之一，橫跨塔恩河谷。",
+   "town": "法國/米約",
+   "rank": 0,
+   "lng": 3.0222,
+   "lat": 44.0794,
+   "wiki": "米約高架橋",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Creissels_et_Viaduct_de_Millau.jpg/500px-Creissels_et_Viaduct_de_Millau.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "米約高架橋（法語：le Viaduc de Millau，國際音標：[lə vjadyk də mijo]）是一座位於法國南部米約（Millau）附近的公路橋，最高橋塔頂點高於基座343.0公尺（1,125.3英尺），在建成時是全世界結構高度最高的橋梁（2025年被常泰長江大橋超過）。其橋面高度270公尺（890英尺），排世界第十二。"
+  },
+  {
+   "n": "塔恩峽谷",
+   "d": "可划船的石灰岩峽谷。",
+   "town": "法國/米約",
+   "rank": 1,
+   "lng": 3.2056,
+   "lat": 44.1933,
+   "wiki": "塔恩峡",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Saint_Chely_Tarn.jpg/500px-Saint_Chely_Tarn.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "塔恩峽（法語：Gorges du Tarn）是法國河流塔恩河在勒羅濟耶（Lozère）和聖埃尼米之間的稱呼，這段占該河總長度約三分之一，位於該河的上游。"
+  },
+  {
+   "n": "科爾德敘謝爾",
+   "d": "常浮在雲海上的中世紀山城。",
+   "town": "法國/科爾德敘謝爾",
+   "rank": 0,
+   "lng": 1.9536,
+   "lat": 44.0644,
+   "wiki": "科尔德叙谢勒",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Cordes_sur_ciel_vue_du_Grain_de_Sel.jpg/500px-Cordes_sur_ciel_vue_du_Grain_de_Sel.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "科爾德敘謝勒（法語：Cordes-sur-Ciel，發音：[kɔʁd syʁ sjɛl]），法國南部市鎮，位於奧克西塔尼大區塔恩省，隸屬於阿爾比區，其市鎮面積為8.44平方公里，2023年1月1日時人口數量為879人，在法國市鎮中排名第11,045位（2023年）。"
+  },
+  {
+   "n": "韋澤萊修道院",
+   "d": "勃艮第羅馬式建築的世界遺產。",
+   "town": "法國/韋澤萊",
+   "rank": 0,
+   "lng": 3.7486,
+   "lat": 47.4664,
+   "wiki": "韦兹莱隐修院",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Fa%C3%A7ade_Principale_Basilique_Sainte_Marie_Madeleine_-_V%C3%A9zelay_%28FR89%29_-_2021-05-17_-_2.jpg/500px-Fa%C3%A7ade_Principale_Basilique_Sainte_Marie_Madeleine_-_V%C3%A9zelay_%28FR89%29_-_2021-05-17_-_2.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "韋茲萊隱修院（現已升為宗座聖殿，稱韋茲萊的「聖瑪利亞·瑪達肋納聖殿」，法語:Basilique Sainte-Marie-Madeleine de Vézelay）是一座位於法國勃艮第大區約訥省南部韋茲萊的本篤會隱修院。始建於1096年。據稱聖瑪利亞·瑪達肋納就安葬於此。"
+  },
+  {
+   "n": "豐特奈修道院",
+   "d": "保存最完整的熙篤會修道院。",
+   "town": "法國/蒙巴爾",
+   "rank": 0,
+   "lng": 4.3891,
+   "lat": 47.6394,
+   "wiki": "丰特奈修道院",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Abbaye_de_Fontenay_R02.jpg/500px-Abbaye_de_Fontenay_R02.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "豐特奈修道院（法語：Abbaye de Fontenay）是一座位於法國科多爾省馬爾馬涅的熙篤會修道院。始建於12世紀，是歐洲最古老的熙篤會隱修院之一。由聖伯爾納鐸在勃艮第山谷中建造，建築上屬羅馬式建築風格，修道院的教堂、迴廊、餐廳、住宿區、麵包房和鋼鐵廠一起，顯示了早期熙篤會隱修士自給自足的理想生活。"
+  },
+  {
+   "n": "朗香教堂",
+   "d": "柯比意的現代建築代表作。",
+   "town": "法國/朗香",
+   "rank": 0,
+   "lng": 6.6206,
+   "lat": 47.7045,
+   "wiki": "廊香教堂",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/RonchampsBruxelles.jpg/500px-RonchampsBruxelles.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "廊香教堂（法語：Notre-Dame-du-Haut），又音譯為龍尚教堂、宏香教堂，是位於法國東部勃艮第-法蘭琪康堤大區上索恩省龍尚鎮的一座羅馬天主教聖母朝聖小聖堂，由法國-瑞士建築師勒·柯比意於1954年設計完成。 廊香教堂是柯比意最傑出的作品之一，也是20世紀教堂建築的重要典範。2016年入選世界遺產。"
+  },
+  {
+   "n": "伊瓦爾",
+   "d": "日內瓦湖畔開滿花的中世紀村落。",
+   "town": "法國/伊瓦爾",
+   "rank": 0,
+   "lng": 6.3262,
+   "lat": 46.3703,
+   "wiki": "伊瓦尔 (上萨瓦省)",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/France-02925_-_Lakeside_View_%2823428633481%29.jpg/500px-France-02925_-_Lakeside_View_%2823428633481%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "伊瓦爾（法語：Yvoire，發音：[ivwaʁ]），法國東部市鎮，位於奧弗涅-隆河-阿爾卑斯大區上薩瓦省，隸屬於托農萊班區，其市鎮面積為3.13平方公里，2023年1月1日時人口數量為1,046人，在法國市鎮中排名第9,659位（2023年）。 伊瓦爾位於上薩瓦省北部，萊芒湖畔，隔湖與瑞士相望。"
+  },
+  {
+   "n": "佩魯日",
+   "d": "里昂近郊的石砌中世紀村莊。",
+   "town": "法國/佩魯日",
+   "rank": 0,
+   "lng": 5.1727,
+   "lat": 45.9073,
+   "wiki": "佩鲁日",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Vue_drone_de_la_cit%C3%A9_m%C3%A9di%C3%A9vale_de_P%C3%A9rouges_%28avril_2021%29_au_premier_plan_Porte-d%27en-Bas.JPG/500px-Vue_drone_de_la_cit%C3%A9_m%C3%A9di%C3%A9vale_de_P%C3%A9rouges_%28avril_2021%29_au_premier_plan_Porte-d%27en-Bas.JPG?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "佩魯日（法語：Pérouges，法語發音：[peʁuʒ]）是法國安省的一個市鎮，位於該省南部，屬於貝萊區。"
+  },
+  {
+   "n": "迪南",
+   "d": "木筋屋與城牆環繞的布列塔尼小鎮。",
+   "town": "法國/迪南",
+   "rank": 0,
+   "lng": -2.0489,
+   "lat": 48.4564,
+   "wiki": "迪南",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Chateau_Dinan2.jpg/500px-Chateau_Dinan2.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "迪南（法語：Dinan，法語：[dinɑ̃] ），法國西北部城市，布列塔尼大區阿摩爾濱海省的一個市鎮，同時也是該省的一個副省會，下轄迪南區，其市鎮面積為8.7平方公里，2025年1月1日時人口數量為14,372人，是該省人口第四多的市鎮，在法國城市中排名第685位。"
+  },
+  {
+   "n": "拉特堡",
+   "d": "海岬上的中世紀要塞。",
+   "town": "法國/迪南",
+   "rank": 1,
+   "lng": -2.2847,
+   "lat": 48.6683,
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Fort_de_La_Latte.jpg/500px-Fort_de_La_Latte.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+   "n": "弗雷埃勒角",
+   "d": "石楠花與七十公尺斷崖。",
+   "town": "法國/迪南",
+   "rank": 2,
+   "lng": -2.3167,
+   "lat": 48.6833,
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Cap_Frehel_cliffs_w_stereo.jpg/500px-Cap_Frehel_cliffs_w_stereo.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+   "n": "康卡勒",
+   "d": "遠眺聖米歇爾山的生蠔港。",
+   "town": "法國/康卡勒",
+   "rank": 0,
+   "lng": -1.8506,
+   "lat": 48.6769,
+   "wiki": "康卡勒",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Cancale.jpg/500px-Cancale.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "康卡勒（法語：Cancale，法語發音：[kɑ̃kal]；布列塔尼語：Kankaven）是法國伊勒-維連省的一個市鎮，位於該省北部，大西洋海濱，屬於聖馬洛區。"
+  },
+  {
+   "n": "粉紅花崗岩海岸",
+   "d": "奇形怪狀的粉紅巨岩步道。",
+   "town": "法國/佩羅斯吉雷克",
+   "rank": 0,
+   "lng": -3.48,
+   "lat": 48.83,
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Men_Ruz_Lighthouse.jpg/500px-Men_Ruz_Lighthouse.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+   "n": "坎佩爾主教座堂",
+   "d": "布列塔尼代表性的雙塔哥德教堂。",
+   "town": "法國/坎佩爾",
+   "rank": 0,
+   "lng": -4.1022,
+   "lat": 47.9956,
+   "wiki": "坎佩尔主教座堂",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Quimper_Cathedral.jpg/500px-Quimper_Cathedral.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "坎佩爾主教座堂（法語：Cathédrale Saint-Corentin de Quimper）是羅馬天主教坎佩爾教區的主教座堂，位於法國西北部布列塔尼大區的坎佩爾城，主保聖人是首任主教聖科倫坦（Saint Corentin）。 坎佩爾主教座堂與其他哥德式主教座堂不同，中間略微彎曲，以配合其位置的輪廓，避讓一塊沼澤地"
+  },
+  {
+   "n": "拉茲角",
+   "d": "法國西端的驚濤海岬。",
+   "town": "法國/坎佩爾",
+   "rank": 1,
+   "lng": -4.7411,
+   "lat": 48.0403,
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Bretagne_Finistere_PointeduRaz15119.jpg/500px-Bretagne_Finistere_PointeduRaz15119.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+   "n": "洛克羅南",
+   "d": "花崗岩屋舍的電影小鎮。",
+   "town": "法國/坎佩爾",
+   "rank": 2,
+   "lng": -4.2067,
+   "lat": 48.1,
+   "wiki": "洛克罗南",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Bretagne_Finistere_Locronan1_tango7174.jpg/500px-Bretagne_Finistere_Locronan1_tango7174.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "洛克羅南（法語：Locronan，法語發音：[lɔkʁɔnɑ̃]；布列塔尼語：Lokorn）是法國菲尼斯泰爾省的一個市鎮，位於該省西南部，屬於沙托蘭區。"
+  },
+  {
+   "n": "昂熱城堡",
+   "d": "收藏中世紀巨作《啟示錄掛毯》。",
+   "town": "法國/昂熱",
+   "rank": 0,
+   "lng": -0.56,
+   "lat": 47.47,
+   "wiki": "昂热城堡",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Loire_Maine_Angers2_tango7174.jpg/500px-Loire_Maine_Angers2_tango7174.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "昂熱城堡（法語：Château d'Angers）是法國昂熱的一座大型法式城堡。"
+  },
+  {
+   "n": "豐特弗洛修道院",
+   "d": "獅心王理查長眠之地。",
+   "town": "法國/豐特弗洛",
+   "rank": 0,
+   "lng": 0.0517,
+   "lat": 47.1814,
+   "wiki": "丰特夫罗修道院",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Fontevraud3.jpg/500px-Fontevraud3.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "豐特夫羅聖母修道院（法語：Abbaye Notre-Dame de Fontevraud）是一處受本篤會影響的古老修道院，也是豐特夫羅修會的總部。在1101年由羅貝爾·達布里塞爾，地處安茹，緊鄰蒙索羅，最近的大城市是索米爾，地處安茹、普瓦圖和圖賴訥交界，是歐洲最大的修士城市之一。"
+  },
+  {
+   "n": "希農城堡",
+   "d": "聖女貞德晉見王儲之地。",
+   "town": "法國/希農",
+   "rank": 0,
+   "lng": 0.2361,
+   "lat": 47.1681,
+   "wiki": "希农城堡",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Ch%C3%A2teau_de_Chinon_-_Logis_royaux.jpg/500px-Ch%C3%A2teau_de_Chinon_-_Logis_royaux.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "希農城堡（法語：Forteresse royale de Chinon 或 Château de Chinon）位於法國的安德爾-盧瓦爾省。希依城堡由盧瓦爾王朝的布洛瓦伯爵西奧博爾德一世於945年興建，於12世紀時，則被用作為皇室所用。腓力四世時期，此城堡曾用作審訊聖殿騎士團之用。"
+  },
+  {
+   "n": "肖蒙城堡",
+   "d": "每年舉辦國際花園節。",
+   "town": "法國/肖蒙",
+   "rank": 0,
+   "lng": 1.1819,
+   "lat": 47.4792,
+   "wiki": "肖蒙城堡",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Chateau_de_Chaumont%2C_2008.jpg/500px-Chateau_de_Chaumont%2C_2008.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "肖蒙城堡（法語：Château de Chaumont）是位於法國城市羅亞爾河畔肖蒙的一座法式城堡。城堡始建於10世紀時期。自1840年開始，肖蒙城堡被列為法國歷史紀念建築。"
+  },
+  {
+   "n": "舍韋尼城堡",
+   "d": "《丁丁歷險記》慕蘭薩城堡的原型。",
+   "town": "法國/舍韋尼",
+   "rank": 0,
+   "lng": 1.4581,
+   "lat": 47.5003,
+   "wiki": "舍韦尼城堡",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Cheverny-Chateau-VueFrontale.jpg/500px-Cheverny-Chateau-VueFrontale.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "雪維尼城堡（法語：Château de Cheverny，法語發音：[ʃɑto də ʃəvɛʁni]；也譯雪瓦尼城堡）是羅亞爾河谷城堡群中的一座城堡，位於法國盧瓦-謝爾省布盧瓦區的雪維尼。現在的城堡修建於1624年至1630年期間。 雪維尼城堡是比利時漫畫家艾爾吉所著《丁丁歷險記》中「慕蘭薩城堡」的靈感來源。"
+  },
+  {
+   "n": "布爾日主教座堂",
+   "d": "彩繪玻璃精彩的哥德式世界遺產。",
+   "town": "法國/布爾日",
+   "rank": 0,
+   "lng": 2.3994,
+   "lat": 47.0819,
+   "wiki": "布尔日主教座堂",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Cath%C3%A9drale_Saint-%C3%89tienne_7SC2336CFP.jpg/500px-Cath%C3%A9drale_Saint-%C3%89tienne_7SC2336CFP.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "布爾日主教座堂，全稱布爾日聖斯德望主教座堂(Cathédrale Saint-Étienne de Bourges)，位於法國謝爾省布爾日的天主教教堂。這座教堂建於12世紀末至13世紀末，是法國中世紀基督教的權力中心，也是哥德式建築的傑出代表，以勻稱的比例、雕刻、繪畫以及花窗玻璃聞名。1992年，被聯合國教科文組織列入世界遺產。"
+  },
+  {
+   "n": "香檳大道",
+   "d": "名廠林立，地下有百公里酒窖。",
+   "town": "法國/艾培涅",
+   "rank": 0,
+   "lng": 3.9697,
+   "lat": 49.0411,
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Avenue_de_Champagne%2C_%C3%89pernay_%288132669246%29.jpg/500px-Avenue_de_Champagne%2C_%C3%89pernay_%288132669246%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+   "n": "特魯瓦",
+   "d": "木筋屋老城，形狀像香檳瓶塞。",
+   "town": "法國/特魯瓦",
+   "rank": 0,
+   "lng": 4.0792,
+   "lat": 48.2997,
+   "wiki": "特鲁瓦",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/General_View_of_Troyes_and_its_Cathedral_20140509_3.jpg/500px-General_View_of_Troyes_and_its_Cathedral_20140509_3.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "特華（法語：Troyes，法語：[tʁwa] ），法國中北部城市，大東部大區奧布省的一個市鎮，也是該省的省會，下轄特華區，其市鎮面積為13.2平方公里，2025年1月1日時的人口數量為61,928人，是該省人口最多的城市，在法國排名第92位 特華位於奧布省中部，塞納河畔，是一座區域性的工商業城市和科教中心，同時也是一個公路交通樞紐。"
+  },
+  {
+   "n": "杜奧蒙骸骨堂",
+   "d": "一次大戰凡爾登戰役的紀念地。",
+   "town": "法國/凡爾登",
+   "rank": 0,
+   "lng": 5.4237,
+   "lat": 49.2083,
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Beinhaus_von_Douaumont_-_Ossuaire_de_Douaumont.jpg/500px-Beinhaus_von_Douaumont_-_Ossuaire_de_Douaumont.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+   "n": "羅浮宮朗斯分館",
+   "d": "SANAA 設計的玻璃美術館。",
+   "town": "法國/朗斯",
+   "rank": 0,
+   "lng": 2.8033,
+   "lat": 50.4306,
+   "wiki": "羅浮宮朗斯分館",
+   "x": "羅浮宮朗斯分館為羅浮宮位於法國上法蘭西大區加來海峽省朗斯的分館，於2012年開幕。",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Louvre-Lens.jpg/500px-Louvre-Lens.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+   "n": "科利烏爾",
+   "d": "馬蒂斯野獸派起點的彩色港灣。",
+   "town": "法國/科利烏爾",
+   "rank": 0,
+   "lng": 3.0814,
+   "lat": 42.5267,
+   "wiki": "科利尤尔",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Collioure_002.jpg/500px-Collioure_002.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "科利尤爾（法語：Collioure，法語發音：[kɔljuʁ] ；加泰隆尼亞語：Cotlliure），又稱科利烏爾，是法國東庇里牛斯省的一個市鎮，位於該省東部，屬於塞雷區。"
+  },
+  {
+   "n": "巴約訥",
+   "d": "河畔彩色窗板的巴斯克老城。",
+   "town": "法國/巴約訥",
+   "rank": 0,
+   "lng": -1.48,
+   "lat": 43.49,
+   "wiki": "巴约讷",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Adour_river_from_Pont_Saint-Esprit_%28upstream%29.jpg/500px-Adour_river_from_Pont_Saint-Esprit_%28upstream%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "貝雲（法語：Bayonne，發音：[bajɔn] ；巴斯克語：Baiona；貝亞恩方言：Baiona），法國西南部城市，新亞奎丹大區大西洋庇里牛斯省的一個市鎮，同時也是該省的一個副省會，下轄貝雲區，其市鎮面積為21.7平方公里，2023年1月1日時人口數量為54,306人，是該省人口第二多的市鎮，僅次於省會波城、在法國城市中排名第124位…"
+  },
+  {
+   "n": "聖讓德呂茲",
+   "d": "路易十四成婚的巴斯克漁港。",
+   "town": "法國/聖讓德呂茲",
+   "rank": 0,
+   "lng": -1.66,
+   "lat": 43.39,
+   "wiki": "圣让德吕兹",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Donibane_lohitzune_hondartza_002.JPG/500px-Donibane_lohitzune_hondartza_002.JPG?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "聖讓德呂茲（法語：Saint-Jean-de-Luz，法語發音：[sɛ̃ ʒɑ̃ də lyz]；巴斯克語：Donibane Lohizune），法國西南部城市，新亞奎丹大區大西洋庇里牛斯省的一個市鎮，隸屬於貝雲區，其市鎮面積為19.05平方公里，2023年1月1日時人口數量為14,857人，在法國城市中排名第687位。"
+  },
+  {
+   "n": "埃斯佩萊特",
+   "d": "秋天家家牆上掛滿紅辣椒。",
+   "town": "法國/埃斯佩萊特",
+   "rank": 0,
+   "lng": -1.4464,
+   "lat": 43.3414,
+   "wiki": "埃斯珀莱特",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Espelette_Eglise.jpg/500px-Espelette_Eglise.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "埃斯珀萊特（法語：Espelette，法語發音：[ɛspəlɛt]；巴斯克語：Ezpeleta）是法國大西洋庇里牛斯省的一個市鎮，屬於貝雲區。"
+  },
+  {
+   "n": "聖彌額爾岩教堂",
+   "d": "立在火山岩柱頂端的小教堂。",
+   "town": "法國/勒皮",
+   "rank": 0,
+   "lng": 3.8825,
+   "lat": 45.05
+  },
+  {
+   "n": "勒皮主教座堂",
+   "d": "法國聖雅各之路的起點。",
+   "town": "法國/勒皮",
+   "rank": 1,
+   "lng": 3.8847,
+   "lat": 45.0456,
+   "wiki": "勒皮主教座堂",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Cath%C3%A9drale_Le_Puy-en-Velay.JPEG/500px-Cath%C3%A9drale_Le_Puy-en-Velay.JPEG?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "勒皮主教座堂（Cathédrale Notre-Dame du Puy）是天主教勒皮教區的主教座堂，位於法國奧弗涅大區上盧瓦爾省的省會勒皮。它在查理曼時代之前已經是朝聖中心，是前往聖地牙哥-德孔波斯特拉朝聖之路的組成部分。它是法國的國家歷史文物，1998年作為通往聖地牙哥-德孔波斯特拉之路的一部分列為世界遺產。"
+  },
+  {
+   "n": "多姆山",
+   "d": "搭齒軌火車登上的火山，俯瞰火山鏈。",
+   "town": "法國/克萊蒙費朗",
+   "rank": 0,
+   "lng": 2.9625,
+   "lat": 45.7719,
+   "wiki": "多姆山",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Aerial_image_of_Puy_de_D%C3%B4me_%28view_from_the_west%29.jpg/500px-Aerial_image_of_Puy_de_D%C3%B4me_%28view_from_the_west%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "多姆山（法語：Puy-de-Dôme，法語：[pɥi də dom] ；奧克語：lo Puèi de Doma、lo Puèi Domat）是法國的火山穹丘，也是謝訥德皮地區最年輕的火山及最高點，距離克萊蒙費朗約10公里，多姆山省即以其命名。"
+  },
+  {
+   "n": "雷島",
+   "d": "白牆綠窗、適合騎單車的小島。",
+   "town": "法國/雷島",
+   "rank": 0,
+   "lng": -1.4167,
+   "lat": 46.2,
+   "wiki": "雷岛",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Ile-de-Re_vue_du_ciel.JPG/500px-Ile-de-Re_vue_du_ciel.JPG?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "雷島（法語：Île de Ré，法語發音：[il də ʁe]；波瓦圖方言：Ile de Rét）位於法國西部比斯開灣中，屬於濱海夏宏特省行政管轄範圍內。一座長達3公里的拱形橋將雷島同大陸連接起來。由濱海夏宏特省省會荷榭勒市中心乘車20分鐘就可到達雷島。因為遍布島上的白色房子和海岸線上的曬鹽場，雷島又被稱為「銀島」。"
+  },
+  {
+   "n": "狂人國",
+   "d": "以大型歷史實景秀聞名的主題樂園。",
+   "town": "法國/萊塞佩斯",
+   "rank": 0,
+   "lng": -0.9321,
+   "lat": 46.8933,
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Le_Secret_de_la_Lance.jpg/500px-Le_Secret_de_la_Lance.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   }
  ],
  "foods": [
@@ -2162,10 +3073,22 @@
    "lat": 43.61147
   },
   {
+   "n": "皮卡第薄餅捲",
+   "town": "法國/亞眠",
+   "lng": 2.2957,
+   "lat": 49.89417
+  },
+  {
    "n": "沙特爾肉派",
    "town": "法國/沙特爾",
    "lng": 1.48814,
    "lat": 48.44386
+  },
+  {
+   "n": "尼姆鱈魚泥",
+   "town": "法國/尼姆",
+   "lng": 4.36007,
+   "lat": 43.83742
   },
   {
    "n": "聖馬洛可麗餅",
@@ -2304,6 +3227,138 @@
    "town": "法國/里克維爾",
    "lng": 7.29801,
    "lat": 48.16608
+  },
+  {
+   "n": "尚蒂伊鮮奶油",
+   "town": "法國/尚蒂伊",
+   "lng": 2.46367,
+   "lat": 49.19317
+  },
+  {
+   "n": "普羅旺斯蔬菜蒜泥醬",
+   "town": "法國/戈爾德",
+   "lng": 5.2002,
+   "lat": 43.91106
+  },
+  {
+   "n": "萊博德普羅旺斯橄欖油",
+   "town": "法國/萊博德普羅旺斯",
+   "lng": 4.79503,
+   "lat": 43.74365
+  },
+  {
+   "n": "卡西斯白酒",
+   "town": "法國/卡西斯",
+   "lng": 5.53963,
+   "lat": 43.21404
+  },
+  {
+   "n": "亞爾薩斯白酒",
+   "town": "法國/埃吉桑",
+   "lng": 7.30796,
+   "lat": 48.0448
+  },
+  {
+   "n": "阿卡雄生蠔",
+   "town": "法國/阿卡雄",
+   "lng": -1.17,
+   "lat": 44.66164
+  },
+  {
+   "n": "羅卡馬杜爾山羊起司",
+   "town": "法國/羅卡馬杜爾",
+   "lng": 1.61817,
+   "lat": 44.79955
+  },
+  {
+   "n": "奶酪馬鈴薯泥",
+   "town": "法國/孔克",
+   "lng": 2.39817,
+   "lat": 44.59955
+  },
+  {
+   "n": "洛克福起司",
+   "town": "法國/米約",
+   "lng": 3.07776,
+   "lat": 44.10067
+  },
+  {
+   "n": "伊瓦爾湖鱸魚排",
+   "town": "法國/伊瓦爾",
+   "lng": 6.32545,
+   "lat": 46.36933
+  },
+  {
+   "n": "佩魯日糖餅",
+   "town": "法國/佩魯日",
+   "lng": 5.17946,
+   "lat": 45.90343
+  },
+  {
+   "n": "康卡勒生蠔",
+   "town": "法國/康卡勒",
+   "lng": -1.8507,
+   "lat": 48.67717
+  },
+  {
+   "n": "布列塔尼奶油酥",
+   "town": "法國/坎佩爾",
+   "lng": -4.10248,
+   "lat": 47.99603
+  },
+  {
+   "n": "希農紅酒",
+   "town": "法國/希農",
+   "lng": 0.24021,
+   "lat": 47.16672
+  },
+  {
+   "n": "艾培涅香檳",
+   "town": "法國/艾培涅",
+   "lng": 3.95287,
+   "lat": 49.04256
+  },
+  {
+   "n": "特魯瓦內臟腸",
+   "town": "法國/特魯瓦",
+   "lng": 4.07463,
+   "lat": 48.29716
+  },
+  {
+   "n": "科利烏爾鯷魚",
+   "town": "法國/科利烏爾",
+   "lng": 3.08316,
+   "lat": 42.52505
+  },
+  {
+   "n": "巴約訥火腿",
+   "town": "法國/巴約訥",
+   "lng": -1.47367,
+   "lat": 43.49451
+  },
+  {
+   "n": "巴斯克杏仁馬卡龍",
+   "town": "法國/聖讓德呂茲",
+   "lng": -1.66369,
+   "lat": 43.38722
+  },
+  {
+   "n": "埃斯佩萊特辣椒",
+   "town": "法國/埃斯佩萊特",
+   "lng": -1.44808,
+   "lat": 43.34117
+  },
+  {
+   "n": "勒皮綠扁豆",
+   "town": "法國/勒皮",
+   "lng": 3.88555,
+   "lat": 45.04597
+  },
+  {
+   "n": "奧弗涅藍紋起司",
+   "town": "法國/克萊蒙費朗",
+   "lng": 3.08194,
+   "lat": 45.77746
   }
  ],
  "towns": {
@@ -2836,6 +3891,447 @@
     43.8978779,
     6.1620045,
     6.2959478
+   ]
+  },
+  "法國/尚蒂伊": {
+   "osm": "relation1415878",
+   "bb": [
+    49.1565925,
+    49.2033513,
+    2.4476592,
+    2.5273794
+   ]
+  },
+  "法國/普羅萬": {
+   "osm": "relation402221",
+   "bb": [
+    48.5405249,
+    48.5852675,
+    3.2476151,
+    3.3214076
+   ]
+  },
+  "法國/戈爾德": {
+   "osm": "relation107957",
+   "bb": [
+    43.8601211,
+    43.9547344,
+    5.1595016,
+    5.2490699
+   ]
+  },
+  "法國/魯西永": {
+   "osm": "relation108073",
+   "bb": [
+    43.8606686,
+    43.9309253,
+    5.2457731,
+    5.3353366
+   ]
+  },
+  "法國/瓦倫索勒": {
+   "osm": "relation1373073",
+   "bb": [
+    43.7888989,
+    43.8880854,
+    5.8245155,
+    6.0538031
+   ]
+  },
+  "法國/萊博德普羅旺斯": {
+   "osm": "relation422129",
+   "bb": [
+    43.7285773,
+    43.7696561,
+    4.7668968,
+    4.843194
+   ]
+  },
+  "法國/聖雷米": {
+   "osm": "relation103755",
+   "bb": [
+    43.733239,
+    43.8298999,
+    4.7643648,
+    4.926652
+   ]
+  },
+  "法國/卡西斯": {
+   "osm": "relation76425",
+   "bb": [
+    43.1884732,
+    43.2487231,
+    5.5063193,
+    5.5945199
+   ]
+  },
+  "法國/聖保羅德旺斯": {
+   "osm": "relation78857",
+   "bb": [
+    43.6728768,
+    43.7122798,
+    7.0956397,
+    7.143548
+   ]
+  },
+  "法國/艾格莫爾特": {
+   "osm": "relation272287",
+   "bb": [
+    43.4958113,
+    43.5920372,
+    4.0760703,
+    4.2442867
+   ]
+  },
+  "法國/埃吉桑": {
+   "osm": "relation79442",
+   "bb": [
+    48.0240327,
+    48.0515072,
+    7.2412792,
+    7.351854
+   ]
+  },
+  "法國/凱塞爾貝格": {
+   "osm": "relation83359",
+   "bb": [
+    48.124922,
+    48.1889242,
+    7.2013797,
+    7.2727996
+   ]
+  },
+  "法國/奧爾什維萊": {
+   "osm": "relation68420",
+   "bb": [
+    48.2238004,
+    48.2695171,
+    7.3097262,
+    7.4156745
+   ]
+  },
+  "法國/牟羅茲": {
+   "osm": "relation38246",
+   "bb": [
+    47.7218791,
+    47.7833721,
+    7.282494,
+    7.3686272
+   ]
+  },
+  "法國/阿卡雄": {
+   "osm": "relation109382",
+   "bb": [
+    44.6387675,
+    44.6646925,
+    -1.2051148,
+    -1.1390026
+   ]
+  },
+  "法國/蒙蒂尼亞克": {
+   "osm": "relation1735470",
+   "bb": [
+    45.028775,
+    45.099863,
+    1.105942,
+    1.212042
+   ]
+  },
+  "法國/羅卡馬杜爾": {
+   "osm": "relation124353",
+   "bb": [
+    44.7811073,
+    44.8585765,
+    1.5590123,
+    1.6940295
+   ]
+  },
+  "法國/拉羅屈埃加雅克": {
+   "osm": "relation1844309",
+   "bb": [
+    44.8053454,
+    44.8346491,
+    1.1785162,
+    1.2212489
+   ]
+  },
+  "法國/聖西爾拉波皮": {
+   "osm": "relation123480",
+   "bb": [
+    44.4252772,
+    44.4783486,
+    1.6034005,
+    1.7012984
+   ]
+  },
+  "法國/孔克": {
+   "osm": "relation2565231",
+   "bb": [
+    44.556183,
+    44.628605,
+    2.367709,
+    2.464032
+   ]
+  },
+  "法國/米約": {
+   "osm": "relation74109",
+   "bb": [
+    44.0166725,
+    44.1798501,
+    2.9906445,
+    3.2448582
+   ]
+  },
+  "法國/科爾德敘謝爾": {
+   "osm": "relation1608230",
+   "bb": [
+    44.0458612,
+    44.0915396,
+    1.937606,
+    1.9855694
+   ]
+  },
+  "法國/韋澤萊": {
+   "osm": "relation2399800",
+   "bb": [
+    47.423567,
+    47.477107,
+    3.673683,
+    3.755812
+   ]
+  },
+  "法國/蒙巴爾": {
+   "osm": "relation145933",
+   "bb": [
+    47.6038355,
+    47.7137899,
+    4.2784965,
+    4.4099952
+   ]
+  },
+  "法國/朗香": {
+   "osm": "relation152372",
+   "bb": [
+    47.6912715,
+    47.7410819,
+    6.5868808,
+    6.6876965
+   ]
+  },
+  "法國/伊瓦爾": {
+   "osm": "relation105995",
+   "bb": [
+    46.3529303,
+    46.3716747,
+    6.3154271,
+    6.3488951
+   ]
+  },
+  "法國/佩魯日": {
+   "osm": "relation149442",
+   "bb": [
+    45.8436775,
+    45.9139349,
+    5.1471894,
+    5.2111173
+   ]
+  },
+  "法國/迪南": {
+   "osm": "relation7858571",
+   "bb": [
+    48.4256222,
+    48.4684331,
+    -2.0742787,
+    -2.0322581
+   ]
+  },
+  "法國/康卡勒": {
+   "osm": "relation108303",
+   "bb": [
+    48.6569824,
+    48.7220079,
+    -1.8939263,
+    -1.8260351
+   ]
+  },
+  "法國/佩羅斯吉雷克": {
+   "osm": "relation410179",
+   "bb": [
+    48.7865351,
+    48.9007882,
+    -3.662154,
+    -3.4047827
+   ]
+  },
+  "法國/坎佩爾": {
+   "osm": "relation296095",
+   "bb": [
+    47.9301354,
+    48.0659873,
+    -4.1821835,
+    -4.0123181
+   ]
+  },
+  "法國/昂熱": {
+   "osm": "relation178351",
+   "bb": [
+    47.4373546,
+    47.5262993,
+    -0.6176931,
+    -0.5082737
+   ]
+  },
+  "法國/豐特弗洛": {
+   "osm": "relation272371",
+   "bb": [
+    47.1595779,
+    47.2037076,
+    -0.0146558,
+    0.0665017
+   ]
+  },
+  "法國/希農": {
+   "osm": "relation105284",
+   "bb": [
+    47.1308976,
+    47.2075624,
+    0.1888891,
+    0.2976345
+   ]
+  },
+  "法國/肖蒙": {
+   "osm": "relation1537612",
+   "bb": [
+    47.4357899,
+    47.4935733,
+    1.1553299,
+    1.2379965
+   ]
+  },
+  "法國/舍韋尼": {
+   "osm": "relation568889",
+   "bb": [
+    47.4467893,
+    47.5135649,
+    1.4099294,
+    1.505718
+   ]
+  },
+  "法國/布爾日": {
+   "osm": "relation50312",
+   "bb": [
+    47.0259507,
+    47.1300959,
+    2.3239701,
+    2.4719573
+   ]
+  },
+  "法國/艾培涅": {
+   "osm": "relation417327",
+   "bb": [
+    49.0179757,
+    49.0602842,
+    3.8627709,
+    3.9936504
+   ]
+  },
+  "法國/特魯瓦": {
+   "osm": "relation414972",
+   "bb": [
+    48.2663185,
+    48.3185905,
+    4.0411689,
+    4.1111417
+   ]
+  },
+  "法國/凡爾登": {
+   "osm": "relation918574",
+   "bb": [
+    49.1126206,
+    49.1753296,
+    5.2809679,
+    5.4408527
+   ]
+  },
+  "法國/朗斯": {
+   "osm": "relation1175586",
+   "bb": [
+    50.4194096,
+    50.4594009,
+    2.7867191,
+    2.8516736
+   ]
+  },
+  "法國/科利烏爾": {
+   "osm": "relation18409",
+   "bb": [
+    42.4832453,
+    42.5341084,
+    3.0495074,
+    3.0994238
+   ]
+  },
+  "法國/巴約訥": {
+   "osm": "relation166713",
+   "bb": [
+    43.4498733,
+    43.5188846,
+    -1.5048438,
+    -1.417261
+   ]
+  },
+  "法國/聖讓德呂茲": {
+   "osm": "relation166727",
+   "bb": [
+    43.3651663,
+    43.4222395,
+    -1.6698688,
+    -1.5971327
+   ]
+  },
+  "法國/埃斯佩萊特": {
+   "osm": "relation166904",
+   "bb": [
+    43.2690671,
+    43.3761079,
+    -1.4797621,
+    -1.4241376
+   ]
+  },
+  "法國/勒皮": {
+   "osm": "relation120067",
+   "bb": [
+    44.998906,
+    45.0575972,
+    3.8610658,
+    3.9336399
+   ]
+  },
+  "法國/克萊蒙費朗": {
+   "osm": "relation110866",
+   "bb": [
+    45.7556824,
+    45.8183838,
+    3.0532561,
+    3.1721761
+   ]
+  },
+  "法國/雷島": {
+   "osm": "relation112857",
+   "bb": [
+    46.1893276,
+    46.2081681,
+    -1.4005333,
+    -1.3422825
+   ]
+  },
+  "法國/萊塞佩斯": {
+   "osm": "relation166848",
+   "bb": [
+    46.864902,
+    46.9203137,
+    -0.9540573,
+    -0.8517296
    ]
   }
  }

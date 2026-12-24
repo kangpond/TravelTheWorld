@@ -102,7 +102,8 @@ async function api(url) {
       apiCache.data[url] = j;
       fetched.add(url);
       if (++apiDirty % 20 === 0) apiCache.save();
-      await sleep(1100);
+      // 維基：沒附聯絡方式的程式每分鐘限 10 次；Nominatim 每秒 1 次
+      await sleep(/wikipedia\.org|wikidata\.org/.test(url) ? 6600 : 1100);
       return j;
     }
     if (res.status !== 429 && res.status < 500) throw new Error(res.status + ' ' + url.slice(0, 120));
@@ -257,7 +258,8 @@ const pick = (key, page) => page && page.coords.find((c) => inTown(key, c));
 const spots = [];
 for (const [key, v] of Object.entries(CURATED)) {
   // 第四欄 at：人工指定的 [緯度, 經度]；有指定時只在第三欄有寫條目名稱的情況下才連到維基
-  v.spots.forEach(([name, desc, wiki, at], i) => spots.push({ key, name, desc, rank: i, q: wiki || name, at, hasWiki: !!wiki }));
+  // 第五欄 img：沒有中文條目時用的照片網址（維基共享資源）
+  v.spots.forEach(([name, desc, wiki, at, img], i) => spots.push({ key, name, desc, rank: i, q: wiki || name, at, hasWiki: !!wiki, img }));
 }
 
 // 2a) 直接用景點名稱當條目名稱
@@ -331,6 +333,7 @@ for (const s of spots) {
     // 靠搜尋對到的條目主題可能和景點不完全相同，摘要就不放進卡片
     if (s.page.extract && !s.viaSearch) pin.x = s.page.extract;
   }
+  if (!pin.img && s.img) pin.img = s.img;
   pins.push(pin);
 }
 
@@ -433,7 +436,8 @@ try { const old = JSON.parse(readFileSync(reportFile, 'utf8')); if (old.byCountr
 for (const cc of RUN_CC) {
   const of = (list) => list.filter((x) => CC[x.split(' ')[0]] === cc);
   all[cc] = { viaSearch: of(report.viaSearch), viaOsm: of(report.viaOsm), dropped: of(report.dropped), far: of(far),
-    towns: Object.fromEntries(Object.entries(towns).filter(([k]) => CC[k] === cc && CURATED[k].q).map(([k, t]) => [k, t.found])) };
+    towns: Object.fromEntries(Object.entries(towns).filter(([k]) => CC[k] === cc && CURATED[k].q).map(([k, t]) => [k, t.found])),
+    bb: Object.fromEntries(Object.entries(towns).filter(([k]) => CC[k] === cc).map(([k, t]) => [k, t.bb])) };
 }
 writeFileSync(reportFile, JSON.stringify({ byCountry: all }, null, 1), 'utf8');
 console.log(`景點 ${spots.length} 個 → 圖釘 ${pins.length} 個（搜尋對到 ${report.viaSearch.length}、OSM 對到 ${report.viaOsm.length}）；對不到 ${report.dropped.length} 個；美食圖釘 ${foodPins.length} 個`);

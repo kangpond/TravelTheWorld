@@ -533,6 +533,37 @@
    "x": "塞斯提烏斯金字塔（義大利語：Piramide di Caio Cestio或Piramide Cestia）是義大利羅馬的一座古代金字塔，靠近聖保祿門和新教公墓。它坐落在兩條古代道路的交叉點：奧斯迪亞大道和Via della Marmorata。由於塞斯提烏斯金字塔與城防工事結合在一起，它是當今保存最完好的羅馬古建築之一。"
   },
   {
+   "n": "法爾內西納別墅",
+   "d": "拉斐爾的濕壁畫《加拉泰亞》。",
+   "town": "義大利/羅馬",
+   "rank": 49,
+   "lng": 12.4675,
+   "lat": 41.8936,
+   "wiki": "法爾內西納別墅",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Loggia_of_Psyche_%28Villa_Farnesina%2C_Rome%29.jpg/500px-Loggia_of_Psyche_%28Villa_Farnesina%2C_Rome%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "法爾內西納別墅（義大利語：Villa Farnesina）是位於義大利中部羅馬特拉斯提弗列的一座修建於文藝復興時期的別墅。別墅修建於1506年至1510年期間。眾多藝術家，包括拉斐爾等都曾在別墅留下自己的作品。1577年，別墅成為法爾內塞家族的財產。現在別墅是義大利政府的財產，並且對一般遊人開放。"
+  },
+  {
+   "n": "神廟遺址聖母堂",
+   "d": "羅馬少見的哥德式教堂，有米開朗基羅雕像。",
+   "town": "義大利/羅馬",
+   "rank": 50,
+   "lng": 12.4783,
+   "lat": 41.8981,
+   "wiki": "神庙遗址圣母堂",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Santa_Maria_sopra_Minerva.jpg/500px-Santa_Maria_sopra_Minerva.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "神廟遺址聖母堂（拉丁語：Basilica Sanctae Mariae supra Minervam, 義大利語：Basilica di Santa Maria sopra Minerva）是義大利羅馬的一座重要的天主教道明會聖堂，具有次級聖殿的地位。"
+  },
+  {
+   "n": "蒙特馬爾蒂尼中心",
+   "d": "古代雕像與舊發電廠機具並陳。",
+   "town": "義大利/羅馬",
+   "rank": 51,
+   "lng": 12.4783,
+   "lat": 41.8664,
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Le_mus%C3%A9e_de_la_centrale_Montemartini_%28Rome%29_%2834321364485%29.jpg/500px-Le_mus%C3%A9e_de_la_centrale_Montemartini_%28Rome%29_%2834321364485%29.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
    "n": "聖母百花大教堂",
    "d": "紅色大圓頂是佛羅倫斯的象徵。",
    "town": "義大利/佛羅倫斯",
@@ -757,6 +788,17 @@
    "wiki": "菲耶索莱",
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Florence_vue_depuis_Fiesole.JPG/500px-Florence_vue_depuis_Fiesole.JPG?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "x": "菲耶索萊（義大利語：Fiesole）是義大利托斯卡納大區佛羅倫斯廣域市的一個市鎮。面積42km2，人口14113人。"
+  },
+  {
+   "n": "布蘭卡契禮拜堂",
+   "d": "馬薩喬開啟文藝復興的濕壁畫。",
+   "town": "義大利/佛羅倫斯",
+   "rank": 21,
+   "lng": 11.2436,
+   "lat": 43.7677,
+   "wiki": "布兰卡契小堂",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Cappella_brancacci_00.JPG/500px-Cappella_brancacci_00.JPG?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "布蘭卡契小堂（義大利語：Capella dei Brancacci）是聖母聖衣聖殿內的一座天主教小堂，由於其繪畫時代有時被稱為「文藝復興初期的西斯廷小堂」。布蘭卡契小堂的設計者是彼得·布蘭卡奇，始建於1386年。公眾進入需要通過鄰近的修道院（由伯魯乃列斯基設計）。"
   },
   {
    "n": "聖馬可廣場",
@@ -1173,6 +1215,15 @@
    "x": "國立蒙札賽車場（簡稱蒙札賽道，Autodromo Nazionale Monza）是位於義大利米蘭北部的蒙札附近的一座賽車場，於1922年9月3日啟用，經過歷次整修，現在可容納113,860名觀眾觀賽。在這個賽車場內舉行的最大型賽事是世界一級方程式錦標賽義大利大獎賽，並且在其建成後就成為了一級方程式賽車的舉辦地。"
   },
   {
+   "n": "普拉達基金會",
+   "d": "庫哈斯改造的當代藝術園區。",
+   "town": "義大利/米蘭",
+   "rank": 16,
+   "lng": 9.2048,
+   "lat": 45.444,
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Fondazione_Prada%2C_Milan.jpg/500px-Fondazione_Prada%2C_Milan.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
    "n": "蛋堡",
    "d": "海邊小島上的城堡。",
    "town": "義大利/拿坡里",
@@ -1324,6 +1375,26 @@
    "lat": 40.849
   },
   {
+   "n": "聖嘉勒修道院",
+   "d": "彩繪磁磚的迴廊。",
+   "town": "義大利/拿坡里",
+   "rank": 14,
+   "lng": 14.2531,
+   "lat": 40.8465,
+   "wiki": "圣嘉勒圣殿 (那不勒斯)",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/NapoliSantaChiaraDaSanMartino.jpg/500px-NapoliSantaChiaraDaSanMartino.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "聖嘉勒聖殿（Basilica di Santa Chiara）是義大利南部城市那不勒斯的一座天主教宗座聖殿，連同修道院、墓地和考古博物館，形成一組宗教建築群。 教堂風格最初為哥德式，17-18世紀改建為巴洛克式，二戰遭盟軍轟炸毀於大火，1953年重建。鐘樓獨立於主體建築。"
+  },
+  {
+   "n": "聖雅納略地下墓穴",
+   "d": "南義最大的早期基督教墓穴。",
+   "town": "義大利/拿坡里",
+   "rank": 15,
+   "lng": 14.2476,
+   "lat": 40.8642,
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Catacombe_di_San_Gennaro_021.jpg/500px-Catacombe_di_San_Gennaro_021.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
    "n": "龐貝",
    "d": "被維蘇威火山灰掩埋的古羅馬城市。",
    "town": "義大利/龐貝",
@@ -1333,6 +1404,17 @@
    "wiki": "庞贝",
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Theathres_of_Pompeii.jpg/500px-Theathres_of_Pompeii.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "x": "龐貝（拉丁語：Pompeii、[pɔmˈpei̯.iː]）是位於今義大利坎帕尼亞大區拿坡里附近的龐貝市轄區內的古羅馬古城。與赫庫蘭尼姆、斯塔比亞及周邊多座別墅一樣，該城於西元79年維蘇威火山爆發時被厚達4至6米（13至20英尺）的火山灰與浮石掩埋。 龐貝在火山灰中得以大量保存，猶如時間凝結於遭掩埋的瞬間，成為研究古羅馬文化的重要實證資料。"
+  },
+  {
+   "n": "神秘別墅",
+   "d": "龐貝最精彩的紅底壁畫。",
+   "town": "義大利/龐貝",
+   "rank": 1,
+   "lng": 14.4774,
+   "lat": 40.7537,
+   "wiki": "神秘別墅",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Villa_of_the_Mysteries_in_Pompeii.jpg/500px-Villa_of_the_Mysteries_in_Pompeii.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "神秘別墅（義大利語：Villa dei Misteri）是位於義大利南部龐貝古城遺跡西北400米處的一座保存完好的郊區羅馬別墅遺跡。在79年的維蘇威火山噴發中，神秘別墅雖然被火山灰所覆蓋，但只收到輕微損傷，大部分牆壁和天花板保存完好，特別是壁畫幾乎毫髮無傷。神秘別墅以其精密的壁畫而聞名。可以自龐貝到達神秘別墅。"
   },
   {
    "n": "比薩斜塔",
@@ -1551,6 +1633,28 @@
    "x": "博洛尼亞聖斯德望聖殿（Santo Stefano）是義大利城市博洛尼亞的宗教建築群，位於同名廣場，當地人稱為「七教堂」（Sette Chiese）。 相傳這裡的教堂最早在5世紀由主教聖白托略所建，興建在過去的艾西斯廟宇上。聖若望洗者教堂可追溯到8世紀，聖墓教堂可追溯到5世紀，而天主聖三教堂建於13世紀。"
   },
   {
+   "n": "波隆那柱廊",
+   "d": "綿延數十公里的世界遺產。",
+   "town": "義大利/波隆那",
+   "rank": 6,
+   "lng": 11.3328,
+   "lat": 44.4914,
+   "wiki": "波隆納拱廊",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Portici-1.jpg/500px-Portici-1.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "波隆納拱廊（The Porticoes of Bologna）是位於義大利博洛尼亞的門廊建築群。門廊的總長度超過了38公里，如果把中世紀城牆外的門廊也考慮在內，則長度可達53公里。 波隆納拱廊基本上是私人建造。目前已知的第一個門廊建於1041年。由於其文化和藝術意義，波隆納拱廊在2021年被宣布為聯合國教科文組織的世界遺產。"
+  },
+  {
+   "n": "阿奇吉納西歐宮",
+   "d": "木造的古老解剖劇場。",
+   "town": "義大利/波隆那",
+   "rank": 7,
+   "lng": 11.3436,
+   "lat": 44.4922,
+   "wiki": "阿奇吉纳西欧宫",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Bologna%2C_Archiginnasio_02.JPG/500px-Bologna%2C_Archiginnasio_02.JPG?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "阿奇吉納西歐宮（義大利語：Archiginnasio di Bologna）是義大利北部城市博洛尼亞最重要的建築之一，曾是博洛尼亞大學的主樓，現在是市立阿奇吉納西歐圖書館（Biblioteca comunale dell'Archiginnasio）。"
+  },
+  {
    "n": "安托內利尖塔",
    "d": "杜林的地標，內有電影博物館。",
    "town": "義大利/杜林",
@@ -1635,6 +1739,17 @@
    "x": "維納利亞宮 (義大利語：Reggia di Venaria Reale)是位於義大利都靈的一座建築，也曾是都靈王宮之一。維納利亞宮是薩伏依王室居所之一，在1997年被列入世界文化遺產名單名單。"
   },
   {
+   "n": "聖彌額爾修道院",
+   "d": "《玫瑰的名字》靈感來源的山頂修院。",
+   "town": "義大利/杜林",
+   "rank": 8,
+   "lng": 7.3435,
+   "lat": 45.098,
+   "wiki": "聖彌額爾修道院",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/7/70/Sacra_di_San_Michele_2.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "x": "聖彌額爾修道院（義大利語：sacra di San Michele）是位於義大利北部的一座修道院，是皮埃蒙特地區的地標性建築之一。在羅馬帝國時期，這裡曾是一座軍事要塞。而現在的修道院則大約建於10世紀末期。"
+  },
+  {
    "n": "阿瑪菲主教座堂",
    "d": "大階梯上的阿拉伯諾曼式教堂。",
    "town": "義大利/阿瑪菲",
@@ -1689,6 +1804,15 @@
    "x": "蘇連多（又譯蘇蓮托；義大利語：Sorrento，發音：[sorˈrɛnto]；拿坡里語：Surriento）是義大利坎帕尼亞區下的一個市鎮，人口約為16,500人。索倫托位於蘇連多半島北岸，瀕拿坡里灣，北距拿坡里27公里，是一個觀光勝地。"
   },
   {
+   "n": "眾神之路",
+   "d": "俯瞰阿瑪菲海岸的健行步道。",
+   "town": "義大利/阿瑪菲",
+   "rank": 5,
+   "lng": 14.5266,
+   "lat": 40.6283,
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Sentiero_degli_dei_vista.JPG/500px-Sentiero_degli_dei_vista.JPG?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
    "n": "五漁村",
    "d": "五個彩色懸崖漁村，世界遺產。",
    "town": "義大利/五漁村",
@@ -1698,6 +1822,61 @@
    "wiki": "五渔村",
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Vernazza_and_the_sea%2C_Cinque_Terre%2C_Italy.jpg/500px-Vernazza_and_the_sea%2C_Cinque_Terre%2C_Italy.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "x": "五漁村（義大利語：Cinque Terre），又稱五鄉地、五色漁村，位於義大利利古里亞大區拉斯佩齊亞省海沿岸地區，是濱海蒙特羅索、韋爾納扎、科爾尼利亞、馬納羅拉及里奧馬焦雷等五個村鎮的統稱。1997年，五漁村和韋內雷港、帕爾馬里亞島、蒂諾島、蒂內托島一起被聯合國教科文組織列入世界文化遺產名錄，1999年被闢為國家公園。"
+  },
+  {
+   "n": "馬納羅拉",
+   "d": "最經典的五漁村夕景。",
+   "town": "義大利/五漁村",
+   "rank": 1,
+   "lng": 9.75,
+   "lat": 44.1,
+   "wiki": "马纳罗拉",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/1_manarola_evening_2012.jpg/500px-1_manarola_evening_2012.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "馬納羅拉（義大利語：Manarola），是義大利北部利古里亞大區拉斯佩齊亞省里奧馬焦雷市鎮內的村莊，著名的旅遊勝地五漁村中的一個。 傳統上，馬納羅拉的主要產業是捕魚和釀酒。近年來，馬納羅拉和鄰近的村鎮成為熱門旅遊目的地，特別是在夏季。"
+  },
+  {
+   "n": "韋爾納扎",
+   "d": "天然小港與瞭望塔。",
+   "town": "義大利/五漁村",
+   "rank": 2,
+   "lng": 9.6833,
+   "lat": 44.1333,
+   "wiki": "韦尔纳扎",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Vernazza_and_the_sea%2C_Cinque_Terre%2C_Italy.jpg/500px-Vernazza_and_the_sea%2C_Cinque_Terre%2C_Italy.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "韋爾納扎（義大利語：Vernazza）是義大利西北部利古里亞大區拉斯佩齊亞省的一個市鎮，是五漁村中的城鎮之一。面積12平方公里，人口1001人（2007年12月31日）。"
+  },
+  {
+   "n": "里奧馬焦雷",
+   "d": "沿峽谷層疊的彩屋。",
+   "town": "義大利/五漁村",
+   "rank": 3,
+   "lng": 9.75,
+   "lat": 44.1,
+   "wiki": "里奥马焦雷",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Liguria_5Terre3_tango7174.jpg/500px-Liguria_5Terre3_tango7174.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "里奧馬焦雷（利古里亞語：Rimazùu，義大利語：Riomaggiore）是義大利西部拉斯佩齊亞省的一個市鎮，位於利古里亞海東北岸的一個河谷地帶，根據傳說，此鎮起源於公元八世紀希臘逃犯為了逃避東羅馬帝國皇帝的追殺，在此避難。里奧馬焦雷因鎮上的房屋被塗上傳統色彩而聞名於世。"
+  },
+  {
+   "n": "蒙特羅索",
+   "d": "五村中唯一有大沙灘。",
+   "town": "義大利/五漁村",
+   "rank": 4,
+   "lng": 9.6542,
+   "lat": 44.1458,
+   "wiki": "滨海蒙特罗索",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Monterosso_al_Mare-panorama-convento_dei_cappuccini2-flickr.jpg/500px-Monterosso_al_Mare-panorama-convento_dei_cappuccini2-flickr.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "濱海蒙特羅索（義大利語：Monterosso al Mare）是義大利拉斯佩齊亞省的一個市鎮。總面積11平方公里，人口1527人，人口密度138.8人/平方公里（2009年）。ISTAT代碼為011019。"
+  },
+  {
+   "n": "科爾尼利亞",
+   "d": "懸崖上的葡萄園村落。",
+   "town": "義大利/五漁村",
+   "rank": 5,
+   "lng": 9.7086,
+   "lat": 44.1197,
+   "wiki": "科尔尼利亚",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Corniglia_panorama.jpg/500px-Corniglia_panorama.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "科爾尼利亞 （義大利語：Corniglia）是義大利北部利古里亞大區拉斯佩齊亞省韋爾納扎的一個村莊，人口約150（2016年）。與五漁村的其他地方不同，科爾尼利亞並不直接瀕臨大海。相反，它位於約100米高的岬角頂部，三面環繞著葡萄園和梯田。另有一面是海邊陡峭的懸崖。要進村必須攀登382級的長長的階梯。"
   },
   {
    "n": "藍洞",
@@ -1894,6 +2073,28 @@
    "x": "巴比安內羅別墅（Villa del Balbianello）是位於義大利北部科莫省倫諾的一座別墅。它位於科莫湖西南分支的西岸，Dosso d'Avedo半島的頂端，以其精緻的花園而聞名。"
   },
   {
+   "n": "瓦倫納",
+   "d": "科莫湖東岸最浪漫的漁村。",
+   "town": "義大利/科莫",
+   "rank": 4,
+   "lng": 9.2838,
+   "lat": 46.0108,
+   "wiki": "瓦伦纳",
+   "x": "瓦倫納（義大利語：Varenna），是義大利倫巴第大區萊科省的市鎮，位於科莫湖畔，在米蘭以北60公里（37英哩）、萊科西北20公里處。市鎮面積為11平方公里，2010年人口數量為812人。國家統計（ISTAT）代碼為097084。",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Varenna_20260811.jpg/500px-Varenna_20260811.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+   "n": "卡洛塔別墅",
+   "d": "杜鵑花與卡諾瓦雕塑。",
+   "town": "義大利/科莫",
+   "rank": 5,
+   "lng": 9.2309,
+   "lat": 45.9864,
+   "wiki": "卡洛塔别墅",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Tremezzo_-_Villa_Carlotta.jpg/500px-Tremezzo_-_Villa_Carlotta.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "卡洛塔別墅（Villa Carlotta）是義大利北部科莫省特雷梅佐的一座別墅及植物園，位於科莫湖湖畔，貝拉焦半島對面。別墅連同花園裡的階梯、噴泉和雕塑建於同一時期。它現在是一個博物館，收藏卡諾瓦等人的藝術品。 別墅共有三層，其中兩層對公眾開放。藝術品主要在下層展出，而上層是觀賞湖景、周圍群山以及對岸的貝拉焦的地點。"
+  },
+  {
    "n": "阿爾貝羅貝洛",
    "d": "圓錐屋頂的特魯洛石屋聚落，世界遺產。",
    "town": "義大利/阿爾貝羅貝洛",
@@ -1965,6 +2166,26 @@
    "wiki": "菲諾港",
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Portofino%2C_Liguria_%288859767966%29.jpg/500px-Portofino%2C_Liguria_%288859767966%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "x": "菲諾港（義大利語：Portofino），是義大利熱那亞省利古里亞的一個市鎮，一個小漁村。總面積2.6平方公里，2009年人口493人，人口密度189.6人/平方公里。ISTAT代碼為010044。 菲諾港除了是一個旅遊景點，每年還有Ermenegildo Zegna男裝公司的Zegna盃帆船賽在此舉辦，2006年為第25屆。"
+  },
+  {
+   "n": "卡莫利",
+   "d": "高聳彩色屋牆的漁村。",
+   "town": "義大利/熱那亞",
+   "rank": 5,
+   "lng": 9.1558,
+   "lat": 44.3484,
+   "wiki": "卡莫利",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Camogli-102-2004-gje.jpg/500px-Camogli-102-2004-gje.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "卡莫利（義大利語：Camogli），是義大利熱那亞省的一個市鎮，位於利古里亞海岸的天堂灣,是一處典型的海濱旅遊小鎮，以港口和海岸線五顏六色的建築而聞名。總面積9.9平方公里，人口5621人，人口密度567.8人/平方公里（2009年）。ISTAT代碼為010007。"
+  },
+  {
+   "n": "聖弗魯托索修道院",
+   "d": "只能搭船或步行到達的海灣修院。",
+   "town": "義大利/熱那亞",
+   "rank": 6,
+   "lng": 9.1752,
+   "lat": 44.3165,
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Camogli_-_Abbazia_di_San_Fruttuoso_-_2023-09-17_14-03-21_001.jpg/500px-Camogli_-_Abbazia_di_San_Fruttuoso_-_2023-09-17_14-03-21_001.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
    "n": "聖維塔教堂",
@@ -2044,6 +2265,28 @@
    "x": "帕爾馬主教座堂是一座天主教的主教座堂，位於義大利艾米利亞-羅馬涅大區的帕爾馬。這是一座重要的義大利羅曼式主教座堂。穹頂的幻覺壁畫極具影響力，出自文藝復興畫家科雷吉歐之手。"
   },
   {
+   "n": "帕爾馬洗禮堂",
+   "d": "粉紅大理石的八角建築。",
+   "town": "義大利/帕爾馬",
+   "rank": 1,
+   "lng": 10.3304,
+   "lat": 44.8031,
+   "wiki": "帕尔马洗礼堂",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Battistero_di_Parma_-_Vista_Ingresso.jpg/500px-Battistero_di_Parma_-_Vista_Ingresso.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "帕爾馬洗禮堂 (義大利語：Battistero di Parma) 是義大利帕爾馬的一座宗教建築，帕爾馬主教座堂的洗禮堂。在建築上，它標誌著羅曼式與哥德式風格之間的過渡，被認為居於歐洲最重要的中世紀古蹟之列。 1196年，帕爾馬市議會委託Benedetto Antelami修建帕爾馬洗禮堂。"
+  },
+  {
+   "n": "法爾內塞劇院",
+   "d": "全木造的巴洛克劇場。",
+   "town": "義大利/帕爾馬",
+   "rank": 2,
+   "lng": 10.3258,
+   "lat": 44.8047,
+   "wiki": "法尔内塞剧院",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Parma-teatro-farnese-in-national-gallery.jpg/500px-Parma-teatro-farnese-in-national-gallery.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "法爾內塞劇院（Teatro Farnese）是義大利帕爾馬一座巴洛克風格的劇院。它由Giovanni Battista Aleotti建於1618年。該劇院在二戰期間（1944年）遭盟軍轟炸，幾乎被毀。戰後重建劇院，並於1962年開放。 有人聲稱這是第一個永久性鏡框式舞台劇院。"
+  },
+  {
    "n": "烏爾比諾公爵宮",
    "d": "文藝復興宮殿，世界遺產。",
    "town": "義大利/烏爾比諾",
@@ -2064,6 +2307,17 @@
    "wiki": "奥尔维耶托主教座堂",
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Facciata_del_Duomo_di_Orvieto.JPG/500px-Facciata_del_Duomo_di_Orvieto.JPG?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "x": "奧爾維耶托主教座堂（Duomo di Orvieto）是位於義大利中部翁布里亞大區奧爾維耶托鎮的一座羅馬天主教主教座堂，規模龐大，為托斯卡納哥德式風格，與錫耶納主教座堂相像。"
+  },
+  {
+   "n": "聖帕特里克井",
+   "d": "雙螺旋階梯的深井。",
+   "town": "義大利/奧爾維耶托",
+   "rank": 1,
+   "lng": 12.121,
+   "lat": 42.722,
+   "wiki": "圣帕特里克井",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Pozzo_di_san_patrizio_orvieto_-_panoramio.jpg/500px-Pozzo_di_san_patrizio_orvieto_-_panoramio.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "聖派屈克井是位於義大利城市奧爾維耶托（Orvieto）的一座水利設施，井深62米，建造於1527年至1537年。由小安東尼奧·達·桑加羅（Antonio da Sangallo il Giovane）設計，具有多層門洞和獨立雙螺旋樓梯。"
   },
   {
    "n": "千泉宮",
@@ -2131,6 +2385,17 @@
    "x": "神殿之谷（義大利語：Valle dei Templi、西西里語：Vaddi di li Tempri）是義大利西西里大區阿格里真托市南面一座擁有古希臘神殿遺蹟的山丘。阿格里真托的神殿之谷是希臘境外保存最完好的古希臘神廟群。1997年神殿之谷以「阿格里真托考古區」的名義被聯合國教科文組織列入《世界遺產目錄》。"
   },
   {
+   "n": "土耳其階梯",
+   "d": "白色泥灰岩的階梯海岸。",
+   "town": "義大利/阿格里真托",
+   "rank": 1,
+   "lng": 13.4728,
+   "lat": 37.29,
+   "wiki": "土耳其阶梯",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Scala_dei_Turchi_panorama.jpg/500px-Scala_dei_Turchi_panorama.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "土耳其階梯（義大利語：Scala dei Turchi）是義大利西西里島南部雷阿爾蒙特海岸的一處不同尋常的白色岩石峭壁，靠近恩佩多克萊港。它曾出現在安德烈·卡米萊里關於蒙塔爾巴諾的系列偵探小說中，現已成為一個旅遊景點。 土耳其階梯由泥灰岩構成。它位於兩個沙灘之間，通過階梯形狀的石灰岩岩層到達。"
+  },
+  {
    "n": "奧提伽島",
    "d": "錫拉庫薩的舊城小島。",
    "town": "義大利/錫拉庫薩",
@@ -2148,6 +2413,17 @@
    "rank": 1,
    "lng": 15.2875,
    "lat": 37.0692
+  },
+  {
+   "n": "錫拉庫薩主教座堂",
+   "d": "由希臘神廟改建，柱子還在牆裡。",
+   "town": "義大利/錫拉庫薩",
+   "rank": 2,
+   "lng": 15.2934,
+   "lat": 37.0596,
+   "wiki": "锡拉库萨主教座堂",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/SiracusaCathedral-pjt1.jpg/500px-SiracusaCathedral-pjt1.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "敘拉古主教座堂（Duomo di Siracusa）是義大利西西里島東部城市敘拉古的主要教堂，位於奧提伽島（isola di Ortigia）最高的部分，原本是雅典娜神廟。"
   },
   {
    "n": "聖尼古拉聖殿",
@@ -2213,6 +2489,17 @@
    "x": "布拉耶斯湖 (義大利語：Lago di Braies; 德語：Pragser Wildsee) 是義大利多洛米蒂山區的一個湖泊，屬於博爾扎諾-上阿迪傑自治省的布拉耶斯。 第二次世界大戰末期，這裡曾是將集中營囚犯運送到蒂羅爾的地點。"
   },
   {
+   "n": "五塔峰",
+   "d": "健行與一戰壕溝遺跡。",
+   "town": "義大利/科爾蒂納丹佩佐",
+   "rank": 2,
+   "lng": 12.0521,
+   "lat": 46.5102,
+   "wiki": "五塔山",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Cortina_%2850162425826%29.jpg/500px-Cortina_%2850162425826%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "五塔山（義大利語：Cinque Torri）屬於多洛米蒂山東段，位於聖維托迪卡多雷的西北方，科爾蒂納丹佩佐的西南方。"
+  },
+  {
    "n": "曼托瓦公爵宮",
    "d": "貢扎加家族的宮殿群。",
    "town": "義大利/曼托瓦",
@@ -2241,6 +2528,15 @@
    "rank": 0,
    "lng": 10.6083,
    "lat": 45.4919
+  },
+  {
+   "n": "卡圖盧斯別墅遺址",
+   "d": "半島尖端的古羅馬別墅。",
+   "town": "義大利/西爾苗內",
+   "rank": 1,
+   "lng": 10.6061,
+   "lat": 45.5017,
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Grottoes_of_Catullus_-_Grotte_di_Catullo_%285364%29.jpg/500px-Grottoes_of_Catullus_-_Grotte_di_Catullo_%285364%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
    "n": "十一月四日廣場",
@@ -2309,6 +2605,17 @@
    "x": "恩佐·法拉利博物館（Museo Casa Enzo Ferrari）是一座汽車博物館，位於義大利摩德納，於2012年3月10日開幕，關注法拉利跑車品牌的創始人恩佐·法拉利的生活和工作。"
   },
   {
+   "n": "馬拉內羅法拉利博物館",
+   "d": "法拉利總部旁的跑車展示。",
+   "town": "義大利/摩德納",
+   "rank": 2,
+   "lng": 10.8618,
+   "lat": 44.5297,
+   "wiki": "法拉利博物馆",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Mus%C3%A9e_Ferrari_Maranello_0007.JPG/500px-Mus%C3%A9e_Ferrari_Maranello_0007.JPG?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "法拉利博物館（Museo Ferrari）原名 Galleria Ferrari，是法拉利公司的一家博物館，致力於法拉利跑車品牌。博物館位於法拉利的家鄉，義大利摩德納省馬拉內羅，距離法拉利工廠僅300米。 博物館於1990年2月首次開放，2004年10月增加新館。自1995年以來，法拉利一直經營著這座博物館。總面積現在是2500平方米。"
+  },
+  {
    "n": "貝加莫上城",
    "d": "城牆環繞的山丘舊城。",
    "town": "義大利/貝加莫",
@@ -2336,6 +2643,26 @@
    "wiki": "南蒂罗尔考古学博物馆",
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/BozenArchMuseum.jpg/500px-BozenArchMuseum.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "x": "南提洛考古學博物館（德語：Südtiroler Archäologiemuseum; 義大利語：Museo archeologico dell'Alto Adige）是義大利北部南提洛首府波札諾一個專業的考古學博物館。"
+  },
+  {
+   "n": "修斯山",
+   "d": "歐洲最大的高山草原。",
+   "town": "義大利/波札諾",
+   "rank": 1,
+   "lng": 11.6447,
+   "lat": 46.5411,
+   "wiki": "赛瑟阿尔姆",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Saslonch_udu_da_Mont_de_Seuc.jpg/500px-Saslonch_udu_da_Mont_de_Seuc.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "休斯高原（德語：Seiser Alm；義大利語：Alpe di Siusi；拉定語：Mont Sëuc) 是多羅米提山區的一個高原，也是歐洲最大的高海拔高山草甸（德語：Alm）。它位於義大利北部的南提洛省，是重要的旅遊景點，尤其以滑雪和健行而聞名。"
+  },
+  {
+   "n": "卡雷扎湖",
+   "d": "倒映拉泰馬爾峰的彩虹湖。",
+   "town": "義大利/波札諾",
+   "rank": 2,
+   "lng": 11.575,
+   "lat": 46.4092,
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Carezza_Lake.jpg/500px-Carezza_Lake.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
    "n": "白朗峰天空纜車",
@@ -2377,6 +2704,15 @@
    "wiki": "奥尔恰谷",
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/I_cipressi_della_Val_D%27Orcia.jpg/500px-I_cipressi_della_Val_D%27Orcia.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "x": "歐奇亞谷（Val d'Orcia）是義大利中部托斯卡納大區的一個地區，從西恩納以南的山丘延伸到阿米亞塔山。這片地區的特徵是起伏平緩、精心耕作的丘陵地帶，其間不時穿插著一些山谷，和風景如畫的村鎮，例如皮恩扎（15世紀教宗庇護二世主持重建的「理想城市」）、拉迪克法尼和蒙特爾奇諾，義大利最佳葡萄酒產地）。"
+  },
+  {
+   "n": "奧爾恰谷聖母小教堂",
+   "d": "柏樹間的托斯卡尼經典風景。",
+   "town": "義大利/皮恩札",
+   "rank": 2,
+   "lng": 11.6344,
+   "lat": 43.0708,
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Cap_vitaleta.jpg/500px-Cap_vitaleta.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
    "n": "蒙特普齊亞諾",
@@ -2450,6 +2786,17 @@
    "lat": 39.219
   },
   {
+   "n": "蘇努拉西",
+   "d": "青銅時代的努拉吉石塔聚落。",
+   "town": "義大利/卡利亞里",
+   "rank": 1,
+   "lng": 8.9906,
+   "lat": 39.7058,
+   "wiki": "努拉喜",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Il_Nuraghe_Su_Nuraxi_incantato_%22_Tra_Fiaba_e_Realt%C3%A0_%22_01.JPG/500px-Il_Nuraghe_Su_Nuraxi_incantato_%22_Tra_Fiaba_e_Realt%C3%A0_%22_01.JPG?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "努拉喜（撒丁語：Su Nuraxi 亦或 Su Nuraxi di Barumini），也譯作蘇努拉西，巴魯米尼的努拉吉，是位於義大利薩丁島中坎皮達諾省巴魯米尼市鎮的一處「努拉吉」歷史遺蹟。1997年，「巴魯米尼的努拉吉」成為義大利撒丁島唯一一處被列入聯合國教科文組織世界文化遺產的古蹟。"
+  },
+  {
    "n": "奧斯圖尼",
    "d": "普利亞的白色之城。",
    "town": "義大利/奧斯圖尼",
@@ -2489,6 +2836,515 @@
    "lat": 43.8964,
    "wiki": "圣莱奥",
    "x": "聖萊奧（義大利語：San Leo），是義大利里米尼省的一個市鎮。總面積53.32平方公里，人口3034人，人口密度56.9人/平方公里（2009年）。ISTAT代碼為099025。"
+  },
+  {
+   "n": "聖安蒂莫修道院",
+   "d": "麥田與橄欖樹間的羅馬式修院。",
+   "town": "義大利/蒙塔奇諾",
+   "rank": 0,
+   "lng": 11.5156,
+   "lat": 42.9996,
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Montalcino_-_Sant%27Antimo2.jpg/500px-Montalcino_-_Sant%27Antimo2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+   "n": "阿雷佐聖方濟各聖殿",
+   "d": "皮耶羅的《真十字架傳奇》濕壁畫。",
+   "town": "義大利/阿雷佐",
+   "rank": 0,
+   "lng": 11.8808,
+   "lat": 43.4645,
+   "wiki": "阿雷佐圣方济各圣殿",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Arezzo-Basilica_di_San_Francesco.jpg/500px-Arezzo-Basilica_di_San_Francesco.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "阿雷佐聖方濟各聖殿（Basilica di San Francesco ）是義大利托斯卡納大區阿雷佐的一座重要的天主教禮拜場所，建於中世紀，供奉聖方濟各。 1955年2月，教宗庇護十二世將其升格為宗座聖殿。 除了作為禮拜場所，該堂還是一座國家博物館。 該堂以皮耶羅·德拉·弗朗切斯卡的系列濕壁畫「真十字架傳奇」而著稱。"
+  },
+  {
+   "n": "阿雷佐大廣場",
+   "d": "《美麗人生》的外景地。",
+   "town": "義大利/阿雷佐",
+   "rank": 1,
+   "lng": 11.8843,
+   "lat": 43.4647,
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Arezzo_-_Piazza_Grande.jpg/500px-Arezzo_-_Piazza_Grande.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+   "n": "科爾托納",
+   "d": "《托斯卡尼艷陽下》的山城。",
+   "town": "義大利/科爾托納",
+   "rank": 0,
+   "lng": 11.9881,
+   "lat": 43.2756,
+   "wiki": "科尔托纳",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Cortona-vista01.jpg/500px-Cortona-vista01.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "科爾托納（義大利語：Cortona），是義大利托斯卡納大區阿雷佐省的一個市鎮。海拔高度 494米。面積 342.33平方公里，人口22,777人（2007年）。 科爾托納的3公里外有火車站，以及通往佛羅倫斯和羅馬的火車。"
+  },
+  {
+   "n": "沃爾泰拉",
+   "d": "伊特拉斯坎城門與古羅馬劇場。",
+   "town": "義大利/沃爾泰拉",
+   "rank": 0,
+   "lng": 10.8667,
+   "lat": 43.4,
+   "wiki": "沃尔泰拉",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Volterra101.jpg/500px-Volterra101.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "沃爾泰拉（義大利語：Volterra）義大利托斯卡納大區的一個城鎮，屬於比薩省，2004年人口11309。 城內有一座建於羅馬時代的劇場。"
+  },
+  {
+   "n": "皮蒂利亞諾",
+   "d": "從凝灰岩懸崖長出來的山城。",
+   "town": "義大利/皮蒂利亞諾",
+   "rank": 0,
+   "lng": 11.6667,
+   "lat": 42.6333,
+   "wiki": "皮蒂利亚诺",
+   "x": "皮蒂利亞諾（義大利語：Pitigliano），是義大利格羅塞托省的一個市鎮。總面積102.89平方公里，人口3971人，人口密度38.6人/平方公里（2009年）。ISTAT代碼為053019。",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Pitigliano_Cmb.JPG/500px-Pitigliano_Cmb.JPG?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+   "n": "薩圖尼亞溫泉",
+   "d": "免費的階梯狀白色溫泉池。",
+   "town": "義大利/皮蒂利亞諾",
+   "rank": 1,
+   "lng": 11.5162,
+   "lat": 42.6581,
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Terme_di_Saturnia_-_Cascate_del_Mulino-0518.jpg/500px-Terme_di_Saturnia_-_Cascate_del_Mulino-0518.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+   "n": "波托韋內雷",
+   "d": "海岬教堂與彩色屋舍，常被稱第六漁村。",
+   "town": "義大利/波托韋內雷",
+   "rank": 0,
+   "lng": 9.8333,
+   "lat": 44.05,
+   "wiki": "韦内雷港",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Chiesa_di_San_Pietro_Porto_Venere_106-2004.jpg/500px-Chiesa_di_San_Pietro_Porto_Venere_106-2004.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "維內雷港（義大利語：Porto Venere），是義大利拉斯佩齊亞省的一個市鎮。總面積7平方公里，人口3942人，人口密度563.1人/平方公里（2009年）。ISTAT代碼為011022。「維內雷」據說源自愛神維納斯，所以維內雷港也有「維納斯之港」之稱。"
+  },
+  {
+   "n": "朗格",
+   "d": "丘陵葡萄園的世界遺產。",
+   "town": "義大利/阿爾巴",
+   "rank": 0,
+   "lng": 7.97,
+   "lat": 44.61,
+   "wiki": "朗格",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Serralunga_d%27Alba_0001.jpg/500px-Serralunga_d%27Alba_0001.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "朗格（義大利語：Langhe）是義大利的一個地區，位於義大利北部皮埃蒙特庫內奧省，塔納羅河以東。地形多為丘陵。朗格是一個非常著名的葡萄酒、起司和松露的產地，其中又尤以阿爾巴白松露聞名。2014年，朗格因其葡萄酒產地景觀而被列入世界文化遺產。"
+  },
+  {
+   "n": "奧爾塔湖",
+   "d": "湖心修道院小島的寧靜湖泊。",
+   "town": "義大利/奧爾塔聖朱利奧",
+   "rank": 0,
+   "lng": 8.4067,
+   "lat": 45.8172,
+   "wiki": "奥尔塔湖",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Orta_veduta.jpg/500px-Orta_veduta.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "奧爾塔湖（義大利語：Lago d'Orta）也作奧塔湖，亦稱庫西奧湖（義大利語：Lago Cusio），位於義大利西北部皮埃蒙特大區境內，東隔莫塔羅內山與馬焦雷湖相鄰。湖泊長約13公里，寬約1.2公里，面積18平方公里。湖面海拔290米，最深深度143米。湖濱風景優美，是著名的旅遊勝地。"
+  },
+  {
+   "n": "巴爾多山",
+   "d": "旋轉纜車登山俯瞰加爾達湖。",
+   "town": "義大利/馬爾切西內",
+   "rank": 0,
+   "lng": 10.8439,
+   "lat": 45.7264,
+   "wiki": "巴爾多山",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Monte_Baldo_-_Altissimo.jpg/500px-Monte_Baldo_-_Altissimo.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "巴爾多山（義大利語：Monte Baldo），是義大利的山脈，位於該國北部威尼托大區，橫跨特倫托和維羅納省，屬於布里西亞及加達前阿爾卑斯山脈的一部分，最高點海拔高度2,218米。"
+  },
+  {
+   "n": "馬爾切西內城堡",
+   "d": "湖畔的斯卡利傑羅城堡。",
+   "town": "義大利/馬爾切西內",
+   "rank": 1,
+   "lng": 10.8167,
+   "lat": 45.7667,
+   "wiki": "马尔切西内",
+   "x": "馬爾切西內（義大利語：Malcesine），是義大利威尼托大區維羅納省的一個市鎮。總面積68.19平方公里，人口3715人，人口密度54.5人/平方公里（2009年）。國家統計（ISTAT）代碼為023045。",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/L00_078_Malcesine%2C_Scaglierburg.jpg/500px-L00_078_Malcesine%2C_Scaglierburg.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+   "n": "帕維亞修道院",
+   "d": "倫巴底文藝復興的華麗修院。",
+   "town": "義大利/帕維亞",
+   "rank": 0,
+   "lng": 9.148,
+   "lat": 45.257,
+   "wiki": "帕維亞加爾都西會修道院",
+   "x": "帕維亞加爾都西會修道院（義大利語：Certosa di Pavia）是義大利的一座修道院及宗教建築群，位於義大利北部倫巴第。建築群修建於1396年至1495年期間，現在是義大利最大的修道院之一。除了建築本身之外，帕維亞加爾都西會修道院收藏的繪畫等藝術作品也具有很高的價值。",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Certosa_di_Pavia_29_%28cropped%29.jpg/500px-Certosa_di_Pavia_29_%28cropped%29.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+   "n": "小提琴博物館",
+   "d": "史特拉底瓦里名琴與現場試奏。",
+   "town": "義大利/克雷莫納",
+   "rank": 0,
+   "lng": 10.0231,
+   "lat": 45.1313,
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Cremona_-_Museo_del_Violino_2.JPG/500px-Cremona_-_Museo_del_Violino_2.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+   "n": "加爾代納山谷",
+   "d": "通往塞切達山脊的多洛米蒂山谷。",
+   "town": "義大利/奧爾蒂塞伊",
+   "rank": 0,
+   "lng": 11.7047,
+   "lat": 46.56,
+   "wiki": "加爾代納山谷",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Val_Gardena.jpg/500px-Val_Gardena.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "加爾代納山谷（拉定語：Gherdëina，義大利語：Val Gardena [ˈval ɡarˈdeːna, -ˈdɛːna]，德語：Gröden [ˈɡʁøːdn̩]），位於北義大利博爾扎諾-上阿迪傑自治省的多洛米蒂山，是滑雪及攀岩的旅遊勝地，當地出產的木雕亦享負盛名。山谷中使用的主要母語是拉定語。"
+  },
+  {
+   "n": "塞切達",
+   "d": "刀鋒般傾斜的草坡山脊。",
+   "town": "義大利/奧爾蒂塞伊",
+   "rank": 1,
+   "lng": 11.7258,
+   "lat": 46.6006,
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Seceda_Gherdeina.JPG/500px-Seceda_Gherdeina.JPG?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+   "n": "富內斯山谷",
+   "d": "小教堂與奧德勒針峰的明信片風景。",
+   "town": "義大利/富內斯",
+   "rank": 0,
+   "lng": 11.6833,
+   "lat": 46.65,
+   "wiki": "富内斯",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Villn%C3%B6%C3%9F-Valley1960s.jpg/500px-Villn%C3%B6%C3%9F-Valley1960s.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "富內斯（義大利語：Funes，義大利語發音：[fuˈnɛs]），德語名菲爾訥斯（德語：Villnöß，德語發音：[fɪlˈnœs]），是義大利博爾扎諾-上阿迪傑自治省的一個市鎮。總面積80平方公里，人口2532人，人口密度31.7人/平方公里（2009年）。ISTAT代碼為021033。"
+  },
+  {
+   "n": "特勞特曼斯多夫城堡花園",
+   "d": "茜茜公主住過的城堡植物園。",
+   "town": "義大利/梅拉諾",
+   "rank": 0,
+   "lng": 11.185,
+   "lat": 46.66,
+   "wiki": "特劳特曼斯多夫城堡花园",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Botanischer_Garten_Meran_39.JPG/500px-Botanischer_Garten_Meran_39.JPG?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "特勞特曼斯多夫城堡花園 (德語：Die Gärten von Schloss Trauttmansdorff; 義大利語：I Giardini di Castel Trauttmansdorff)是義大利梅拉諾的一個植物園，位於特勞特曼斯多夫城堡旁。在溫暖的月份，花園每天開放，收費入場。"
+  },
+  {
+   "n": "奧斯塔古羅馬劇場",
+   "d": "背景是阿爾卑斯雪山。",
+   "town": "義大利/奧斯塔",
+   "rank": 0,
+   "lng": 7.3223,
+   "lat": 45.7384,
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Aosta_Teatro_romano_03.jpg/500px-Aosta_Teatro_romano_03.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+   "n": "大帕拉迪索國家公園",
+   "d": "高地山羊棲息的義大利第一座國家公園。",
+   "town": "義大利/奧斯塔",
+   "rank": 1,
+   "lng": 7.31,
+   "lat": 45.5028,
+   "wiki": "大帕拉迪索國家公園",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Le_prime_luci_dell%27alba_in_Valle_Orco_-_Ceresole_Reale%2C_Colle_del_Nivolet.jpg/500px-Le_prime_luci_dell%27alba_in_Valle_Orco_-_Ceresole_Reale%2C_Colle_del_Nivolet.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "大帕拉迪索國家公園 (義大利語：Parco nazionale del Gran Paradiso，法語：Parc national du Grand-Paradis）是義大利的一處國家公園，成立於1922年，是義大利第一座國家公園。位於格拉耶山，瓦萊達奧斯塔大區和皮埃蒙特大區之間。國家公園的名系來自於大帕拉迪索山。"
+  },
+  {
+   "n": "巴德要塞",
+   "d": "扼守山谷的層疊堡壘。",
+   "town": "義大利/奧斯塔",
+   "rank": 2,
+   "lng": 7.7447,
+   "lat": 45.6083,
+   "wiki": "巴爾堡",
+   "x": "巴爾堡（法語：Fort de Bard，發音：[fɔʁ də baʁ]；義大利語：Forte di Bard）是位於義大利西北部瓦萊達奧斯塔的一座要塞，同時也是一個村莊，經歷過多年放置及全面整修後，於2006年重新對外開放。現在巴爾堡既是博物館，也舉辦音樂和戲劇表演等活動。",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/ForteDiBardHoneAug052023_02.jpg/500px-ForteDiBardHoneAug052023_02.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+   "n": "執政官宮",
+   "d": "懸在山坡上的中世紀廣場與宮殿。",
+   "town": "義大利/古比奧",
+   "rank": 0,
+   "lng": 12.5783,
+   "lat": 43.3533,
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Gubbio_Palazzo_dei_Consoli_z01.jpg/500px-Gubbio_Palazzo_dei_Consoli_z01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+   "n": "卡斯特盧喬",
+   "d": "六、七月高原花海。",
+   "town": "義大利/諾爾恰",
+   "rank": 0,
+   "lng": 13.2058,
+   "lat": 42.8289,
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/24_Castelluccio_%28Norcia%29.jpg/500px-24_Castelluccio_%28Norcia%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+   "n": "馬爾莫雷瀑布",
+   "d": "古羅馬人開鑿的歐洲最高人工瀑布。",
+   "town": "義大利/特爾尼",
+   "rank": 0,
+   "lng": 12.715,
+   "lat": 42.5524,
+   "wiki": "馬爾莫雷瀑布",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Aerial_image_of_Cascata_delle_Marmore_%28view_from_the_northwest%29.jpg/500px-Aerial_image_of_Cascata_delle_Marmore_%28view_from_the_northwest%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "馬爾莫雷瀑布（義大利語：Cascata delle Marmore）是位於義大利的一條古羅馬人造瀑布，距特爾尼約7.7公里，由馬尼烏斯·庫里烏斯·登塔圖斯引水於公元前271年的羅馬共和國時期。馬爾莫雷瀑布的落差達165米，是義大利落差最大的瀑布之一，也是歐洲最大的人工瀑布。馬爾莫雷瀑布共分為三級，其中第一級是最大的，落差達83米。"
+  },
+  {
+   "n": "阿斯科利人民廣場",
+   "d": "石灰華鋪成的文藝復興廣場。",
+   "town": "義大利/阿斯科利皮切諾",
+   "rank": 0,
+   "lng": 13.5755,
+   "lat": 42.8545,
+   "wiki": "人民广场 (阿斯科利皮切诺)",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Ascoli_Piceno.jpg/500px-Ascoli_Piceno.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "人民廣場（Piazza del Popolo）是義大利馬爾凱大區阿斯科利皮切諾的一個城市廣場，文藝復興風格，得名於廣場西側的人民代表宮 (palazzo dei Capitani del Popolo)。這裡是城市的客廳和象徵，市民聚會和散步的地點，歷史學家安東尼奧 羅迪洛斯稱之為「義大利最和諧的廣場之一」。"
+  },
+  {
+   "n": "弗拉薩西洞窟",
+   "d": "歐洲最壯觀的鐘乳石洞之一。",
+   "town": "義大利/真加",
+   "rank": 0,
+   "lng": 12.9619,
+   "lat": 43.4008,
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Genga04.jpg/500px-Genga04.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+   "n": "怪物公園",
+   "d": "十六世紀的巨石怪獸花園。",
+   "town": "義大利/博馬爾佐",
+   "rank": 0,
+   "lng": 12.2476,
+   "lat": 42.4916,
+   "wiki": "聖林園",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Bomarzo2013parco21.jpg/500px-Bomarzo2013parco21.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "聖林園（Sacro Bosco）是位於義大利拉吉歐大區維泰博省博馬爾佐的風格主義紀念性建築群，又稱博馬爾佐花園，或以建築風格俗稱怪獸花園（Parco dei Mostri）。 該園由長期資助藝術家的皮爾·弗朗切斯科·奧爾西尼在1552年時為了紀念亡妻所建，由各種怪誕雕塑、噴泉及紀念碑組成。奧爾西尼去世後，該花園花園一度廢棄。"
+  },
+  {
+   "n": "卡拉肖城堡",
+   "d": "亞平寧高山上的《鷹狼傳奇》外景。",
+   "town": "義大利/卡拉肖",
+   "rank": 0,
+   "lng": 13.6889,
+   "lat": 42.3289,
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Rocca_Calascio_06_2023.jpg/500px-Rocca_Calascio_06_2023.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+   "n": "帕埃斯圖姆",
+   "d": "保存極佳的三座希臘神廟。",
+   "town": "義大利/帕埃斯圖姆",
+   "rank": 0,
+   "lng": 15.0053,
+   "lat": 40.4222,
+   "wiki": "帕埃斯图姆",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Veduta_di_Paestum_2010.jpg/500px-Veduta_di_Paestum_2010.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "帕埃斯圖姆（Paestum）是義大利坎帕尼亞地區的城鎮。它位於奇倫托地區北部，那不勒斯東南方85公里薩萊諾省靠近海岸的地方，以古希臘建築多立克柱式神廟而聞名。 該城由來自希臘錫巴里斯的殖民者創建於公元前7世紀末。 帕埃斯圖姆現存三座多立克風格的希臘神廟：2座赫拉神廟和雅典娜神廟，建於公元前6世紀上半葉。"
+  },
+  {
+   "n": "普羅奇達",
+   "d": "粉彩漁港，《郵差》的外景地。",
+   "town": "義大利/普羅奇達島",
+   "rank": 0,
+   "lng": 14.0167,
+   "lat": 40.7583,
+   "wiki": "普罗奇达",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Procida1.jpg/500px-Procida1.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "普羅奇達（義大利語：Procida）是義大利南部拿坡里海岸外芬勒甘群島中的一個島嶼。該島介於米塞諾角和伊斯基亞島之間。連同其袖珍的衛星島Vivara，組成坎帕尼亞大區拿坡里廣域市的一個市鎮。人口為10,000。"
+  },
+  {
+   "n": "阿拉貢城堡",
+   "d": "石橋相連的海上城堡。",
+   "town": "義大利/伊斯基亞島",
+   "rank": 0,
+   "lng": 13.9647,
+   "lat": 40.7318,
+   "wiki": "阿拉贡城堡",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Castello_Aragonese.jpg/500px-Castello_Aragonese.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "亞拉岡城堡（義大利語：Castello Aragonese）是一座中世紀城堡，位於義大利拿坡里灣北端的伊斯基亞島。 亞拉岡城堡矗立在火山岩上，是伊斯基亞島最令人印象深刻的歷史古蹟，由錫拉庫薩的希羅一世建於公元前474年。同時，興建兩座塔樓以控制敵人艦隊的動向。岩石後來被帕爾特諾佩斯（拿坡里古代居民）占據。"
+  },
+  {
+   "n": "洛科羅通多",
+   "d": "圓形的純白老城。",
+   "town": "義大利/洛科羅通多",
+   "rank": 0,
+   "lng": 17.3264,
+   "lat": 40.7558,
+   "wiki": "洛科罗通多",
+   "x": "洛科羅通多（義大利語：Locorotondo），是義大利巴里省的一個市鎮。總面積47平方公里，人口14196人，人口密度302.0人/平方公里（2009年）。ISTAT代碼為072025。",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Locorotondo_con_il_drone.jpg/500px-Locorotondo_con_il_drone.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+   "n": "奧特朗托主教座堂",
+   "d": "鋪滿地板的十二世紀生命樹馬賽克。",
+   "town": "義大利/奧特朗托",
+   "rank": 0,
+   "lng": 18.491,
+   "lat": 40.1458,
+   "wiki": "圣母领报主教座堂 (奥特朗托)",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Otranto_La_Cattedrale.jpg/500px-Otranto_La_Cattedrale.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "奧特朗托聖母領報主教座堂（義大利語：Cattedrale di Santa Maria Annunziata）是天主教奧特朗托總教區的主教座堂，位於義大利南部城市奧特朗托，祝聖於1088年。長54米，寬25米。堂內有42根花崗岩和大理石柱。"
+  },
+  {
+   "n": "特拉尼主教座堂",
+   "d": "矗立海邊的羅馬式白石教堂。",
+   "town": "義大利/特拉尼",
+   "rank": 0,
+   "lng": 16.4184,
+   "lat": 41.2822,
+   "wiki": "特拉尼主教座堂",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Trani_Cathedral_BW_2016-10-14_15-44-23.jpg/500px-Trani_Cathedral_BW_2016-10-14_15-44-23.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "特拉尼主教座堂 (義大利語：Cattedrale di Trani; Cattedrale di San Nicola Pellegrino) 位於義大利普利亞大區特拉尼. 是天主教特拉尼-巴列塔-畢斯塞格列總教區的主教座堂. 該堂為羅曼式建築，建於1099年。"
+  },
+  {
+   "n": "加爾加諾國家公園",
+   "d": "白色斷崖、海蝕洞與古森林。",
+   "town": "義大利/維耶斯泰",
+   "rank": 0,
+   "lng": 15.75,
+   "lat": 41.733,
+   "wiki": "加尔加诺",
+   "x": "加爾加諾（Gargano）是義大利東南部普利亞大區福賈省的一個歷史和地理區域，面積約1200平方公里。從地圖上看，加爾加諾如同義大利深入地中海的腳後跟。加爾加諾大部分地區是丘陵地形，最高點是卡爾沃山（Monte Calvo），高1065米。加爾加諾的觀光業十分發達。",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Gargano_da_ISS.jpg/500px-Gargano_da_ISS.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+   "n": "卡斯泰拉納洞窟",
+   "d": "三公里長的鐘乳石洞。",
+   "town": "義大利/卡斯泰拉納格羅泰",
+   "rank": 0,
+   "lng": 17.1497,
+   "lat": 40.8756,
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Castellana%27s_caves_wolf.jpg/500px-Castellana%27s_caves_wolf.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+   "n": "特羅佩亞",
+   "d": "懸崖上的老城與碧藍海灘。",
+   "town": "義大利/特羅佩亞",
+   "rank": 0,
+   "lng": 15.8948,
+   "lat": 38.6754,
+   "wiki": "特罗佩阿",
+   "x": "特羅佩阿（義大利語：Tropea），是義大利維博瓦倫蒂亞省的一個市鎮。總面積3.2平方公里，人口6775人，人口密度2117.2人/平方公里（2009年）。 特羅佩阿是一個重要的海濱度假小鎮，古老的市鎮矗立在懸崖之上，而懸崖下面則綿延著美麗的沙灘。",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Tropea_-_Veduta_da_Via_Carmine_-_1.jpg/500px-Tropea_-_Veduta_da_Via_Carmine_-_1.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+   "n": "里亞切青銅武士像",
+   "d": "海底撈起的希臘青銅傑作。",
+   "town": "義大利/雷焦卡拉布里亞",
+   "rank": 0,
+   "lng": 15.6511,
+   "lat": 38.1146,
+   "img": "https://upload.wikimedia.org/wikipedia/commons/9/96/Reggio_calabria_museo_nazionale_bronzi_di_riace.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  {
+   "n": "塞傑斯塔",
+   "d": "山谷中孤立的多利克神廟。",
+   "town": "義大利/塞傑斯塔",
+   "rank": 0,
+   "lng": 12.8322,
+   "lat": 37.9414,
+   "wiki": "塞傑斯塔",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Segesta%2C_Tempio_greco.jpg/500px-Segesta%2C_Tempio_greco.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "塞傑斯塔（古希臘語：Ἕγεστα，羅馬化：Egesta；西西里語：Siggésta）是古希臘城市之一，由伊利米人創建，位於義大利西西里島西北部。塞傑斯塔在歷史上長期和塞利農特對立。在西元前580年至576年之間兩者就曾有對立。西元前545年時兩者亦曾有衝突。西元前415年時，塞傑斯塔向希臘的雅典求助，成為雅典遠征西西里的原因。"
+  },
+  {
+   "n": "埃里切",
+   "d": "雲霧中的石砌中世紀山城。",
+   "town": "義大利/埃里切",
+   "rank": 0,
+   "lng": 12.5864,
+   "lat": 38.0369,
+   "wiki": "埃里切",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Chiesa_madre_Erice_08_10_2017_05.jpg/500px-Chiesa_madre_Erice_08_10_2017_05.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "埃里切（義大利語：Erice），是義大利特拉帕尼省的一個市鎮。總面積47.3平方公里，人口28527人，人口密度603.1人/平方公里（2009年）。ISTAT代碼為081008。 埃里切為義大利重要的旅遊城鎮，被《米其林旅遊指南》評為「三星級旅遊推薦」（最高級別）。"
+  },
+  {
+   "n": "法維尼亞納島",
+   "d": "清澈的紅灣 Cala Rossa。",
+   "town": "義大利/特拉帕尼",
+   "rank": 0,
+   "lng": 12.3333,
+   "lat": 37.9333,
+   "wiki": "法维尼亚纳",
+   "x": "法維尼亞納（義大利語：Favignana），是義大利特拉帕尼省的一個市鎮。總面積37.45平方公里，人口4325人，人口密度115.5人/平方公里（2009年）。ISTAT代碼為081009。",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Favignana_isle.jpg/500px-Favignana_isle.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+   "n": "卡薩爾古羅馬別墅",
+   "d": "比基尼少女等大面積馬賽克。",
+   "town": "義大利/皮亞扎阿爾梅里納",
+   "rank": 0,
+   "lng": 14.3347,
+   "lat": 37.3647,
+   "wiki": "卡薩爾的古羅馬別墅",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Villa_romana_di_Piazza_Armerina_-_Sicilia_-_tigre.JPG/500px-Villa_romana_di_Piazza_Armerina_-_Sicilia_-_tigre.JPG?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "卡薩爾的古羅馬別墅（西西里語：Villa Rumana dû Casali）是位於義大利西西里島皮亞扎阿爾梅里納郊外約5公里處的一處古羅馬時期的別墅，保存有眾多羅馬時期的馬賽克壁畫。1997年，這裡被列入世界文化遺產。卡薩爾的古羅馬別墅始建於4世紀時，在12世紀時完全被廢棄。19世紀時重新被發現。進入20世紀後，這裡曾有多次考古挖掘活動。"
+  },
+  {
+   "n": "拉古薩伊布拉",
+   "d": "山丘上的西西里巴洛克老城。",
+   "town": "義大利/拉古薩",
+   "rank": 0,
+   "lng": 14.7306,
+   "lat": 36.925,
+   "wiki": "拉古萨 (西西里)",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Ragusa_Ibla%2C_Sicily.jpg/500px-Ragusa_Ibla%2C_Sicily.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "拉古薩（義大利語：Ragusa）是義大利西西里大區拉古薩省的一個市鎮，為拉古薩省的首府，面積442.6平方公里，人口72836人。城市興建在兩個深谷之間寬闊的石灰岩山丘上，海拔520米。 拉古薩附近是重要的農業區。它在1693年曾毀於大地震，5000人死亡。震後重建為巴洛克城市。2002年，它和諾托谷地的另外7個城鎮一同被列為世界遺產。"
+  },
+  {
+   "n": "莫迪卡聖喬治主教座堂",
+   "d": "兩百多級階梯上的巴洛克教堂。",
+   "town": "義大利/莫迪卡",
+   "rank": 0,
+   "lng": 14.7616,
+   "lat": 36.864,
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Sicilia_Modica2_tango7174.jpg/500px-Sicilia_Modica2_tango7174.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+   "n": "斯特龍伯利火山",
+   "d": "夜裡規律噴發的「地中海燈塔」。",
+   "town": "義大利/斯特龍伯利島",
+   "rank": 0,
+   "lng": 15.2111,
+   "lat": 38.7939,
+   "wiki": "斯通波利島",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Aerial_image_of_Stromboli_%28view_from_the_northeast%29.jpg/500px-Aerial_image_of_Stromboli_%28view_from_the_northeast%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "斯通波利島（義大利語：Stromboli，發音：[ˈstromboli]；西西里語：Struògnuli，發音：[ˈʂː(ɽ)wɔɲɲʊlɪ]），是位於義大利半島西邊第勒尼安海的一座火山島，屬於義大利三大活躍火山中的一座。它與西西里島北部的埃奧利群島形成一火山島弧，此區域為全球地震最頻繁的地區之一。"
+  },
+  {
+   "n": "海神洞窟",
+   "d": "斷崖階梯通往的海蝕鐘乳洞。",
+   "town": "義大利/阿爾蓋羅",
+   "rank": 0,
+   "lng": 8.1601,
+   "lat": 40.5648,
+   "wiki": "海神洞穴 (阿尔盖罗)",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Grotta_di_nettuno_sardinien.jpg/500px-Grotta_di_nettuno_sardinien.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "海神洞穴（義大利語：Grotta di Nettuno；加泰隆尼亞語：Cova de Neptú；Neptune's Grotto) 是一個鐘乳石岩洞，位於義大利撒丁島阿爾蓋羅卡恰角。這個洞穴在18世紀由當地漁民發現，現在是一個受歡迎的旅遊景點。其名稱得名於羅馬神話中的海神尼普頓。"
+  },
+  {
+   "n": "馬達萊納群島",
+   "d": "薩丁尼亞北方的透明海域。",
+   "town": "義大利/馬達萊納群島",
+   "rank": 0,
+   "lng": 9.3894,
+   "lat": 41.2203,
+   "wiki": "拉馬達萊娜群島",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/La_Maddalena_Archipel_Aerial_view.jpg/500px-La_Maddalena_Archipel_Aerial_view.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "拉馬達萊納群島（義大利語：Arcipelago di La Maddalena）是義大利的群島，位於薩丁尼亞島東北面的博尼法喬海峽，由7個主要島嶼和多個小島組成，整個群島的範圍組成為拉馬達萊娜市鎮。"
+  },
+  {
+   "n": "戈洛里澤海灣",
+   "d": "石灰岩尖塔旁的碧藍小灣。",
+   "town": "義大利/包內伊",
+   "rank": 0,
+   "lng": 9.6889,
+   "lat": 40.1086,
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Cala_Coloritze_vom_Land.JPG/500px-Cala_Coloritze_vom_Land.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+   "n": "佩洛薩海灘",
+   "d": "如泳池般的淺藍海水。",
+   "town": "義大利/斯廷蒂諾",
+   "rank": 0,
+   "lng": 8.2097,
+   "lat": 40.9653,
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Stintino_-_Panorama_%2803%29.jpg/500px-Stintino_-_Panorama_%2803%29.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   }
  ],
  "foods": [
@@ -2791,6 +3647,90 @@
    "town": "義大利/波利尼亞諾",
    "lng": 17.22249,
    "lat": 40.99445
+  },
+  {
+   "n": "布魯內洛紅酒",
+   "town": "義大利/蒙塔奇諾",
+   "lng": 11.49028,
+   "lat": 43.05756
+  },
+  {
+   "n": "阿爾巴白松露",
+   "town": "義大利/阿爾巴",
+   "lng": 8.03113,
+   "lat": 44.68659
+  },
+  {
+   "n": "克雷莫納牛軋糖",
+   "town": "義大利/克雷莫納",
+   "lng": 10.03704,
+   "lat": 45.22086
+  },
+  {
+   "n": "芳提娜起司鍋",
+   "town": "義大利/奧斯塔",
+   "lng": 7.3204,
+   "lat": 45.73731
+  },
+  {
+   "n": "諾爾恰火腿與香腸",
+   "town": "義大利/諾爾恰",
+   "lng": 13.09293,
+   "lat": 42.79241
+  },
+  {
+   "n": "阿斯科利炸橄欖",
+   "town": "義大利/阿斯科利皮切諾",
+   "lng": 13.53959,
+   "lat": 42.88342
+  },
+  {
+   "n": "阿布魯佐烤羊肉串",
+   "town": "義大利/卡拉肖",
+   "lng": 13.67714,
+   "lat": 42.37291
+  },
+  {
+   "n": "水牛莫札瑞拉",
+   "town": "義大利/帕埃斯圖姆",
+   "lng": 15.08085,
+   "lat": 40.42441
+  },
+  {
+   "n": "伊斯基亞燉兔肉",
+   "town": "義大利/伊斯基亞島",
+   "lng": 13.94712,
+   "lat": 40.73421
+  },
+  {
+   "n": "特羅佩亞紅洋蔥",
+   "town": "義大利/特羅佩亞",
+   "lng": 15.89485,
+   "lat": 38.67527
+  },
+  {
+   "n": "杏仁酥與熱奶油塔",
+   "town": "義大利/埃里切",
+   "lng": 12.59124,
+   "lat": 38.0126
+  },
+  {
+   "n": "特拉帕尼魚湯庫斯庫斯",
+   "town": "義大利/特拉帕尼",
+   "lng": 12.71163,
+   "lat": 37.90037
+  },
+  {
+   "n": "莫迪卡巧克力",
+   "town": "義大利/莫迪卡",
+   "lng": 14.7613,
+   "lat": 36.85892
+  },
+  {
+   "n": "加泰隆尼亞式龍蝦",
+   "town": "義大利/阿爾蓋羅",
+   "lng": 8.31532,
+   "lat": 40.55873
   }
  ],
  "towns": {
@@ -3323,6 +4263,393 @@
     43.962609,
     12.315797,
     12.4323413
+   ]
+  },
+  "義大利/蒙塔奇諾": {
+   "osm": "relation42262",
+   "bb": [
+    42.9573026,
+    43.1775492,
+    11.3498421,
+    11.6870431
+   ]
+  },
+  "義大利/阿雷佐": {
+   "osm": "relation42366",
+   "bb": [
+    43.1563413,
+    43.8778958,
+    11.3973824,
+    12.3722747
+   ]
+  },
+  "義大利/科爾托納": {
+   "osm": "relation42365",
+   "bb": [
+    43.1563413,
+    43.3722131,
+    11.833508,
+    12.2246532
+   ]
+  },
+  "義大利/沃爾泰拉": {
+   "osm": "relation42425",
+   "bb": [
+    43.3021527,
+    43.4974184,
+    10.7697823,
+    11.0140065
+   ]
+  },
+  "義大利/皮蒂利亞諾": {
+   "osm": "relation42088",
+   "bb": [
+    42.557003,
+    42.6628694,
+    11.5562036,
+    11.7972083
+   ]
+  },
+  "義大利/波托韋內雷": {
+   "osm": "relation42810",
+   "bb": [
+    44.02324,
+    44.0834645,
+    9.8031334,
+    9.8586032
+   ]
+  },
+  "義大利/阿爾巴": {
+   "osm": "relation43425",
+   "bb": [
+    44.6379657,
+    44.7345074,
+    7.9664201,
+    8.0985403
+   ]
+  },
+  "義大利/奧爾塔聖朱利奧": {
+   "osm": "relation46067",
+   "bb": [
+    45.7689462,
+    45.8074359,
+    8.3933181,
+    8.4415345
+   ]
+  },
+  "義大利/馬爾切西內": {
+   "osm": "relation45871",
+   "bb": [
+    45.7059919,
+    45.8318248,
+    10.7628485,
+    10.887753
+   ]
+  },
+  "義大利/帕維亞": {
+   "osm": "relation43483",
+   "bb": [
+    44.6799091,
+    45.393838,
+    8.4978518,
+    9.5505475
+   ]
+  },
+  "義大利/克雷莫納": {
+   "osm": "relation43893",
+   "bb": [
+    44.937668,
+    45.5041724,
+    9.4528532,
+    10.5967139
+   ]
+  },
+  "義大利/奧爾蒂塞伊": {
+   "osm": "relation47265",
+   "bb": [
+    46.5647374,
+    46.6168463,
+    11.6410138,
+    11.7281449
+   ]
+  },
+  "義大利/富內斯": {
+   "osm": "relation47277",
+   "bb": [
+    46.6012323,
+    46.6742303,
+    11.595118,
+    11.8085891
+   ]
+  },
+  "義大利/梅拉諾": {
+   "osm": "relation47283",
+   "bb": [
+    46.6168347,
+    46.6944533,
+    11.1364291,
+    11.2397148
+   ]
+  },
+  "義大利/奧斯塔": {
+   "osm": "relation45916",
+   "bb": [
+    45.7262577,
+    45.7726487,
+    7.2386238,
+    7.347951
+   ]
+  },
+  "義大利/古比奧": {
+   "osm": "relation42390",
+   "bb": [
+    43.1939663,
+    43.5018787,
+    12.373873,
+    12.7096221
+   ]
+  },
+  "義大利/諾爾恰": {
+   "osm": "relation42127",
+   "bb": [
+    42.6538397,
+    42.888462,
+    12.9480612,
+    13.2641895
+   ]
+  },
+  "義大利/特爾尼": {
+   "osm": "relation42003",
+   "bb": [
+    42.3647769,
+    42.9431276,
+    11.8920337,
+    12.8961982
+   ]
+  },
+  "義大利/阿斯科利皮切諾": {
+   "osm": "relation42141",
+   "bb": [
+    42.6871561,
+    43.0797782,
+    13.1875521,
+    13.9163435
+   ]
+  },
+  "義大利/真加": {
+   "osm": "relation42445",
+   "bb": [
+    43.3702458,
+    43.4832826,
+    12.8670383,
+    12.9994583
+   ]
+  },
+  "義大利/博馬爾佐": {
+   "osm": "relation42052",
+   "bb": [
+    42.4656069,
+    42.538015,
+    12.2020665,
+    12.3073521
+   ]
+  },
+  "義大利/卡拉肖": {
+   "osm": "relation41951",
+   "bb": [
+    42.3036389,
+    42.444134,
+    13.6600088,
+    13.7432139
+   ]
+  },
+  "義大利/帕埃斯圖姆": {
+   "osm": "relation40478",
+   "bb": [
+    40.3792492,
+    40.5086811,
+    14.9425404,
+    15.1133354
+   ]
+  },
+  "義大利/普羅奇達島": {
+   "osm": "relation40758",
+   "bb": [
+    40.7391361,
+    40.7708285,
+    13.9904183,
+    14.037696
+   ]
+  },
+  "義大利/伊斯基亞島": {
+   "osm": "relation40732",
+   "bb": [
+    40.7076513,
+    40.7483514,
+    13.9279062,
+    13.9671168
+   ]
+  },
+  "義大利/洛科羅通多": {
+   "osm": "relation40761",
+   "bb": [
+    40.736195,
+    40.811167,
+    17.2783428,
+    17.399673
+   ]
+  },
+  "義大利/奧特朗托": {
+   "osm": "relation40266",
+   "bb": [
+    40.0765993,
+    40.2543218,
+    18.3931203,
+    18.5205121
+   ]
+  },
+  "義大利/特拉尼": {
+   "osm": "relation41152",
+   "bb": [
+    41.1612725,
+    41.3059587,
+    16.3269235,
+    16.4676014
+   ]
+  },
+  "義大利/維耶斯泰": {
+   "osm": "relation41547",
+   "bb": [
+    41.7619099,
+    41.9330274,
+    16.0391494,
+    16.2014289
+   ]
+  },
+  "義大利/卡斯泰拉納格羅泰": {
+   "osm": "relation40791",
+   "bb": [
+    40.7992674,
+    40.9237903,
+    17.116854,
+    17.2580288
+   ]
+  },
+  "義大利/特羅佩亞": {
+   "osm": "relation39696",
+   "bb": [
+    38.6591526,
+    38.6834962,
+    15.8713424,
+    15.9146016
+   ]
+  },
+  "義大利/雷焦卡拉布里亞": {
+   "osm": "relation39503",
+   "bb": [
+    37.9918222,
+    38.214123,
+    15.6302289,
+    15.8650427
+   ]
+  },
+  "義大利/塞傑斯塔": {
+   "osm": "relation39378",
+   "bb": [
+    37.8208829,
+    37.9873731,
+    12.7842815,
+    12.9587497
+   ]
+  },
+  "義大利/埃里切": {
+   "osm": "relation39450",
+   "bb": [
+    37.9546371,
+    38.0705221,
+    12.528935,
+    12.7329151
+   ]
+  },
+  "義大利/特拉帕尼": {
+   "osm": "relation39404",
+   "bb": [
+    37.8368058,
+    38.0434892,
+    12.4384934,
+    12.800851
+   ]
+  },
+  "義大利/皮亞扎阿爾梅里納": {
+   "osm": "relation39215",
+   "bb": [
+    37.2907801,
+    37.5185726,
+    14.1834522,
+    14.5221465
+   ]
+  },
+  "義大利/拉古薩": {
+   "osm": "relation39162",
+   "bb": [
+    36.7722934,
+    37.0432408,
+    14.4391486,
+    14.8764202
+   ]
+  },
+  "義大利/莫迪卡": {
+   "osm": "relation39158",
+   "bb": [
+    36.7036829,
+    37.038655,
+    14.7124891,
+    14.9382812
+   ]
+  },
+  "義大利/斯特龍伯利島": {
+   "osm": "way898499112",
+   "bb": [
+    38.7716127,
+    38.8119843,
+    15.1873187,
+    15.2430671
+   ]
+  },
+  "義大利/阿爾蓋羅": {
+   "osm": "relation40581",
+   "bb": [
+    40.4949581,
+    40.6739946,
+    8.1377682,
+    8.4203171
+   ]
+  },
+  "義大利/馬達萊納群島": {
+   "osm": "relation7454306",
+   "bb": [
+    41.0609417,
+    41.3131122,
+    9.3207188,
+    9.6101292
+   ]
+  },
+  "義大利/包內伊": {
+   "osm": "relation40187",
+   "bb": [
+    39.986573,
+    40.2249519,
+    9.5470629,
+    9.7355697
+   ]
+  },
+  "義大利/斯廷蒂諾": {
+   "osm": "relation40836",
+   "bb": [
+    40.8155367,
+    40.972631,
+    8.1732962,
+    8.2770291
    ]
   }
  }

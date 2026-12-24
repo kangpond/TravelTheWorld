@@ -35,12 +35,12 @@ window.CURATED_ES = {
   },
   '西班牙/托雷多': {
     q: 'Toledo',
-    spots: [['托雷多主教座堂', '西班牙天主教的首席教堂。', '托萊多主教座堂', [39.857, -4.024]], ['托雷多城堡', '山丘最高處的方形城堡。', '托萊多城堡', [39.858, -4.021]], ['聖若望皇家修道院', '天主教雙王興建的修道院。', '圣若望皇家修道院 (托莱多)', [39.8578, -4.0317]], ['白色聖母猶太會堂', '穆德哈爾風格的會堂。', '白色圣玛利亚教堂 (托莱多)', [39.8569, -4.0303]], ['阿爾坎塔拉橋', '橫跨太加斯河的羅馬古橋。', '阿尔坎塔拉桥 (托莱多)', [39.8603, -4.0175]], ['艾爾·葛雷柯博物館', '畫家的作品與故居。', '', [39.8559, -4.0296]], ['比薩格拉門', '托雷多的主城門。', '新比萨格拉门', [39.8625, -4.0252]]],
+    spots: [['托雷多主教座堂', '西班牙天主教的首席教堂。', '托萊多主教座堂', [39.857, -4.024]], ['托雷多城堡', '山丘最高處的方形城堡。', '托萊多城堡', [39.858, -4.021]], ['聖若望皇家修道院', '天主教雙王興建的修道院。', '圣若望皇家修道院 (托莱多)', [39.8578, -4.0317]], ['白色聖母猶太會堂', '穆德哈爾風格的會堂。', '白色圣玛利亚教堂 (托莱多)', [39.8569, -4.0303]], ['阿爾坎塔拉橋', '橫跨太加斯河的羅馬古橋。', '阿尔坎塔拉桥 (托莱多)', [39.8603, -4.0175]], ['艾爾·葛雷柯博物館', '畫家的作品與故居。', '', [39.8559, -4.0296]], ['比薩格拉門', '托雷多的主城門。', '新比萨格拉门', [39.8625, -4.0252]], ['聖多默教堂', '收藏葛雷柯名作《奧爾加斯伯爵的葬禮》。', '圣多默堂 (托莱多)', [39.8568, -4.0281]]],
     foods: [['杏仁糖', '托雷多的傳統甜點。'], ['燉鷓鴣', '托雷多的野味。'], ['燉肉', '番茄燉豬肉。'], ['曼徹格起司', '拉曼查的羊奶起司。']]
   },
   '西班牙/塞哥維亞': {
     q: 'Segovia',
-    spots: [['塞哥維亞輸水道', '兩千年前的羅馬水道橋。'], ['塞哥維亞城堡', '傳說是白雪公主城堡的原型。'], ['塞哥維亞主教座堂', '西班牙最後一座哥德式大教堂。', '塞哥维亚主教座堂', [40.95, -4.1253]], ['拉格蘭哈宮', '西班牙的凡爾賽。', '圣伊尔德丰索宫', [40.8975, -4.0044]]],
+    spots: [['塞哥維亞輸水道', '兩千年前的羅馬水道橋。'], ['塞哥維亞城堡', '傳說是白雪公主城堡的原型。'], ['塞哥維亞主教座堂', '西班牙最後一座哥德式大教堂。', '塞哥维亚主教座堂', [40.95, -4.1253]], ['拉格蘭哈宮', '西班牙的凡爾賽。', '圣伊尔德丰索宫', [40.8975, -4.0044]], ['科卡城堡', '紅磚砌成的穆德哈爾式城堡。', '', [41.2151, -4.5252], 'https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Castele_01.JPG/500px-Castele_01.JPG?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail']],
     foods: [['烤乳豬', '皮脆肉嫩，可用盤子切開。'], ['大白豆燉肉', '拉格蘭哈的白豆。'], ['塞哥維亞蛋糕', '杏仁膏與蛋黃餡的蛋糕。'], ['烤羔羊', '柴火烤的乳羊。']]
   },
   '西班牙/畢爾包': {
@@ -85,22 +85,22 @@ window.CURATED_ES = {
   },
   '西班牙/特內里費島': {
     q: 'Tenerife',
-    spots: [['泰德峰', '西班牙最高峰，火山地形的國家公園。'], ['暹羅公園', '大型水上樂園。', '', [28.0724, -16.7257]], ['鸚鵡公園', '動物園與海洋公園。', '', [28.4083, -16.5642]], ['特內里費音樂廳', '卡拉特拉瓦設計的白色建築。', '特内里费礼堂', [28.4561, -16.2513]], ['拉古納', '世界遺產的殖民城鎮。', '圣克里斯托瓦尔-德拉拉古纳', [28.4853, -16.3167]], ['馬斯卡', '峽谷裡的山村。', '', [28.3053, -16.8403]], ['巨人懸崖', '垂直入海的斷崖。', '', [28.2439, -16.8403]]],
+    spots: [['泰德峰', '西班牙最高峰，火山地形的國家公園。'], ['暹羅公園', '大型水上樂園。', '', [28.0724, -16.7257]], ['鸚鵡公園', '動物園與海洋公園。', '', [28.4083, -16.5642]], ['特內里費音樂廳', '卡拉特拉瓦設計的白色建築。', '特内里费礼堂', [28.4561, -16.2513]], ['拉古納', '世界遺產的殖民城鎮。', '圣克里斯托瓦尔-德拉拉古纳', [28.4853, -16.3167]], ['馬斯卡', '峽谷裡的山村。', '', [28.3053, -16.8403]], ['巨人懸崖', '垂直入海的斷崖。', '', [28.2439, -16.8403]], ['阿納加山脈', '雲霧繚繞的月桂林步道。', '', [28.5306, -16.2408], 'https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Chamorga%2C_Macizo_de_Anaga%2C_Tenerife%2C_Spain_35.jpg/500px-Chamorga%2C_Macizo_de_Anaga%2C_Tenerife%2C_Spain_35.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail']],
     foods: [['皺皮馬鈴薯', '鹽水煮的小馬鈴薯配莫霍醬。'], ['炒玉米粉', '加那利的戈菲奧。'], ['兔肉', '醃汁燉兔肉。'], ['香蕉', '加那利群島的小香蕉。']]
   },
   '西班牙/伊比薩島': {
     q: 'Ibiza',
-    spots: [['伊比薩舊城', '城牆環繞的山丘舊城，世界遺產。', '伊维萨', [38.9089, 1.4328]]],
+    spots: [['伊比薩舊城', '城牆環繞的山丘舊城，世界遺產。', '伊维萨', [38.9089, 1.4328]], ['維德拉島', '從海中拔起的石灰岩島，看夕陽的名所。', '', [38.8669, 1.1994], 'https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Ibiza_Es_Vedr%C3%A0_from_east_asv2023-04_img1.jpg/500px-Ibiza_Es_Vedr%C3%A0_from_east_asv2023-04_img1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail'], ['福門特拉島', '搭船半小時可到，水清沙白。', '福门特拉岛', [38.7, 1.45], 'https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Bandera_de_Formentera.svg/500px-Bandera_de_Formentera.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail']],
     foods: [['魚湯飯', '伊比薩的漁夫料理。'], ['起司薄荷蛋糕', '伊比薩的弗勞。'], ['草本酒', '島上的茴香草本酒。']]
   },
   '西班牙/布爾戈斯': {
     q: 'Burgos',
-    spots: [['布爾戈斯主教座堂', '哥德式大教堂，世界遺產。', '布尔戈斯主教座堂', [42.3408, -3.7045]]],
+    spots: [['布爾戈斯主教座堂', '哥德式大教堂，世界遺產。', '布尔戈斯主教座堂', [42.3408, -3.7045]], ['人類演化博物館', '展示阿塔普埃爾卡遺址的人類化石。', '', [42.3392, -3.6972], 'https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Human_Evolution_Museum.jpg/500px-Human_Evolution_Museum.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail']],
     foods: [['血腸', '加米飯的布爾戈斯血腸。'], ['烤乳羊', '卡斯提亞的烤羊。'], ['新鮮起司', '布爾戈斯白起司。']]
   },
   '西班牙/萊昂': {
     q: 'León, Spain',
-    spots: [['萊昂主教座堂', '以大片彩繪玻璃聞名。', '莱昂主教座堂', [42.5994, -5.5667]], ['波提內之家', '高第設計的新哥德式建築。', '', [42.5983, -5.5706]]],
+    spots: [['萊昂主教座堂', '以大片彩繪玻璃聞名。', '莱昂主教座堂', [42.5994, -5.5667]], ['波提內之家', '高第設計的新哥德式建築。', '', [42.5983, -5.5706]], ['聖依西多祿聖殿', '羅馬式壁畫保存極佳的王室陵墓。', '', [42.601, -5.571], 'https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Bas%C3%ADlica_de_San_Isidoro_de_Le%C3%B3n._Fachada_principal.jpg/500px-Bas%C3%ADlica_de_San_Isidoro_de_Le%C3%B3n._Fachada_principal.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail']],
     foods: [['風乾牛肉', '萊昂的塞西納。'], ['免費塔帕斯', '濕區的酒吧街。'], ['燉菜', '馬拉加托燉菜，先吃肉後喝湯。']]
   },
   '西班牙/阿維拉': {
@@ -110,12 +110,12 @@ window.CURATED_ES = {
   },
   '西班牙/昆卡': {
     q: 'Cuenca, Spain',
-    spots: [['懸崖屋', '建在峭壁邊的懸空房屋。', '懸空之屋', [40.0778, -2.1283]]],
+    spots: [['懸崖屋', '建在峭壁邊的懸空房屋。', '懸空之屋', [40.0778, -2.1283]], ['昆卡主教座堂', '西班牙最早的哥德式主教座堂之一。', '昆卡主教座堂', [40.0785, -2.129]], ['魔法之城', '風化成蘑菇與動物形狀的石灰岩。', '', [40.2081, -2.0097], 'https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/09042009_164759_CEC_0091_-_WLE_Spain_2015.jpg/500px-09042009_164759_CEC_0091_-_WLE_Spain_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail']],
     foods: [['羊雜腸', '昆卡的烤羊腸。'], ['野味肉醬', '莫特魯埃洛。'], ['蜂蜜酥餅', '阿拉伯風的阿拉胡。']]
   },
   '西班牙/赫羅納': {
     q: 'Girona',
-    spots: [['赫羅納主教座堂', '擁有世界最寬的哥德式中殿。', '赫羅納主教座堂', [41.9875, 2.8264]]],
+    spots: [['赫羅納主教座堂', '擁有世界最寬的哥德式中殿。', '赫羅納主教座堂', [41.9875, 2.8264]], ['赫羅納猶太區', '保存完整的中世紀石板巷弄。', '', [41.986, 2.8254], 'https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Call-Girona.JPG/500px-Call-Girona.JPG?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail']],
     foods: [['蘋果鑲肉', '恩波達的蘋果料理。'], ['奶油炸卷', '赫羅納的修修。'], ['海陸料理', '雞肉配龍蝦。']]
   },
   '西班牙/菲格雷斯': {
@@ -125,17 +125,17 @@ window.CURATED_ES = {
   },
   '西班牙/加的斯': {
     q: 'Cádiz',
-    spots: [['加的斯主教座堂', '金色圓頂的海邊大教堂。', '加的斯主教座堂', [36.5291, -6.2953]]],
+    spots: [['加的斯主教座堂', '金色圓頂的海邊大教堂。', '加的斯主教座堂', [36.5291, -6.2953]], ['貝洛克勞迪亞', '沙灘旁的古羅馬城市遺跡。', '巴埃洛克劳狄亚', [36.0897, -5.7747]]],
     foods: [['炸魚', '紙筒裝的炸海鮮。'], ['蝦餅', '薄脆的炸小蝦餅。'], ['紅鮪魚', '巴爾巴特的黑鮪魚。'], ['雪莉酒', '桑盧卡爾的曼薩尼亞。']]
   },
   '西班牙/梅里達': {
     q: 'Mérida, Spain',
-    spots: [['梅里達羅馬劇場', '仍在使用的古羅馬劇場。', '梅里達羅馬劇場', [38.9154, -6.3385]]],
+    spots: [['梅里達羅馬劇場', '仍在使用的古羅馬劇場。', '梅里達羅馬劇場', [38.9154, -6.3385]], ['國立羅馬藝術博物館', '莫內歐設計的紅磚拱廊博物館。', '', [38.9173, -6.3399], 'https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/MNAR_%28M%C3%A9rida%29_Exterior_01.jpg/500px-MNAR_%28M%C3%A9rida%29_Exterior_01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail'], ['梅里達羅馬橋', '現存最長的古羅馬橋樑之一。', '羅馬橋 (梅里達)', [38.9131, -6.3508]]],
     foods: [['伊比利火腿', '埃斯特雷馬杜拉的橡果火腿。'], ['炒麵包屑', '牧羊人的米加斯。'], ['卡薩爾起司', '可以用湯匙挖的軟起司。']]
   },
   '西班牙/潘普洛納': {
     q: 'Pamplona',
-    spots: [['潘普洛納鬥牛場', '奔牛節的終點。', '潘普洛纳斗牛场', [42.8159, -1.6395]]],
+    spots: [['潘普洛納鬥牛場', '奔牛節的終點。', '潘普洛纳斗牛场', [42.8159, -1.6395]], ['奧利特王宮', '童話般的納瓦拉國王城堡。', '', [42.4817, -1.6494], 'https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Palacio_de_Olite.JPG/500px-Palacio_de_Olite.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail']],
     foods: [['辣味細香腸', '納瓦拉的奇斯托拉。'], ['紅椒', '洛多薩的烤紅椒。'], ['白蘆筍', '納瓦拉的白蘆筍。'], ['野莓酒', '帕恰蘭。']]
   },
   '西班牙/大加那利島': {
@@ -145,7 +145,7 @@ window.CURATED_ES = {
   },
   '西班牙/塔拉戈納': {
     q: 'Tarragona',
-    spots: [['塔拉戈納圓形劇場', '面海的古羅馬圓形劇場。', '塔拉戈纳圆形剧场', [41.1147, 1.2593]]],
+    spots: [['塔拉戈納圓形劇場', '面海的古羅馬圓形劇場。', '塔拉戈纳圆形剧场', [41.1147, 1.2593]], ['魔鬼橋水道', '兩層拱的羅馬輸水道，可以走在上面。', '費雷雷斯水道橋', [41.1467, 1.2436]], ['波夫萊特修道院', '歷代亞拉岡國王長眠的世界遺產。', '波夫萊特修道院', [41.3808, 1.0825]]],
     foods: [['烤大蔥', '瓦爾斯的卡爾索特烤蔥。'], ['堅果紅椒醬', '羅梅斯科醬。']]
   },
   '西班牙/奧維耶多': {
@@ -195,7 +195,7 @@ window.CURATED_ES = {
   },
   '西班牙/瓦拉多利德': {
     q: 'Valladolid',
-    spots: [['國立雕塑博物館', '西班牙的宗教雕塑收藏。', '', [41.66, -4.72]]],
+    spots: [['國立雕塑博物館', '西班牙的宗教雕塑收藏。', '', [41.66, -4.72]], ['佩尼亞菲耶爾城堡', '船形的山頂城堡，內有葡萄酒博物館。', '佩尼亞菲耶爾城堡', [41.5967, -4.1143]]],
     foods: [['烤乳羊', '柴火烤的小羔羊。'], ['斗羅河葡萄酒', '斗羅河岸的紅酒。']]
   },
   '西班牙/特魯埃爾': {
@@ -205,22 +205,187 @@ window.CURATED_ES = {
   },
   '西班牙/蘭薩羅特島': {
     q: 'Lanzarote',
-    spots: [['蒂曼法亞國家公園', '火山熔岩地景。', '蒂曼法亚国家公园', [28.9942, -13.7933]], ['水之洞', '熔岩洞改建的藝術空間。', '', [29.1572, -13.4305]]],
+    spots: [['蒂曼法亞國家公園', '火山熔岩地景。', '蒂曼法亚国家公园', [28.9942, -13.7933]], ['水之洞', '熔岩洞改建的藝術空間。', '', [29.1572, -13.4305]], ['綠洞', '火山熔岩形成的長隧道。', '', [29.1611, -13.4389], 'https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Lanzarote_5_Luc_Viatour.jpg/500px-Lanzarote_5_Luc_Viatour.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail'], ['河口觀景台', '曼里克設計，俯瞰拉格拉西奧薩島。', '', [29.2144, -13.4811], 'https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Lanzarote-Mirador_del_Rio-a.jpg/500px-Lanzarote-Mirador_del_Rio-a.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail'], ['仙人掌花園', '曼里克在舊採石場打造的花園。', '', [29.0803, -13.4764], 'https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Jard%C3%ADn_de_Cactus-pjt.jpg/500px-Jard%C3%ADn_de_Cactus-pjt.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail']],
     foods: [['火山烤肉', '用地熱烤的肉。'], ['馬爾瓦西亞白酒', '火山坑裡種的葡萄。']]
   },
   '西班牙/梅諾卡島': {
     q: 'Menorca',
-    spots: [['休達德亞', '梅諾卡的舊首府。', '休达德拉 (西班牙)', [40.0014, 3.8364]]],
+    spots: [['休達德亞', '梅諾卡的舊首府。', '休达德拉 (西班牙)', [40.0014, 3.8364]], ['馬卡雷利亞海灣', '松林環抱的碧綠小海灣。', '', [39.9387, 3.9371], 'https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Macarella_16.jpg/500px-Macarella_16.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail']],
     foods: [['龍蝦燉湯', '梅諾卡的龍蝦鍋。'], ['馬翁起司', '島上的方形起司。'], ['琴酒檸檬水', '波馬達。']]
   },
   '西班牙/科瓦東加': {
     q: 'Cangas de Onís',
-    spots: [['科瓦東加', '收復失地運動的起點與高山湖。', '', [43.3167, -5.05]], ['歐洲之峰', '西班牙第一座國家公園。', '歐羅巴山', [43.2, -4.8]]],
+    spots: [['科瓦東加', '收復失地運動的起點與高山湖。', '', [43.3167, -5.05]], ['歐洲之峰', '西班牙第一座國家公園。', '歐羅巴山', [43.2, -4.8]], ['科瓦東加湖', '歐洲之峰裡的兩座冰川湖。', '', [43.2753, -4.9853], 'https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Lago_Ercina_2015.jpg/500px-Lago_Ercina_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail'], ['卡雷斯步道', '鑿在峽谷峭壁上的健行路線。', '', [43.2134, -4.9052], 'https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Mapa_Ruta_del_Cares%2C_Bulnes%2C_funicular_de_Bulnes.png/500px-Mapa_Ruta_del_Cares%2C_Bulnes%2C_funicular_de_Bulnes.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail']],
     foods: [['卡伯瑞勒斯起司', '洞穴熟成的藍紋起司。'], ['白豆燉肉', '阿斯圖里亞斯的燉豆。']]
   },
   '西班牙/馬貝拉': {
     q: 'Marbella',
     spots: [['馬貝拉', '太陽海岸的度假勝地。', '马尔韦利亚', [36.5167, -4.8833]]],
     foods: [['沙丁魚串', '海灘的炭烤沙丁魚。']]
+  },
+  '西班牙/卡達克斯': {
+    q: 'Cadaqués, Girona',
+    spots: [['卡達克斯', '達利鍾愛的白色海灣小鎮。', '卡达克斯', [42.2886, 3.2778]], ['達利故居博物館', '利加特港由漁屋改建的達利住所。', '', [42.2931, 3.2862], 'https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Casadali.png/500px-Casadali.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail'], ['克雷烏斯角', '伊比利半島最東端的奇岩海岬。', '克雷烏斯角', [42.3192, 3.3219]]],
+    foods: [['龍蝦燉飯', '布拉瓦海岸的湯汁海鮮飯。']]
+  },
+  '西班牙/貝薩盧': {
+    q: 'Besalú, Girona',
+    spots: [['貝薩盧', '以有塔樓的中世紀石橋聞名。', '贝萨卢', [42.1989, 2.6986]]],
+    foods: []
+  },
+  '西班牙/托薩德馬爾': {
+    q: 'Tossa de Mar, Girona',
+    spots: [['托薩德馬爾', '海灘旁矗立中世紀城牆的小鎮。', '滨海托萨', [41.7206, 2.9319]]],
+    foods: []
+  },
+  '西班牙/康蘇埃格拉': {
+    q: 'Consuegra, Toledo',
+    spots: [['康蘇埃格拉風車', '山脊上的一排白色風車，唐吉訶德的風景。', '孔苏埃格拉', [39.4619, -3.6064], 'https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Flag_of_Consuegra_Spain.svg/500px-Flag_of_Consuegra_Spain.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail']],
+    foods: [['番紅花', '拉曼查的番紅花品質聞名。']]
+  },
+  '西班牙/阿爾巴拉辛': {
+    q: 'Albarracín, Teruel',
+    spots: [['阿爾巴拉辛', '粉紅色土牆的山城，常被選為最美小鎮。', '阿尔瓦拉辛', [40.4083, -1.4394]]],
+    foods: []
+  },
+  '西班牙/奧爾德薩': {
+    q: 'Torla-Ordesa, Huesca',
+    spots: [['奧爾德薩國家公園', '庇里牛斯山的U形峽谷與瀑布。', '奧爾德薩和佩爾迪多山國家公園', [42.6717, 0.0556]]],
+    foods: []
+  },
+  '西班牙/韋斯卡': {
+    q: 'Huesca, Aragon',
+    spots: [['洛阿雷城堡', '歐洲保存最好的羅馬式城堡之一。', '洛阿雷城堡', [42.3156, -0.6242]]],
+    foods: []
+  },
+  '西班牙/洛格羅尼奧': {
+    q: 'Logroño, La Rioja',
+    spots: [['聖米揚修道院', '最早的西班牙文手稿發現地。', '', [42.3259, -2.8657], 'https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Monasterio_de_Yuso_2.jpg/500px-Monasterio_de_Yuso_2.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail']],
+    foods: [['里奧哈紅酒', '西班牙最著名的紅酒產區。'], ['月桂街蘑菇串', '月桂街小酒館的招牌鐵板蘑菇。'], ['葡萄藤烤羊排', '用葡萄藤炭火烤的小羊排。']]
+  },
+  '西班牙/埃爾謝戈': {
+    q: 'Elciego, Álava',
+    spots: [['里斯卡爾侯爵酒莊飯店', '法蘭克·蓋瑞設計的彩色鈦金屬屋頂。', '里斯卡爾侯爵酒莊飯店', [42.5116, -2.618]]],
+    foods: []
+  },
+  '西班牙/格爾尼卡': {
+    q: 'Gernika-Lumo, Biscay',
+    spots: [['格爾尼卡之樹', '巴斯克自由的象徵。', '', [43.3147, -2.6797], 'https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Arbre_de_Gernika.jpg/500px-Arbre_de_Gernika.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail'], ['烏爾代拜生物圈保護區', '河口濕地與衝浪海岸。', '', [43.3322, -2.6719], 'https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Mundaka.jpg/500px-Mundaka.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail']],
+    foods: []
+  },
+  '西班牙/赫塔里亞': {
+    q: 'Getaria, Gipuzkoa',
+    spots: [['巴黎世家博物館', '時裝大師巴倫西亞加的故鄉。', '', [43.3015, -2.2049]]],
+    foods: [['炭烤大菱鮃', '整條魚在戶外炭火上烤。'], ['查科利白酒', '微氣泡的巴斯克白酒。']]
+  },
+  '西班牙/翁達里維亞': {
+    q: 'Hondarribia, Gipuzkoa',
+    spots: [['翁達里維亞', '彩色陽台的邊境漁村。', '丰特拉维亚', [43.3667, -1.7958]]],
+    foods: [['品丘', '聖佩德羅街的小酒館。']]
+  },
+  '西班牙/科米利亞斯': {
+    q: 'Comillas, Cantabria',
+    spots: [['奇想屋', '高第早期的向日葵磁磚別墅。', '奇想屋', [43.3837, -4.2927]]],
+    foods: []
+  },
+  '西班牙/里瓦德奧': {
+    q: 'Ribadeo, Lugo',
+    spots: [['大教堂海灘', '退潮時可走進的天然石拱。', '大教堂海灘', [43.5539, -7.1572]]],
+    foods: []
+  },
+  '西班牙/比戈': {
+    q: 'Vigo, Pontevedra',
+    spots: [['謝斯群島', '被譽為世界最美海灘之一的國家公園。', '谢斯群岛', [42.2233, -8.9039]]],
+    foods: [['生蠔', '石頭街現開的生蠔。'], ['阿爾巴利諾白酒', '下海灣產區的白酒。']]
+  },
+  '西班牙/菲斯特拉': {
+    q: 'Fisterra, A Coruña',
+    spots: [['菲尼斯特雷角', '朝聖者的「世界盡頭」。', '', [42.8825, -9.2722], 'https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Finisterre.JPG/500px-Finisterre.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail']],
+    foods: []
+  },
+  '西班牙/庫迪列羅': {
+    q: 'Cudillero, Asturias',
+    spots: [['庫迪列羅', '沿山谷層疊的彩色漁村。', '库迪列罗', [43.56, -6.15]]],
+    foods: []
+  },
+  '西班牙/阿斯托加': {
+    q: 'Astorga, León',
+    spots: [['阿斯托加主教宮', '高第設計的新哥德式宮殿。', '阿斯托加主教宫', [42.4578, -6.056]]],
+    foods: [['馬拉加托燉菜', '先吃肉、最後喝湯的倒序燉菜。'], ['阿斯托加奶油酥餅', '當地甜點名產。']]
+  },
+  '西班牙/拉斯梅德拉斯': {
+    q: 'Las Médulas, León',
+    spots: [['拉斯梅德拉斯', '古羅馬金礦留下的紅色奇景。', '拉斯梅杜拉斯', [42.4589, -6.76]]],
+    foods: []
+  },
+  '西班牙/瓜達盧佩': {
+    q: 'Guadalupe, Cáceres',
+    spots: [['瓜達盧佩皇家聖母修道院', '融合哥德與穆德哈爾風格的朝聖地。', '王家瓜達露佩聖母修道院', [39.4528, -5.3275]]],
+    foods: []
+  },
+  '西班牙/特魯希略': {
+    q: 'Trujillo, Cáceres',
+    spots: [['特魯希略', '征服者皮薩羅的故鄉，主廣場氣勢十足。', '特鲁希略 (卡塞雷斯省)', [39.4653, -5.8789], 'https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Espa%C3%B1aLoc.svg/500px-Espa%C3%B1aLoc.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail']],
+    foods: []
+  },
+  '西班牙/埃爾切': {
+    q: 'Elche, Alicante',
+    spots: [['埃爾切椰棗林', '歐洲最大的棕櫚園。', '埃尔切的棕榈林', [38.27, -0.698]]],
+    foods: []
+  },
+  '西班牙/瓜達萊斯特': {
+    q: 'El Castell de Guadalest, Alicante',
+    spots: [['瓜達萊斯特', '蓋在岩峰上的村落與碧綠水庫。', '瓜达莱斯特', [38.6769, -0.1978], 'https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Bandera_del_Castell_de_Guadalest.svg/500px-Bandera_del_Castell_de_Guadalest.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail']],
+    foods: []
+  },
+  '西班牙/卡爾佩': {
+    q: 'Calp, Alicante',
+    spots: [['伊法克岩', '海邊高三百多公尺的巨岩，可登頂。', '', [38.6342, 0.0764], 'https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Pe%C3%B1%C3%B3n_de_Ifach%2C_Calpe%2C_Espa%C3%B1a%2C_2014-07-01%2C_DD_14.JPG/500px-Pe%C3%B1%C3%B3n_de_Ifach%2C_Calpe%2C_Espa%C3%B1a%2C_2014-07-01%2C_DD_14.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail']],
+    foods: []
+  },
+  '西班牙/佩尼斯科拉': {
+    q: 'Peníscola, Castellón',
+    spots: [['佩尼斯科拉城堡', '伸入海中的教宗城堡。', '', [40.3589, 0.4081], 'https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Pe%C3%B1%C3%ADscola_-_aerial_view.jpg/500px-Pe%C3%B1%C3%ADscola_-_aerial_view.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail']],
+    foods: []
+  },
+  '西班牙/巴埃薩': {
+    q: 'Baeza, Jaén',
+    spots: [['巴埃薩', '與烏韋達並列世界遺產的文藝復興小城。', '巴埃萨', [37.9833, -3.4667]]],
+    foods: []
+  },
+  '西班牙/安特克拉': {
+    q: 'Antequera, Málaga',
+    spots: [['安特克拉石墓遺址', '歐洲重要的巨石墓群。', '', [37.0246, -4.5463], 'https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Dolmen_and_Torcal-008.jpg/500px-Dolmen_and_Torcal-008.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail'], ['埃爾托爾卡爾', '層層堆疊的喀斯特石林。', '安特克拉的托尔卡尔山自然保护区', [36.9636, -4.5456], 'https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Karst_rocks_El_Torcal_Andalusia_Spain.jpg/500px-Karst_rocks_El_Torcal_Andalusia_Spain.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail']],
+    foods: []
+  },
+  '西班牙/弗里希利亞納': {
+    q: 'Frigiliana, Málaga',
+    spots: [['弗里希利亞納', '鵝卵石階梯與白牆的山城。', '弗里希利亚纳', [36.7833, -3.9]]],
+    foods: []
+  },
+  '西班牙/塞特尼爾': {
+    q: 'Setenil de las Bodegas, Cádiz',
+    spots: [['塞特尼爾德拉斯博德加斯', '房屋嵌在巨岩下的白色村莊。', '塞特尼尔-德拉斯博德加斯', [36.8625, -5.1814]]],
+    foods: []
+  },
+  '西班牙/阿爾科斯': {
+    q: 'Arcos de la Frontera, Cádiz',
+    spots: [['阿爾科斯', '懸崖頂上的安達魯西亞白色小鎮。', '阿尔科斯-德拉弗龙特拉', [36.7483, -5.8063]]],
+    foods: []
+  },
+  '西班牙/阿爾梅里亞': {
+    q: 'Almería, Andalusia',
+    spots: [['阿爾梅里亞阿爾卡薩瓦', '俯瞰港口的大型摩爾要塞。', '', [36.8411, -2.4719], 'https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Alcazaba_de_Almer%C3%ADa.jpg/500px-Alcazaba_de_Almer%C3%ADa.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail'], ['加塔角自然公園', '歐洲少見的火山荒漠海岸。', '', [36.7833, -2.1], 'https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Arrecife_de_las_Sirenas.jpg/500px-Arrecife_de_las_Sirenas.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail']],
+    foods: []
+  },
+  '西班牙/戈梅拉島': {
+    q: 'La Gomera',
+    spots: [['加拉霍奈國家公園', '第三紀留下的月桂森林。', '加拉霍奈国家公园', [28.1261, -17.2372]]],
+    foods: []
+  },
+  '西班牙/拉帕爾馬島': {
+    q: 'La Palma, Canary Islands',
+    spots: [['塔武連特山國家公園', '巨大的火山凹地。', '塔武连特山国家公园', [28.7167, -17.8667]], ['穆查丘斯羅克天文台', '世界頂級的觀星地點。', '穆查丘斯罗克天文台', [28.7636, -17.8947]]],
+    foods: []
   }
 };

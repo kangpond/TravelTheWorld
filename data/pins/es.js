@@ -1389,6 +1389,17 @@
    "x": "新比薩格拉門（Puerta de Bisagra Nueva）是托萊多最知名的一個中世紀城門。 此門最初為摩爾人建造，但是主要部分是由阿隆索·科瓦魯比阿斯（Alonso de Covarrubias）興建於1559年。城門上刻有查理五世的紋章。它取代老比薩格拉門（Puerta Bisagra Antigua），成為該市的主要入口。"
   },
   {
+   "n": "聖多默教堂",
+   "d": "收藏葛雷柯名作《奧爾加斯伯爵的葬禮》。",
+   "town": "西班牙/托雷多",
+   "rank": 7,
+   "lng": -4.0281,
+   "lat": 39.8568,
+   "wiki": "圣多默堂 (托莱多)",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Tol%C3%A8de_-_clocher_de_Santo_Tom%C3%A9.JPG/500px-Tol%C3%A8de_-_clocher_de_Santo_Tom%C3%A9.JPG?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "聖多默堂（Iglesia de Santo Tomé）位於西班牙中部古都托萊多的歷史中心，供奉聖多默。卡斯蒂利亞國王阿方索七世征服該市後，將一座11世紀清真寺改為天主教堂。12世紀已見於記載。原清真寺建築並未進行重大改建。但是到14世紀初，原清真寺建築毀壞，於是徹底重建，原叫拜樓改建為穆德哈爾風格的方形鐘樓。"
+  },
+  {
    "n": "塞哥維亞輸水道",
    "d": "兩千年前的羅馬水道橋。",
    "town": "西班牙/塞哥維亞",
@@ -1431,6 +1442,15 @@
    "wiki": "圣伊尔德丰索宫",
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/La_Granja_-_Palacio_Real_de_La_Granja_de_San_Ildefonso_02_2017-10-24.jpg/500px-La_Granja_-_Palacio_Real_de_La_Granja_de_San_Ildefonso_02_2017-10-24.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "x": "聖伊德方索宮（西班牙語：Palacio Real de La Granja de San Ildefonso）是西班牙君主的王宮，位於馬德里以北80公里塞哥維亞省的聖伊德方索，巴洛克建築風格，有廣闊的法國式園林與雕塑噴泉，由費利佩五世建造。目前是一處熱門的旅遊目的地。"
+  },
+  {
+   "n": "科卡城堡",
+   "d": "紅磚砌成的穆德哈爾式城堡。",
+   "town": "西班牙/塞哥維亞",
+   "rank": 4,
+   "lng": -4.5252,
+   "lat": 41.2151,
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Castele_01.JPG/500px-Castele_01.JPG?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
    "n": "畢爾包古根漢美術館",
@@ -1977,6 +1997,15 @@
    "lat": 28.2439
   },
   {
+   "n": "阿納加山脈",
+   "d": "雲霧繚繞的月桂林步道。",
+   "town": "西班牙/特內里費島",
+   "rank": 7,
+   "lng": -16.2408,
+   "lat": 28.5306,
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Chamorga%2C_Macizo_de_Anaga%2C_Tenerife%2C_Spain_35.jpg/500px-Chamorga%2C_Macizo_de_Anaga%2C_Tenerife%2C_Spain_35.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
    "n": "伊比薩舊城",
    "d": "城牆環繞的山丘舊城，世界遺產。",
    "town": "西班牙/伊比薩島",
@@ -1988,6 +2017,26 @@
    "x": "伊比薩（西班牙語：Ibiza，西班牙語發音：[iˈβiθa]；加泰隆尼亞語：Eivissa (1986年恢復)，加泰隆尼亞語發音：[əjˈvisə]）是一座西班牙城市，位於巴利亞利群島自治區伊比薩島的東南海岸。伊比薩分為兩個部分：老城，稱為「上城」（D'Alt Vila），位於海邊的小山上，新城，稱為「擴展區」（Eixample）。"
   },
   {
+   "n": "維德拉島",
+   "d": "從海中拔起的石灰岩島，看夕陽的名所。",
+   "town": "西班牙/伊比薩島",
+   "rank": 1,
+   "lng": 1.1994,
+   "lat": 38.8669,
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Ibiza_Es_Vedr%C3%A0_from_east_asv2023-04_img1.jpg/500px-Ibiza_Es_Vedr%C3%A0_from_east_asv2023-04_img1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+   "n": "福門特拉島",
+   "d": "搭船半小時可到，水清沙白。",
+   "town": "西班牙/伊比薩島",
+   "rank": 2,
+   "lng": 1.45,
+   "lat": 38.7,
+   "wiki": "福门特拉岛",
+   "x": "福門特拉島（西班牙語：Formentera）是地中海西部的一個島嶼，屬西班牙巴利亞利群島的一部分，位於第三大島伊比薩島以南6公里，全島長約19公里。 福門特拉島主要由兩個叢林覆蓋的岬角構成，中間的窪地與白沙海灘相連，旅遊業是最主要經濟和收益來源。 島上人口約11,389（2023年），主要城鎮是聖弗朗西斯科。每年七月舉行祭神節活動。",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Bandera_de_Formentera.svg/500px-Bandera_de_Formentera.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
    "n": "布爾戈斯主教座堂",
    "d": "哥德式大教堂，世界遺產。",
    "town": "西班牙/布爾戈斯",
@@ -1997,6 +2046,15 @@
    "wiki": "布尔戈斯主教座堂",
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Catedral_de_Burgos.jpg/500px-Catedral_de_Burgos.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "x": "布爾戈斯主教座堂（西班牙語：Catedral de Burgos）是一座哥德式的羅馬天主教布爾戈斯總教區主教座堂，位於西班牙北部城市布爾戈斯，供奉聖母，以規模​​龐大和獨特的建築而聞名。"
+  },
+  {
+   "n": "人類演化博物館",
+   "d": "展示阿塔普埃爾卡遺址的人類化石。",
+   "town": "西班牙/布爾戈斯",
+   "rank": 1,
+   "lng": -3.6972,
+   "lat": 42.3392,
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Human_Evolution_Museum.jpg/500px-Human_Evolution_Museum.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
    "n": "萊昂主教座堂",
@@ -2016,6 +2074,15 @@
    "rank": 1,
    "lng": -5.5706,
    "lat": 42.5983
+  },
+  {
+   "n": "聖依西多祿聖殿",
+   "d": "羅馬式壁畫保存極佳的王室陵墓。",
+   "town": "西班牙/萊昂",
+   "rank": 2,
+   "lng": -5.571,
+   "lat": 42.601,
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Bas%C3%ADlica_de_San_Isidoro_de_Le%C3%B3n._Fachada_principal.jpg/500px-Bas%C3%ADlica_de_San_Isidoro_de_Le%C3%B3n._Fachada_principal.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
    "n": "阿維拉城牆",
@@ -2040,6 +2107,26 @@
    "x": "懸空之屋（西班牙語：Casas Colgadas）是位於西班牙卡斯蒂利亞-拉曼恰自治區首府昆卡市的建築。懸空之屋修建時間未知，但在15世紀時就已見記載。懸空之屋已進行多次修繕，最近一次修繕是在1920年代。"
   },
   {
+   "n": "昆卡主教座堂",
+   "d": "西班牙最早的哥德式主教座堂之一。",
+   "town": "西班牙/昆卡",
+   "rank": 1,
+   "lng": -2.129,
+   "lat": 40.0785,
+   "wiki": "昆卡主教座堂",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Catedral_cuenca.jpg/500px-Catedral_cuenca.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "昆卡主教座堂（西班牙語：Catedral de Cuenca）是位於西班牙東南部城市昆卡的一座羅馬天主教的教堂。這座教堂是一座盎格魯諾曼哥德式建築。教堂始建於1196年，竣工於1257年。"
+  },
+  {
+   "n": "魔法之城",
+   "d": "風化成蘑菇與動物形狀的石灰岩。",
+   "town": "西班牙/昆卡",
+   "rank": 2,
+   "lng": -2.0097,
+   "lat": 40.2081,
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/09042009_164759_CEC_0091_-_WLE_Spain_2015.jpg/500px-09042009_164759_CEC_0091_-_WLE_Spain_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
    "n": "赫羅納主教座堂",
    "d": "擁有世界最寬的哥德式中殿。",
    "town": "西班牙/赫羅納",
@@ -2049,6 +2136,15 @@
    "wiki": "赫羅納主教座堂",
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/La_Catedral_de_Santa_Maria_de_Girona_12.jpg/500px-La_Catedral_de_Santa_Maria_de_Girona_12.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "x": "赫羅納主教座堂（西班牙語：Catedral de Santa Maria de Girona），是位於西班牙城市赫羅納的一座天主教堂。該教堂為天主教赫羅納教區的主教座堂，於10世紀建成，13世紀改建為哥德式。"
+  },
+  {
+   "n": "赫羅納猶太區",
+   "d": "保存完整的中世紀石板巷弄。",
+   "town": "西班牙/赫羅納",
+   "rank": 1,
+   "lng": 2.8254,
+   "lat": 41.986,
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Call-Girona.JPG/500px-Call-Girona.JPG?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
    "n": "達利劇院博物館",
@@ -2072,6 +2168,17 @@
    "x": "加的斯聖十字主教座堂（Catedral de Santa Cruz de Cádiz）是羅馬天主教加的斯教區的主教座堂，位於 西班牙南部城市加的斯。1931年被列為西班牙文化遺產。 老主教座堂於1260年建成，在1596年燒毀。直到1776年才開始在原址上建設新主教座堂。建築師Vicente Acero曾經設計了格蘭納達主教座堂。"
   },
   {
+   "n": "貝洛克勞迪亞",
+   "d": "沙灘旁的古羅馬城市遺跡。",
+   "town": "西班牙/加的斯",
+   "rank": 1,
+   "lng": -5.7747,
+   "lat": 36.0897,
+   "wiki": "巴埃洛克劳狄亚",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Beach_of_Bolonia_-_004_-_Baelo_Claudia.jpg/500px-Beach_of_Bolonia_-_004_-_Baelo_Claudia.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "巴埃洛克勞狄亞（西班牙語：Baelo Claudia）是位於西班牙南部安達盧西亞自治區加的斯省南部的一處古羅馬小鎮遺址，距離塔里法22公里。它位於直布羅陀海峽沿岸，距今約2000年歷史。它最初是一個小漁村，在克勞狄一世時期達到繁榮。然而後來由於地震等自然因素，小鎮逐漸沒落，並在公元6世紀後被廢棄。"
+  },
+  {
    "n": "梅里達羅馬劇場",
    "d": "仍在使用的古羅馬劇場。",
    "town": "西班牙/梅里達",
@@ -2083,6 +2190,26 @@
    "x": "梅里達羅馬劇場（西班牙語：Teatro romano de Mérida）是一座由古羅馬在其奧古斯達埃梅里達殖民地（位於今天西班牙的梅里達）建造的古代劇場。該劇場的建造由瑪爾庫斯·維普撒尼烏斯·阿格里帕執政官推動，而根據建築中銘刻的日期，該劇場是在公元前16-15年落成的。"
   },
   {
+   "n": "國立羅馬藝術博物館",
+   "d": "莫內歐設計的紅磚拱廊博物館。",
+   "town": "西班牙/梅里達",
+   "rank": 1,
+   "lng": -6.3399,
+   "lat": 38.9173,
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/MNAR_%28M%C3%A9rida%29_Exterior_01.jpg/500px-MNAR_%28M%C3%A9rida%29_Exterior_01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+   "n": "梅里達羅馬橋",
+   "d": "現存最長的古羅馬橋樑之一。",
+   "town": "西班牙/梅里達",
+   "rank": 2,
+   "lng": -6.3508,
+   "lat": 38.9131,
+   "wiki": "羅馬橋 (梅里達)",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Puente_Romano_y_Puente_de_Lusitania%2C_M%C3%A9rida.jpg/500px-Puente_Romano_y_Puente_de_Lusitania%2C_M%C3%A9rida.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "羅馬橋（Puente Romano）是位於西班牙西南部城市梅里達的一座羅馬橋梁，跨過瓜地亞納河。這座橋梁是世界最長的現存古羅馬橋梁。"
+  },
+  {
    "n": "潘普洛納鬥牛場",
    "d": "奔牛節的終點。",
    "town": "西班牙/潘普洛納",
@@ -2091,6 +2218,15 @@
    "lat": 42.8159,
    "wiki": "潘普洛纳斗牛场",
    "x": "潘普洛納鬥牛場（Plaza de Toros de Pamplona）是一個鬥牛場，位於西班牙納瓦拉大區首府潘普洛納。目前用於鬥牛。該鬥牛場興建於1922年，一共能容納19529人，是西班牙第二大鬥牛場。在聖費爾明節期間，這裡是奔牛的終點。"
+  },
+  {
+   "n": "奧利特王宮",
+   "d": "童話般的納瓦拉國王城堡。",
+   "town": "西班牙/潘普洛納",
+   "rank": 1,
+   "lng": -1.6494,
+   "lat": 42.4817,
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Palacio_de_Olite.JPG/500px-Palacio_de_Olite.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
    "n": "馬斯帕洛馬斯沙丘",
@@ -2110,6 +2246,28 @@
    "wiki": "塔拉戈纳圆形剧场",
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Amphitheatre_of_Tarragona_02.jpg/500px-Amphitheatre_of_Tarragona_02.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "x": "塔拉戈納圓形劇場（西班牙語：anfiteatro de Tarraco）是位於西班牙東北部的加泰隆尼亞地區塔拉戈納的圓形劇場。它建於公元2世紀，可以容納多達15000名觀眾。它是塔拉科考古遺址的一部分，2000年被聯合國教科文組織宣布為世界文化遺產。它現在由塔拉戈納歷史博物館負責管理維護。"
+  },
+  {
+   "n": "魔鬼橋水道",
+   "d": "兩層拱的羅馬輸水道，可以走在上面。",
+   "town": "西班牙/塔拉戈納",
+   "rank": 1,
+   "lng": 1.2436,
+   "lat": 41.1467,
+   "wiki": "費雷雷斯水道橋",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Les_Ferreres_Aqueduct.jpg/500px-Les_Ferreres_Aqueduct.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "費雷雷斯水道橋（加泰隆尼亞語：Aqüeducte de les Ferreres），又稱魔鬼橋（Pont del Diable），是一座位於西班牙加泰隆尼亞塔拉哥納附近的古羅馬水道橋。這座橋梁曾是塔拉哥納的供水系統，被列入世界文化遺產。"
+  },
+  {
+   "n": "波夫萊特修道院",
+   "d": "歷代亞拉岡國王長眠的世界遺產。",
+   "town": "西班牙/塔拉戈納",
+   "rank": 2,
+   "lng": 1.0825,
+   "lat": 41.3808,
+   "wiki": "波夫萊特修道院",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Poblet_Monastery.jpg/500px-Poblet_Monastery.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "波夫萊特修道院（加泰隆尼亞語：Monestir Reial de Santa Maria de Poblet，西班牙語：Real Monasterio de Santa María de Poblet）是位於西班牙加泰隆尼亞塔拉戈納省熙篤會的一座修道院。波夫萊特修道院是西班牙規模最大的修道院之一。修道院始建於1151年。"
   },
   {
    "n": "納蘭科聖母教堂",
@@ -2216,6 +2374,17 @@
    "lat": 41.66
   },
   {
+   "n": "佩尼亞菲耶爾城堡",
+   "d": "船形的山頂城堡，內有葡萄酒博物館。",
+   "town": "西班牙/瓦拉多利德",
+   "rank": 1,
+   "lng": -4.1143,
+   "lat": 41.5967,
+   "wiki": "佩尼亞菲耶爾城堡",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Castillo_pe%C3%B1afiel_desde_plaza_coso_valladolid.jpg/500px-Castillo_pe%C3%B1afiel_desde_plaza_coso_valladolid.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "佩尼亞菲耶爾城堡（西班牙語：Castillo de Peñafiel）是位於西班牙瓦拉多利德省城市佩尼亞菲耶爾的一座城堡。城堡長達150公尺（490英尺），寬達10米（33英尺）。該城堡在1917年被西班牙政府列入國家紀念建築。"
+  },
+  {
    "n": "特魯埃爾主教座堂",
    "d": "穆德哈爾式的磚造塔樓，世界遺產。",
    "town": "西班牙/特魯埃爾",
@@ -2246,6 +2415,33 @@
    "lat": 29.1572
   },
   {
+   "n": "綠洞",
+   "d": "火山熔岩形成的長隧道。",
+   "town": "西班牙/蘭薩羅特島",
+   "rank": 2,
+   "lng": -13.4389,
+   "lat": 29.1611,
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Lanzarote_5_Luc_Viatour.jpg/500px-Lanzarote_5_Luc_Viatour.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+   "n": "河口觀景台",
+   "d": "曼里克設計，俯瞰拉格拉西奧薩島。",
+   "town": "西班牙/蘭薩羅特島",
+   "rank": 3,
+   "lng": -13.4811,
+   "lat": 29.2144,
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Lanzarote-Mirador_del_Rio-a.jpg/500px-Lanzarote-Mirador_del_Rio-a.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+   "n": "仙人掌花園",
+   "d": "曼里克在舊採石場打造的花園。",
+   "town": "西班牙/蘭薩羅特島",
+   "rank": 4,
+   "lng": -13.4764,
+   "lat": 29.0803,
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Jard%C3%ADn_de_Cactus-pjt.jpg/500px-Jard%C3%ADn_de_Cactus-pjt.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
    "n": "休達德亞",
    "d": "梅諾卡的舊首府。",
    "town": "西班牙/梅諾卡島",
@@ -2255,6 +2451,15 @@
    "wiki": "休达德拉 (西班牙)",
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/CiutadellaPort.jpg/500px-CiutadellaPort.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "x": "休達德拉（西班牙語：Ciudadela；加泰隆尼亞語：Ciutadella de Menorca）是西班牙巴利亞利群島的一個市鎮。總面積186平方公里，總人口23103人（2001年），人口密度124人/平方公里。"
+  },
+  {
+   "n": "馬卡雷利亞海灣",
+   "d": "松林環抱的碧綠小海灣。",
+   "town": "西班牙/梅諾卡島",
+   "rank": 1,
+   "lng": 3.9371,
+   "lat": 39.9387,
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Macarella_16.jpg/500px-Macarella_16.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
    "n": "科瓦東加",
@@ -2276,6 +2481,24 @@
    "x": "歐羅巴山是西班牙的山脈，屬於坎塔布連山脈的一部分，距離該國北岸20公里，橫跨阿斯圖里亞斯、卡斯蒂利亞-萊昂和坎塔布里亞，面積646平方公里，最高點海拔高度2,650米，山體由石灰岩組成。"
   },
   {
+   "n": "科瓦東加湖",
+   "d": "歐洲之峰裡的兩座冰川湖。",
+   "town": "西班牙/科瓦東加",
+   "rank": 2,
+   "lng": -4.9853,
+   "lat": 43.2753,
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Lago_Ercina_2015.jpg/500px-Lago_Ercina_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+   "n": "卡雷斯步道",
+   "d": "鑿在峽谷峭壁上的健行路線。",
+   "town": "西班牙/科瓦東加",
+   "rank": 3,
+   "lng": -4.9052,
+   "lat": 43.2134,
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Mapa_Ruta_del_Cares%2C_Bulnes%2C_funicular_de_Bulnes.png/500px-Mapa_Ruta_del_Cares%2C_Bulnes%2C_funicular_de_Bulnes.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
    "n": "馬貝拉",
    "d": "太陽海岸的度假勝地。",
    "town": "西班牙/馬貝拉",
@@ -2285,6 +2508,412 @@
    "wiki": "马尔韦利亚",
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Harbor_in_Puerto_Banus%2C_Costa_del_Sol%2C_Spain%2C_Dec_2004_3.jpg/500px-Harbor_in_Puerto_Banus%2C_Costa_del_Sol%2C_Spain%2C_Dec_2004_3.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "x": "馬貝拉（西班牙語：Marbella，發音：[maɾˈβeʎa]）是西班牙南部安達魯西亞自治區馬拉加省的一個城市，太陽海岸重要的旅遊城市。該市瀕臨地中海，介於馬拉加市和直布羅陀之間。"
+  },
+  {
+   "n": "卡達克斯",
+   "d": "達利鍾愛的白色海灣小鎮。",
+   "town": "西班牙/卡達克斯",
+   "rank": 0,
+   "lng": 3.2778,
+   "lat": 42.2886,
+   "wiki": "卡达克斯",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Cadaques_Pueblo_Marinero.JPG/500px-Cadaques_Pueblo_Marinero.JPG?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "卡達克斯（西班牙語：Cadaqués），是西班牙加泰隆尼亞赫羅納省的一個市鎮。總面積27平方公里，2001年總人口2024人，人口密度75人/平方公里。"
+  },
+  {
+   "n": "達利故居博物館",
+   "d": "利加特港由漁屋改建的達利住所。",
+   "town": "西班牙/卡達克斯",
+   "rank": 1,
+   "lng": 3.2862,
+   "lat": 42.2931,
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Casadali.png/500px-Casadali.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+   "n": "克雷烏斯角",
+   "d": "伊比利半島最東端的奇岩海岬。",
+   "town": "西班牙/卡達克斯",
+   "rank": 2,
+   "lng": 3.3219,
+   "lat": 42.3192,
+   "wiki": "克雷烏斯角",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Localitzaci%C3%B3_Cap_de_creus.png/500px-Localitzaci%C3%B3_Cap_de_creus.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "克雷烏斯角（加泰隆尼亞語：Cap de Creus），是西班牙的海岬，位於該國東北部加泰隆尼亞，處於法國邊境以南25公里的伊比利亞半島東端，最高點海拔高度670米。"
+  },
+  {
+   "n": "貝薩盧",
+   "d": "以有塔樓的中世紀石橋聞名。",
+   "town": "西班牙/貝薩盧",
+   "rank": 0,
+   "lng": 2.6986,
+   "lat": 42.1989,
+   "wiki": "贝萨卢",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Besal%C3%BA%2C_Pont_Vell.jpg/500px-Besal%C3%BA%2C_Pont_Vell.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "貝薩盧（西班牙語：Besalú），是西班牙加泰隆尼亞赫羅納省的一個市鎮。總面積5平方公里，總人口2032人（2001年），人口密度406人/平方公里。"
+  },
+  {
+   "n": "托薩德馬爾",
+   "d": "海灘旁矗立中世紀城牆的小鎮。",
+   "town": "西班牙/托薩德馬爾",
+   "rank": 0,
+   "lng": 2.9319,
+   "lat": 41.7206,
+   "wiki": "滨海托萨",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Tossa_march_2005.JPG/500px-Tossa_march_2005.JPG?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "濱海托薩（西班牙語：Tosa de Mar；加泰隆尼亞語：Tossa de Mar）是西班牙加泰隆尼亞赫羅納省塞爾瓦縣的一個市鎮。總面積38平方公里，總人口4366人（2001年），人口密度115人/平方公里。 該地傳統產業為種植業、漁業。近年旅遊業也逐漸興起。"
+  },
+  {
+   "n": "康蘇埃格拉風車",
+   "d": "山脊上的一排白色風車，唐吉訶德的風景。",
+   "town": "西班牙/康蘇埃格拉",
+   "rank": 0,
+   "lng": -3.6064,
+   "lat": 39.4619,
+   "wiki": "孔苏埃格拉",
+   "x": "孔蘇埃格拉（西班牙語：Consuegra），是西班牙卡斯蒂利亞-拉曼恰托萊多省的一個市鎮。總面積359平方公里，總人口10225人（2001年），人口密度28人/平方公里。",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Flag_of_Consuegra_Spain.svg/500px-Flag_of_Consuegra_Spain.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+   "n": "阿爾巴拉辛",
+   "d": "粉紅色土牆的山城，常被選為最美小鎮。",
+   "town": "西班牙/阿爾巴拉辛",
+   "rank": 0,
+   "lng": -1.4394,
+   "lat": 40.4083,
+   "wiki": "阿尔瓦拉辛",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Albarrac%C3%ADn%2C_viewed_from_Torre_del_Andador.JPG/500px-Albarrac%C3%ADn%2C_viewed_from_Torre_del_Andador.JPG?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "阿爾瓦拉辛（西班牙語：Albarracín），是西班牙阿拉貢自治區特魯埃爾省的一個市鎮。總面積453平方公里，總人口1075人（2007年），人口密度2人/平方公里。"
+  },
+  {
+   "n": "奧爾德薩國家公園",
+   "d": "庇里牛斯山的U形峽谷與瀑布。",
+   "town": "西班牙/奧爾德薩",
+   "rank": 0,
+   "lng": 0.0556,
+   "lat": 42.6717,
+   "wiki": "奧爾德薩和佩爾迪多山國家公園",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Valle_ordesa.jpg/500px-Valle_ordesa.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "奧爾德薩和佩爾迪多山國家公園（西班牙語：Parque Nacional de Ordesa y Monte Perdido）是西班牙的一座國家公園，位於阿拉貢自治區韋斯卡省。大部分地區屬庇里牛斯山脈之內。奧爾德薩和佩爾迪多山國家公園成立於1918年，是西班牙最早設立的兩個國家公園之一。"
+  },
+  {
+   "n": "洛阿雷城堡",
+   "d": "歐洲保存最好的羅馬式城堡之一。",
+   "town": "西班牙/韋斯卡",
+   "rank": 0,
+   "lng": -0.6242,
+   "lat": 42.3156,
+   "wiki": "洛阿雷城堡",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Castillo_de_Loarre_2.jpg/500px-Castillo_de_Loarre_2.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "洛阿雷城堡（西班牙語：Castillo de Loarre；亞拉岡語：Castiello de Lobarre）是位於西班牙阿拉貢自治區韋斯卡省洛阿雷附近的一座中世紀城堡及修道院建築群，坐落於洛阿雷山脈南坡的岩石高地上，距韋斯卡約28公里。城堡主體形成於11世紀，是阿拉貢羅曼式建築的重要實例。"
+  },
+  {
+   "n": "聖米揚修道院",
+   "d": "最早的西班牙文手稿發現地。",
+   "town": "西班牙/洛格羅尼奧",
+   "rank": 0,
+   "lng": -2.8657,
+   "lat": 42.3259,
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Monasterio_de_Yuso_2.jpg/500px-Monasterio_de_Yuso_2.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+   "n": "里斯卡爾侯爵酒莊飯店",
+   "d": "法蘭克·蓋瑞設計的彩色鈦金屬屋頂。",
+   "town": "西班牙/埃爾謝戈",
+   "rank": 0,
+   "lng": -2.618,
+   "lat": 42.5116,
+   "wiki": "里斯卡爾侯爵酒莊飯店",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Bodega_Marqu%C3%A9s_de_Riscal_en_Elciego_%28%C3%81lava%29_-_panoramio.jpg/500px-Bodega_Marqu%C3%A9s_de_Riscal_en_Elciego_%28%C3%81lava%29_-_panoramio.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "里斯卡爾侯爵酒莊飯店（Marqués de Riscal Hotel）也稱為里斯卡爾侯爵酒店，是一間位於西班牙埃爾希耶戈的豪華飯店，由普立茲克獎得主法蘭克·蓋瑞設計。環繞屋頂的鈦金屬片設計成代表酒瓶的紅色、金色和銀色，顯示飯店位於紅酒產區，內部則是舒適豪華的現代風格。"
+  },
+  {
+   "n": "格爾尼卡之樹",
+   "d": "巴斯克自由的象徵。",
+   "town": "西班牙/格爾尼卡",
+   "rank": 0,
+   "lng": -2.6797,
+   "lat": 43.3147,
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Arbre_de_Gernika.jpg/500px-Arbre_de_Gernika.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+   "n": "烏爾代拜生物圈保護區",
+   "d": "河口濕地與衝浪海岸。",
+   "town": "西班牙/格爾尼卡",
+   "rank": 1,
+   "lng": -2.6719,
+   "lat": 43.3322,
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Mundaka.jpg/500px-Mundaka.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+   "n": "巴黎世家博物館",
+   "d": "時裝大師巴倫西亞加的故鄉。",
+   "town": "西班牙/赫塔里亞",
+   "rank": 0,
+   "lng": -2.2049,
+   "lat": 43.3015
+  },
+  {
+   "n": "翁達里維亞",
+   "d": "彩色陽台的邊境漁村。",
+   "town": "西班牙/翁達里維亞",
+   "rank": 0,
+   "lng": -1.7958,
+   "lat": 43.3667,
+   "wiki": "丰特拉维亚",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Fontarrabie_depuis_Hendaye_2012.jpg/500px-Fontarrabie_depuis_Hendaye_2012.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "豐特拉維亞（巴斯克語：Hondarribia；西班牙語：Fuenterrabía），西班牙巴斯克自治區與法國交界處一小城，屬吉普斯夸省管轄。該城人口15700人（2005年）。"
+  },
+  {
+   "n": "奇想屋",
+   "d": "高第早期的向日葵磁磚別墅。",
+   "town": "西班牙/科米利亞斯",
+   "rank": 0,
+   "lng": -4.2927,
+   "lat": 43.3837,
+   "wiki": "奇想屋",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Capricho_gaudi_201108.jpg/500px-Capricho_gaudi_201108.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "奇想屋（西班牙語：El Capricho）是一座位於西班牙坎塔布里亞的科米利亞斯的一座別墅，由安東尼·高第設計。該建築物於1883年至1885年由來自雷烏斯的建築師助理克里斯·卡斯坎特的指導下建造，供一位富有的客戶馬克西莫·迪亞茲·德基亞諾的夏季別莊使用。。該建築也是高第在加泰隆尼亞以外地區為數不多的作品之一。"
+  },
+  {
+   "n": "大教堂海灘",
+   "d": "退潮時可走進的天然石拱。",
+   "town": "西班牙/里瓦德奧",
+   "rank": 0,
+   "lng": -7.1572,
+   "lat": 43.5539,
+   "wiki": "大教堂海灘",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Playa_de_las_catedrales_%28Lugo%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "x": "大教堂海灘（西班牙語：Praia das Catedrais）是一處位於西班牙東北部里瓦德奧以西10公里處的一座長約1.5公里的海灘，名稱來源是該地旅遊業給這「聖水海灘」（加利西亞語：Praia de Augas Santas）的稱呼。這海灘被加里西亞稱呼劃定為自然紀念物。 這海灘的自然景觀有天然拱和洞穴，在退潮時看夠能見。"
+  },
+  {
+   "n": "謝斯群島",
+   "d": "被譽為世界最美海灘之一的國家公園。",
+   "town": "西班牙/比戈",
+   "rank": 0,
+   "lng": -8.9039,
+   "lat": 42.2233,
+   "wiki": "谢斯群岛",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Illas_C%C3%ADes_Topographic_Map_en_%28with_shadows%29.png/500px-Illas_C%C3%ADes_Topographic_Map_en_%28with_shadows%29.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "謝斯群島（加利西亞語：Illas Cíes，西班牙語：Islas Cíes）是位於西班牙西北部加利西亞自治區蓬特韋德拉省維哥灣的一群島嶼。它屬於加利西亞大西洋群島國家公園的一部分，雖然它在行政上歸維戈市管理，但島上的居民來自坎加斯聖地牙哥堂區。"
+  },
+  {
+   "n": "菲尼斯特雷角",
+   "d": "朝聖者的「世界盡頭」。",
+   "town": "西班牙/菲斯特拉",
+   "rank": 0,
+   "lng": -9.2722,
+   "lat": 42.8825,
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Finisterre.JPG/500px-Finisterre.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+   "n": "庫迪列羅",
+   "d": "沿山谷層疊的彩色漁村。",
+   "town": "西班牙/庫迪列羅",
+   "rank": 0,
+   "lng": -6.15,
+   "lat": 43.56,
+   "wiki": "库迪列罗",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/%E5%BA%AB%E8%BF%AA%E5%88%97%E7%BE%85%EF%BC%88Cudillero%EF%BC%89.jpg/500px-%E5%BA%AB%E8%BF%AA%E5%88%97%E7%BE%85%EF%BC%88Cudillero%EF%BC%89.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "庫迪列羅（西班牙語：Cudillero），是西班牙阿斯圖里亞斯的一個市鎮。總面積101平方公里，總人口4968人（2021年），人口密度49人/平方公里。"
+  },
+  {
+   "n": "阿斯托加主教宮",
+   "d": "高第設計的新哥德式宮殿。",
+   "town": "西班牙/阿斯托加",
+   "rank": 0,
+   "lng": -6.056,
+   "lat": 42.4578,
+   "wiki": "阿斯托加主教宫",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Astorga_Palacio_Episcopal_2010.jpg/500px-Astorga_Palacio_Episcopal_2010.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "阿斯托加主教宮（Palacio Episcopal de Astorga）位於西班牙阿斯托加，由西班牙建築師安東尼·高迪設計，興建於1889年到1913年。"
+  },
+  {
+   "n": "拉斯梅德拉斯",
+   "d": "古羅馬金礦留下的紅色奇景。",
+   "town": "西班牙/拉斯梅德拉斯",
+   "rank": 0,
+   "lng": -6.76,
+   "lat": 42.4589,
+   "wiki": "拉斯梅杜拉斯",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Panor%C3%A1mica_de_Las_M%C3%A9dulas.jpg/500px-Panor%C3%A1mica_de_Las_M%C3%A9dulas.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "拉斯梅杜拉斯（西班牙語：Las Médulas）是位於西班牙萊昂省蓬費拉達近郊的一個地區，為人工惡地地形。這個地區在羅馬帝國時代曾是金礦的礦山，是古羅馬時期重要的，也是最大的露天金礦遺產。這一地區的礦山和集落遺跡顯示出當時人們的生活情況。1997年，拉斯梅杜拉斯被聯合國教科文組織列入世界文化遺產。"
+  },
+  {
+   "n": "瓜達盧佩皇家聖母修道院",
+   "d": "融合哥德與穆德哈爾風格的朝聖地。",
+   "town": "西班牙/瓜達盧佩",
+   "rank": 0,
+   "lng": -5.3275,
+   "lat": 39.4528,
+   "wiki": "王家瓜達露佩聖母修道院",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Royal_Monastery_of_Santa_Maria_de_Guadalupe.jpg/500px-Royal_Monastery_of_Santa_Maria_de_Guadalupe.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "皇家瓜達露佩聖母修道院（西班牙語：Real Monasterio de Nuestra Señora de Guadalupe）是位於西班牙卡塞雷斯省瓜達露佩的一座修道院。"
+  },
+  {
+   "n": "特魯希略",
+   "d": "征服者皮薩羅的故鄉，主廣場氣勢十足。",
+   "town": "西班牙/特魯希略",
+   "rank": 0,
+   "lng": -5.8789,
+   "lat": 39.4653,
+   "wiki": "特鲁希略 (卡塞雷斯省)",
+   "x": "楚希約（西班牙語：Trujillo），是西班牙埃斯特雷馬杜拉卡塞雷斯省的一個市鎮。總面積650平方公里，總人口9219人（2001年），人口密度14人/平方公里。",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Espa%C3%B1aLoc.svg/500px-Espa%C3%B1aLoc.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+   "n": "埃爾切椰棗林",
+   "d": "歐洲最大的棕櫚園。",
+   "town": "西班牙/埃爾切",
+   "rank": 0,
+   "lng": -0.698,
+   "lat": 38.27,
+   "wiki": "埃尔切的棕榈林",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Arcoiris_en_el_Palmeral_de_Elche.jpg/500px-Arcoiris_en_el_Palmeral_de_Elche.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "埃爾切的棕櫚林（西班牙語：Palmeral de Elche；加泰隆尼亞語：Palmerar d'Elx）是埃爾切的海棗果園的通稱。目前，埃爾切市區總共有97個不同的果園，含有約70,000棵椰棗樹，大多位於比納洛波河東岸。"
+  },
+  {
+   "n": "瓜達萊斯特",
+   "d": "蓋在岩峰上的村落與碧綠水庫。",
+   "town": "西班牙/瓜達萊斯特",
+   "rank": 0,
+   "lng": -0.1978,
+   "lat": 38.6769,
+   "wiki": "瓜达莱斯特",
+   "x": "瓜達萊斯特（西班牙語：Guadalest），是西班牙瓦倫西亞自治區阿利坎特省的一個市鎮。總面積16km2，總人口180人（2001年），人口密度11人/km2。",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Bandera_del_Castell_de_Guadalest.svg/500px-Bandera_del_Castell_de_Guadalest.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+   "n": "伊法克岩",
+   "d": "海邊高三百多公尺的巨岩，可登頂。",
+   "town": "西班牙/卡爾佩",
+   "rank": 0,
+   "lng": 0.0764,
+   "lat": 38.6342,
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Pe%C3%B1%C3%B3n_de_Ifach%2C_Calpe%2C_Espa%C3%B1a%2C_2014-07-01%2C_DD_14.JPG/500px-Pe%C3%B1%C3%B3n_de_Ifach%2C_Calpe%2C_Espa%C3%B1a%2C_2014-07-01%2C_DD_14.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+   "n": "佩尼斯科拉城堡",
+   "d": "伸入海中的教宗城堡。",
+   "town": "西班牙/佩尼斯科拉",
+   "rank": 0,
+   "lng": 0.4081,
+   "lat": 40.3589,
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Pe%C3%B1%C3%ADscola_-_aerial_view.jpg/500px-Pe%C3%B1%C3%ADscola_-_aerial_view.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+   "n": "巴埃薩",
+   "d": "與烏韋達並列世界遺產的文藝復興小城。",
+   "town": "西班牙/巴埃薩",
+   "rank": 0,
+   "lng": -3.4667,
+   "lat": 37.9833,
+   "wiki": "巴埃萨",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Catedral_de_la_Natividad_de_Ntra._Se%C3%B1ora_y_Fuente_de_Santa_Mar%C3%ADa%2C_en_Baeza_%28Ja%C3%A9n%2C_Espa%C3%B1a%29.jpg/500px-Catedral_de_la_Natividad_de_Ntra._Se%C3%B1ora_y_Fuente_de_Santa_Mar%C3%ADa%2C_en_Baeza_%28Ja%C3%A9n%2C_Espa%C3%B1a%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "巴亞薩（西班牙語：Baeza，發音：[baˈeθa]）是西班牙安達魯西亞自治區哈恩省的一個市鎮。總面積193平方公里，2017年總人口15091人。 2003年，由於該鎮與鄰近的烏韋達鎮擁有保存良好的文藝復興運動時期歷史建築，它們共同被聯合國教科文組織列為世界文化遺產。"
+  },
+  {
+   "n": "安特克拉石墓遺址",
+   "d": "歐洲重要的巨石墓群。",
+   "town": "西班牙/安特克拉",
+   "rank": 0,
+   "lng": -4.5463,
+   "lat": 37.0246,
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Dolmen_and_Torcal-008.jpg/500px-Dolmen_and_Torcal-008.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+   "n": "埃爾托爾卡爾",
+   "d": "層層堆疊的喀斯特石林。",
+   "town": "西班牙/安特克拉",
+   "rank": 1,
+   "lng": -4.5456,
+   "lat": 36.9636,
+   "wiki": "安特克拉的托尔卡尔山自然保护区",
+   "x": "安特克拉的托爾卡爾山自然保護區（西班牙語：El Paraje Natural Torcal de Antequera）位於托爾卡爾山（西班牙語：Sierra del Torcal），簡稱托爾卡爾（西班牙語：El Torcal），是西班牙安達盧西亞馬拉加省安特克拉南部的一個自然保護區。",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Karst_rocks_El_Torcal_Andalusia_Spain.jpg/500px-Karst_rocks_El_Torcal_Andalusia_Spain.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+   "n": "弗里希利亞納",
+   "d": "鵝卵石階梯與白牆的山城。",
+   "town": "西班牙/弗里希利亞納",
+   "rank": 0,
+   "lng": -3.9,
+   "lat": 36.7833,
+   "wiki": "弗里希利亚纳",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Frigiliana.jpg/500px-Frigiliana.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "弗里希利亞納（西班牙語：Frigiliana），是西班牙安達盧西亞自治區馬拉加省的一個市鎮。 總面積41平方公里，總人口2213人（2001年），人口密度54人/平方公里。"
+  },
+  {
+   "n": "塞特尼爾德拉斯博德加斯",
+   "d": "房屋嵌在巨岩下的白色村莊。",
+   "town": "西班牙/塞特尼爾",
+   "rank": 0,
+   "lng": -5.1814,
+   "lat": 36.8625,
+   "wiki": "塞特尼尔-德拉斯博德加斯",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Setenil_de_las_Bodegas_Cadiz_Spain.jpg/500px-Setenil_de_las_Bodegas_Cadiz_Spain.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "塞特尼爾-德拉斯博德加斯（西班牙語：Setenil de las Bodegas）是西班牙安達魯西亞自治區卡迪斯省的一個市鎮。總面積82.15平方公里，總人口2781人（2017年），人口密度33.85人/平方公里。"
+  },
+  {
+   "n": "阿爾科斯",
+   "d": "懸崖頂上的安達魯西亞白色小鎮。",
+   "town": "西班牙/阿爾科斯",
+   "rank": 0,
+   "lng": -5.8063,
+   "lat": 36.7483,
+   "wiki": "阿尔科斯-德拉弗龙特拉",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Arcos_de_la_frontera.jpg/500px-Arcos_de_la_frontera.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "阿爾科斯-德拉弗龍特拉（西班牙語：Arcos de la Frontera，西班牙語發音：[ˈaɾkoz ðe la fɾonˈteɾa]）是西班牙安達盧西亞自治區加的斯省的市鎮，位於瓜達萊特河畔，2017年人口30,983人。"
+  },
+  {
+   "n": "阿爾梅里亞阿爾卡薩瓦",
+   "d": "俯瞰港口的大型摩爾要塞。",
+   "town": "西班牙/阿爾梅里亞",
+   "rank": 0,
+   "lng": -2.4719,
+   "lat": 36.8411,
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Alcazaba_de_Almer%C3%ADa.jpg/500px-Alcazaba_de_Almer%C3%ADa.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+   "n": "加塔角自然公園",
+   "d": "歐洲少見的火山荒漠海岸。",
+   "town": "西班牙/阿爾梅里亞",
+   "rank": 1,
+   "lng": -2.1,
+   "lat": 36.7833,
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Arrecife_de_las_Sirenas.jpg/500px-Arrecife_de_las_Sirenas.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+   "n": "加拉霍奈國家公園",
+   "d": "第三紀留下的月桂森林。",
+   "town": "西班牙/戈梅拉島",
+   "rank": 0,
+   "lng": -17.2372,
+   "lat": 28.1261,
+   "wiki": "加拉霍奈国家公园",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Garajonay3.JPG/500px-Garajonay3.JPG?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "加拉霍奈國家公園（西班牙語：Parque nacional de Garajonay）位於西班牙加那利群島戈梅拉島中北部，於1981年成為國家公園，於1986年列入聯合國教科文組織世界遺產。占地面積40平方公里，延伸到島上每個市鎮。 公園以島的最高點加拉霍奈命名，海拔1,484米，還包括一個海拔為790-1,400米小高原。"
+  },
+  {
+   "n": "塔武連特山國家公園",
+   "d": "巨大的火山凹地。",
+   "town": "西班牙/拉帕爾馬島",
+   "rank": 0,
+   "lng": -17.8667,
+   "lat": 28.7167,
+   "wiki": "塔武连特山国家公园",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Caldera_de_Taburiente.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "x": "塔武連特山國家公園（西班牙語：Parque Nacional de la Caldera de Taburiente）坐落於西班牙加那利群島拉帕爾馬島，包括綿延寬闊的塔武連特山，該山為占據了島的北部的一個大型火山。它於1954年成為國家公園。 塔武連特山直徑大約為10公里。其最高點為少年峰，海拔2426公尺，可以通過公路抵達。"
+  },
+  {
+   "n": "穆查丘斯羅克天文台",
+   "d": "世界頂級的觀星地點。",
+   "town": "西班牙/拉帕爾馬島",
+   "rank": 1,
+   "lng": -17.8947,
+   "lat": 28.7636,
+   "wiki": "穆查丘斯罗克天文台",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Ing_telescopes_sunset_la_palma_july_2001.jpg/500px-Ing_telescopes_sunset_la_palma_july_2001.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "少年峰天文台（西班牙語：Observatorio del Roque de los Muchachos, ORM） ，音譯穆查丘斯羅克天文台，是一個位於西班牙加那利群島中拉帕爾馬島上的天文台。該天文台由位於特內里費島的加那利天體物理研究所管理，並且是歐洲北方天文台的一部分。"
   }
  ],
  "foods": [
@@ -2551,6 +3180,48 @@
    "town": "西班牙/馬貝拉",
    "lng": -4.80472,
    "lat": 36.50748
+  },
+  {
+   "n": "卡達克斯龍蝦燉飯",
+   "town": "西班牙/卡達克斯",
+   "lng": 3.27522,
+   "lat": 42.28935
+  },
+  {
+   "n": "康蘇埃格拉番紅花",
+   "town": "西班牙/康蘇埃格拉",
+   "lng": -3.60708,
+   "lat": 39.46092
+  },
+  {
+   "n": "里奧哈紅酒",
+   "town": "西班牙/洛格羅尼奧",
+   "lng": -2.43967,
+   "lat": 42.46612
+  },
+  {
+   "n": "炭烤大菱鮃",
+   "town": "西班牙/赫塔里亞",
+   "lng": -2.20374,
+   "lat": 43.30446
+  },
+  {
+   "n": "翁達里維亞品丘",
+   "town": "西班牙/翁達里維亞",
+   "lng": -1.79143,
+   "lat": 43.36245
+  },
+  {
+   "n": "比戈生蠔",
+   "town": "西班牙/比戈",
+   "lng": -8.72796,
+   "lat": 42.19864
+  },
+  {
+   "n": "馬拉加托燉菜",
+   "town": "西班牙/阿斯托加",
+   "lng": -6.05292,
+   "lat": 42.4554
   }
  ],
  "towns": {
@@ -2948,6 +3619,303 @@
     36.5549709,
     -5.0146669,
     -4.7305677
+   ]
+  },
+  "西班牙/卡達克斯": {
+   "osm": "relation344128",
+   "bb": [
+    42.2509697,
+    42.3329632,
+    3.2378501,
+    3.3222508
+   ]
+  },
+  "西班牙/貝薩盧": {
+   "osm": "relation343835",
+   "bb": [
+    42.1922499,
+    42.2110422,
+    2.6748105,
+    2.7181652
+   ]
+  },
+  "西班牙/托薩德馬爾": {
+   "osm": "relation343308",
+   "bb": [
+    41.7049115,
+    41.7736903,
+    2.8674401,
+    2.9711197
+   ]
+  },
+  "西班牙/康蘇埃格拉": {
+   "osm": "relation345817",
+   "bb": [
+    39.2991457,
+    39.6141562,
+    -3.844817,
+    -3.5745193
+   ]
+  },
+  "西班牙/阿爾巴拉辛": {
+   "osm": "relation345059",
+   "bb": [
+    40.1850423,
+    40.5899639,
+    -1.8064422,
+    -1.2562352
+   ]
+  },
+  "西班牙/奧爾德薩": {
+   "osm": "relation343590",
+   "bb": [
+    42.59544,
+    42.7984472,
+    -0.2076468,
+    0.0214411
+   ]
+  },
+  "西班牙/韋斯卡": {
+   "osm": "relation349022",
+   "bb": [
+    41.3478056,
+    42.9244952,
+    -0.9344305,
+    0.7713067
+   ]
+  },
+  "西班牙/洛格羅尼奧": {
+   "osm": "relation340516",
+   "bb": [
+    42.4288461,
+    42.5199157,
+    -2.5422727,
+    -2.341968
+   ]
+  },
+  "西班牙/埃爾謝戈": {
+   "osm": "relation339583",
+   "bb": [
+    42.4830396,
+    42.5304771,
+    -2.6544408,
+    -2.5897756
+   ]
+  },
+  "西班牙/格爾尼卡": {
+   "osm": "relation344365",
+   "bb": [
+    43.2954421,
+    43.3274464,
+    -2.7176555,
+    -2.6658945
+   ]
+  },
+  "西班牙/赫塔里亞": {
+   "osm": "relation342893",
+   "bb": [
+    43.2728085,
+    43.3118179,
+    -2.2486707,
+    -2.1894647
+   ]
+  },
+  "西班牙/翁達里維亞": {
+   "osm": "relation342898",
+   "bb": [
+    43.3300134,
+    43.3959579,
+    -1.871194,
+    -1.781617
+   ]
+  },
+  "西班牙/科米利亞斯": {
+   "osm": "relation344574",
+   "bb": [
+    43.339568,
+    43.3941433,
+    -4.3230474,
+    -4.2541342
+   ]
+  },
+  "西班牙/里瓦德奧": {
+   "osm": "relation345112",
+   "bb": [
+    43.4612332,
+    43.5616885,
+    -7.2086953,
+    -7.0301596
+   ]
+  },
+  "西班牙/比戈": {
+   "osm": "relation341381",
+   "bb": [
+    42.132423,
+    42.2647043,
+    -8.9182906,
+    -8.6270302
+   ]
+  },
+  "西班牙/菲斯特拉": {
+   "osm": "relation346813",
+   "bb": [
+    42.8798964,
+    42.977182,
+    -9.2987311,
+    -9.2205761
+   ]
+  },
+  "西班牙/庫迪列羅": {
+   "osm": "relation345579",
+   "bb": [
+    43.4916076,
+    43.5967769,
+    -6.3525804,
+    -6.1213516
+   ]
+  },
+  "西班牙/阿斯托加": {
+   "osm": "relation347413",
+   "bb": [
+    42.4374476,
+    42.4895798,
+    -6.2063203,
+    -6.0300889
+   ]
+  },
+  "西班牙/拉斯梅德拉斯": {
+   "osm": "relation15098160",
+   "bb": [
+    42.4178109,
+    42.5245359,
+    -6.8221805,
+    -6.6939504
+   ]
+  },
+  "西班牙/瓜達盧佩": {
+   "osm": "relation1864306",
+   "bb": [
+    39.3909371,
+    39.5036608,
+    -5.3828479,
+    -5.26272
+   ]
+  },
+  "西班牙/特魯希略": {
+   "osm": "relation344669",
+   "bb": [
+    39.3223977,
+    39.6672306,
+    -6.3051496,
+    -5.7307512
+   ]
+  },
+  "西班牙/埃爾切": {
+   "osm": "relation347684",
+   "bb": [
+    38.127912,
+    38.3447961,
+    -0.7819842,
+    -0.5101842
+   ]
+  },
+  "西班牙/瓜達萊斯特": {
+   "osm": "relation343121",
+   "bb": [
+    38.6441613,
+    38.7009162,
+    -0.2041981,
+    -0.1438691
+   ]
+  },
+  "西班牙/卡爾佩": {
+   "osm": "relation344437",
+   "bb": [
+    38.625726,
+    38.6805944,
+    -0.0066777,
+    0.0848434
+   ]
+  },
+  "西班牙/佩尼斯科拉": {
+   "osm": "relation343063",
+   "bb": [
+    40.2743338,
+    40.4243141,
+    0.2958272,
+    0.4176642
+   ]
+  },
+  "西班牙/巴埃薩": {
+   "osm": "relation345006",
+   "bb": [
+    37.8532615,
+    38.0527745,
+    -3.5925283,
+    -3.398562
+   ]
+  },
+  "西班牙/安特克拉": {
+   "osm": "relation346011",
+   "bb": [
+    36.893688,
+    37.2310775,
+    -4.8277892,
+    -4.3469291
+   ]
+  },
+  "西班牙/弗里希利亞納": {
+   "osm": "relation345407",
+   "bb": [
+    36.7577811,
+    36.8450847,
+    -3.9327623,
+    -3.8475322
+   ]
+  },
+  "西班牙/塞特尼爾": {
+   "osm": "relation346647",
+   "bb": [
+    36.8234923,
+    36.9281999,
+    -5.269202,
+    -5.0867694
+   ]
+  },
+  "西班牙/阿爾科斯": {
+   "osm": "relation342444",
+   "bb": [
+    36.6462879,
+    36.8520856,
+    -5.9460432,
+    -5.5282204
+   ]
+  },
+  "西班牙/阿爾梅里亞": {
+   "osm": "relation347796",
+   "bb": [
+    35.9376398,
+    37.0000125,
+    -3.0372135,
+    -2.2022024
+   ]
+  },
+  "西班牙/戈梅拉島": {
+   "osm": "relation2214684",
+   "bb": [
+    28.0197564,
+    28.2187038,
+    -17.3489614,
+    -17.0983496
+   ]
+  },
+  "西班牙/拉帕爾馬島": {
+   "osm": "relation1464825",
+   "bb": [
+    28.4527066,
+    28.8575767,
+    -18.0072521,
+    -17.7242195
    ]
   }
  }
