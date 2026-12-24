@@ -364,11 +364,23 @@ function townLabel(key, sep) {
 const $ = (id) => document.getElementById(id);
 const HOME = { center: [121, 23.5], zoom: 1.6 };
 
+/* 重新整理後回到原本的畫面：位置記在網址的 # 後面（格式：縮放/緯度/經度，後面可接 /p緯度,經度,層級 表示開著的地點面板）。
+ * 回到整顆地球時會清掉，所以從地球狀態重新整理仍是轉動的地球。這個網址也可以直接分享給別人。 */
+const START = (() => {
+  const m = location.hash.match(/^#(\d+(?:\.\d+)?)\/(-?\d+(?:\.\d+)?)\/(-?\d+(?:\.\d+)?)(?:\/p(-?\d+(?:\.\d+)?),(-?\d+(?:\.\d+)?),(\d+))?$/);
+  if (!m) return null;
+  const [z, lat, lng] = [+m[1], +m[2], +m[3]];
+  if (!(z >= 1 && z <= 17 && Math.abs(lat) <= 85 && Math.abs(lng) <= 180)) return null;
+  const s = { zoom: z, center: [lng, lat] };
+  if (m[4] && Math.abs(+m[4]) <= 85 && Math.abs(+m[5]) <= 180) s.place = { lat: +m[4], lng: +m[5], nz: +m[6] };
+  return s;
+})();
+let curPlace = START && START.place ? START.place : null;   // 目前開著面板的地點（點擊的位置與層級）
 const map = new maplibregl.Map({
   container: 'map',
   style: 'https://tiles.openfreemap.org/styles/liberty',
-  center: HOME.center,
-  zoom: HOME.zoom,
+  center: START ? START.center : HOME.center,
+  zoom: START ? START.zoom : HOME.zoom,
   minZoom: 1,
   maxZoom: 17,
   attributionControl: { compact: true }
@@ -478,6 +490,8 @@ function loadRegionsInView() {
 }
 map.on('moveend', loadRegionsInView);
 map.on('zoomend', loadRegionsInView);
+// 從記住的畫面開始時沒有移動事件，要自己載入一次畫面裡的分區
+if (START) loadRegionsInView();
 
 /* 卡片要往哪個方向彈出：上、右、左、下依序試，選第一個整張卡片都放得進畫面的方向；
  * 都放不進去就選露出面積最大的。右側面板開著時，面板蓋住的範圍不算可用空間。 */
@@ -657,6 +671,7 @@ async function loadPinArticle(p) {
 
 let detailPin = null;   // 右側面板目前顯示的是哪個景點（顯示行政區時為 null）
 async function showPinDetail(p) {
+  curPlace = null; saveViewSoon();   // 面板換成景點介紹，不再是行政區
   detailPin = p;
   const seq = ++showSeq;
   ++reqSeq;                       // 丟棄還在路上的行政區查詢
@@ -728,7 +743,7 @@ function localizeLabels() {
 }
 
 /* ---- 自動旋轉：使用者一操作就停，按「回到地球」再恢復 ---- */
-let spinning = true;
+let spinning = !START;   // 從記住的畫面開始時不自轉
 let lastT = 0;
 function spin(t) {
   if (spinning && map.getZoom() < 3.5 && !map.isMoving()) {
@@ -798,7 +813,23 @@ $('homeBtn').addEventListener('click', () => {
 });
 $('closeBtn').addEventListener('click', closePanel);
 
+/* 把目前畫面寫進網址（不新增瀏覽紀錄）。縮得很小又沒開面板＝地球狀態，不記 */
+function saveView() {
+  const z = map.getZoom(), c = map.getCenter();
+  let hash = '';
+  if (z >= 3.5 || curPlace) {
+    const lng = ((c.lng + 180) % 360 + 360) % 360 - 180;
+    hash = '#' + z.toFixed(2) + '/' + c.lat.toFixed(4) + '/' + lng.toFixed(4);
+    if (curPlace) hash += '/p' + curPlace.lat.toFixed(4) + ',' + curPlace.lng.toFixed(4) + ',' + curPlace.nz;
+  }
+  if (hash !== location.hash) { try { history.replaceState(null, '', location.pathname + location.search + hash); } catch (e) { /* 有些環境不給改網址，就不記 */ } }
+}
+let saveTimer = 0;
+const saveViewSoon = () => { clearTimeout(saveTimer); saveTimer = setTimeout(saveView, 400); };
+map.on('moveend', () => { if (!spinning || map.getZoom() >= 3.5) saveViewSoon(); });
+
 function closePanel() {
+  curPlace = null; saveViewSoon();
   detailPin = null;
   lastKey = null;
   lastParentKey = null;
@@ -877,9 +908,10 @@ map.on('click', async (e) => {
 });
 
 /* 高亮邊界、把地圖移過去、打開介紹面板 */
-function goToPlace(place, lv, pt, hint) {
+function goToPlace(place, lv, pt, hint, stay) {
   lastKey = place.key;
   const { lat, lng } = pt;
+  curPlace = { lat, lng, nz: lv.nz }; saveViewSoon();
   const src = map.getSource('hl');
   if (src) {
     src.setData(place.geojson && /Polygon/.test(place.geojson.type)
@@ -888,7 +920,7 @@ function goToPlace(place, lv, pt, hint) {
   }
   const wide = window.innerWidth > 720;
   const padding = wide ? { top: 70, bottom: 70, left: 60, right: 440 } : { top: 70, bottom: window.innerHeight * 0.6, left: 30, right: 30 };
-  if (place.bbox) {
+  if (stay) { /* 還原畫面：地圖已經在原位，不移動 */ } else if (place.bbox) {
     const [w, s, e2, n] = place.bbox;
     if (e2 - w > 180) { // 跨換日線的國家（如俄羅斯、斐濟）：改以該點為中心
       map.flyTo({ center: [lng, lat], zoom: Math.max(map.getZoom(), 3), padding, duration: 1600 });
@@ -900,6 +932,21 @@ function goToPlace(place, lv, pt, hint) {
   }
   if (hint) flashHint(hint);
   showPlace(place, lv, pt, ++showSeq);
+}
+
+/* 重新整理後：把原本開著的地點面板也開回來（地圖不動） */
+if (START && START.place) {
+  const restore = async () => {
+    const { lat, lng, nz } = START.place;
+    const lv = LEVELS.find((l) => l.nz === nz);
+    if (!lv) return;
+    const seq = ++reqSeq;
+    try {
+      const place = await reverseGeocode(lat, lng, nz);
+      if (place && seq === reqSeq) goToPlace(place, lv, { lat, lng }, null, true);
+    } catch (e) { /* 查不到就只還原畫面 */ }
+  };
+  if (map.getSource('hl')) restore(); else map.once('load', () => setTimeout(restore, 0));
 }
 
 /* ============================================================
