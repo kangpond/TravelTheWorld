@@ -1,0 +1,5 @@
+# 查詢快取（很大，可重新產生）
+tools/*.cache.json
+tools/build-pins.report.json
+# 本機工具設定
+.claude/

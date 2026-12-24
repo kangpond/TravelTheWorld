@@ -1,0 +1,1491 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>環遊世界 Travel The World</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><circle cx='32' cy='32' r='30' fill='%232f86e0'/><path fill='%2356c271' d='M18 12c6-3 12-2 15 2s-1 7-5 9-3 7-8 8-9-4-9-9 3-8 7-10zM38 30c5-2 12 0 14 5s-1 12-6 15-8-2-9-7-3-11 1-13zM20 40c4-1 8 2 8 7s-3 9-6 8-6-5-6-9 1-5 4-6z'/><circle cx='32' cy='32' r='30' fill='none' stroke='%230b2a52' stroke-width='3'/></svg>">
+<link rel="stylesheet" href="https://unpkg.com/maplibre-gl@5/dist/maplibre-gl.css">
+<style>
+  :root {
+    --bg: #05070f;
+    --panel: rgba(13, 18, 32, 0.94);
+    --line: rgba(255, 255, 255, 0.1);
+    --text: #e9edf5;
+    --muted: #93a0b8;
+    --accent: #ffb454;
+    --accent2: #5ec8ff;
+  }
+  * { box-sizing: border-box; }
+  html, body { height: 100%; margin: 0; }
+  body {
+    background: radial-gradient(ellipse at 30% 20%, #101a35 0%, var(--bg) 60%);
+    color: var(--text);
+    font-family: "Noto Sans TC", "Microsoft JhengHei", "PingFang TC", system-ui, sans-serif;
+    overflow: hidden;
+    overflow: clip;   /* 收在畫面外的面板不能讓整頁被捲動（例如鍵盤焦點移進去時） */
+  }
+  #map { position: absolute; inset: 0; }
+
+  #topbar {
+    position: absolute; top: 14px; left: 14px; z-index: 5;
+    display: flex; align-items: center; gap: 10px;
+  }
+  #brand {
+    padding: 9px 14px; border-radius: 999px;
+    background: var(--panel); border: 1px solid var(--line);
+    font-weight: 700; letter-spacing: 0.06em; font-size: 15px;
+  }
+  #brand span { color: var(--accent); }
+  .btn {
+    padding: 9px 14px; border-radius: 999px; cursor: pointer;
+    background: var(--panel); border: 1px solid var(--line);
+    color: var(--text); font: inherit; font-size: 14px;
+  }
+  .btn:hover { border-color: var(--accent); color: var(--accent); }
+  .btn { white-space: nowrap; }
+  #brand { white-space: nowrap; }
+  #search { position: relative; }
+  #rnd { display: flex; gap: 10px; }
+  #searchInput {
+    width: 250px; padding: 9px 14px; border-radius: 999px; outline: none;
+    background: var(--panel); border: 1px solid var(--line);
+    color: var(--text); font: inherit; font-size: 14px;
+  }
+  #searchInput::placeholder { color: var(--muted); }
+  #searchInput:focus { border-color: var(--accent); }
+  #searchList {
+    display: none; position: absolute; top: calc(100% + 6px); left: 0; width: 320px; max-width: calc(100vw - 28px);
+    max-height: 60vh; overflow-y: auto; padding: 6px;
+    background: #10172a; border: 1px solid var(--line); border-radius: 12px; box-shadow: 0 8px 24px rgba(0,0,0,0.45);
+  }
+  #searchList.open { display: block; }
+  .sItem { display: flex; gap: 10px; align-items: center; padding: 8px 10px; border-radius: 8px; cursor: pointer; }
+  .sItem.on, .sItem:hover { background: rgba(255,255,255,0.08); }
+  .sItem .ic { flex: none; width: 22px; text-align: center; }
+  .sItem .tx { min-width: 0; }
+  .sItem b { display: block; font-size: 14.5px; font-weight: 600; }
+  .sItem small { display: block; font-size: 12px; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .sNote { padding: 10px 12px; font-size: 13.5px; color: var(--muted); }
+
+  #hint {
+    position: absolute; left: 50%; bottom: 26px; transform: translateX(-50%);
+    z-index: 5; padding: 9px 16px; border-radius: 999px;
+    background: var(--panel); border: 1px solid var(--line);
+    font-size: 14px; color: var(--muted); white-space: nowrap;
+    transition: opacity 0.3s;
+  }
+  #hint.flash { color: var(--accent); border-color: var(--accent); }
+
+  #panel {
+    position: absolute; top: 0; right: 0; bottom: 0; width: 400px; z-index: 6;
+    background: var(--panel); border-left: 1px solid var(--line);
+    backdrop-filter: blur(10px);
+    transform: translateX(100%); transition: transform 0.3s ease;
+    display: flex; flex-direction: column;
+  }
+  #panel.open { transform: none; }
+  #panelHead {
+    padding: 18px 20px 14px; border-bottom: 1px solid var(--line);
+    position: relative;
+  }
+  #level {
+    display: inline-block; font-size: 12px; padding: 2px 9px; border-radius: 999px;
+    background: rgba(255, 180, 84, 0.15); color: var(--accent); margin-bottom: 8px;
+  }
+  #placeName { margin: 0; font-size: 26px; line-height: 1.25; padding-right: 36px; }
+  #crumb { margin-top: 6px; font-size: 13px; color: var(--muted); }
+  #closeBtn {
+    position: absolute; top: 14px; right: 14px; width: 32px; height: 32px;
+    border-radius: 50%; border: 1px solid var(--line); background: none;
+    color: var(--text); font-size: 16px; cursor: pointer;
+  }
+  #closeBtn:hover { border-color: var(--accent); color: var(--accent); }
+  #panelBody { overflow-y: auto; padding: 16px 20px 28px; flex: 1; }
+  #panelBody::-webkit-scrollbar { width: 8px; }
+  #panelBody::-webkit-scrollbar-thumb { background: rgba(255,255,255,0.15); border-radius: 4px; }
+
+  .sec { margin-bottom: 22px; }
+  .sec h3 {
+    margin: 0 0 10px; font-size: 16px; display: flex; align-items: center; gap: 8px;
+  }
+  .sec h3 small { font-weight: 400; font-size: 12px; color: var(--muted); }
+  .sec p { margin: 0 0 8px; font-size: 14.5px; line-height: 1.75; }
+  .sec ul { margin: 0; padding-left: 20px; }
+  .sec li { font-size: 14.5px; line-height: 1.7; margin-bottom: 4px; }
+  .muted { color: var(--muted); font-size: 13.5px; }
+  .hero { width: 100%; max-height: 210px; object-fit: cover; border-radius: 10px; margin-bottom: 12px; display: block; }
+  .tag {
+    display: inline-block; font-size: 11px; padding: 1px 7px; border-radius: 4px;
+    background: rgba(94, 200, 255, 0.15); color: var(--accent2); font-weight: 400;
+  }
+  .tag.pick { background: rgba(255, 180, 84, 0.15); color: var(--accent); }
+  .links { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+  .links a {
+    font-size: 13px; color: var(--accent2); text-decoration: none;
+    padding: 4px 10px; border: 1px solid rgba(94, 200, 255, 0.35); border-radius: 999px;
+  }
+  .links a:hover { background: rgba(94, 200, 255, 0.12); }
+  .poi {
+    display: flex; gap: 10px; align-items: center; padding: 8px; border-radius: 8px;
+    cursor: pointer; border: 1px solid transparent;
+  }
+  .poi:hover { background: rgba(255,255,255,0.05); border-color: var(--line); }
+  .poi img, .poi .noimg {
+    width: 52px; height: 52px; border-radius: 8px; object-fit: cover; flex: none;
+    background: rgba(255,255,255,0.07);
+  }
+  .poi .t { font-size: 14.5px; }
+  .poi .d { font-size: 12.5px; color: var(--muted); margin-top: 2px; }
+  .card {
+    padding: 10px 12px; border-radius: 8px; margin-bottom: 8px;
+    background: rgba(255,255,255,0.04); border: 1px solid var(--line);
+  }
+  .card b { display: block; font-size: 14.5px; margin-bottom: 2px; }
+  .card span { font-size: 13.5px; color: var(--muted); line-height: 1.6; }
+  .spinner {
+    width: 18px; height: 18px; border: 2px solid var(--line); border-top-color: var(--accent);
+    border-radius: 50%; animation: spin 0.8s linear infinite; display: inline-block; vertical-align: middle;
+  }
+  @keyframes spin { to { transform: rotate(360deg); } }
+
+  .poiMarker {
+    width: 14px; height: 14px; border-radius: 50%; cursor: pointer;
+    background: var(--accent); border: 2px solid #fff; box-shadow: 0 0 6px rgba(0,0,0,0.6);
+  }
+  .maplibregl-popup-content {
+    background: #10172a; color: var(--text); font-size: 13.5px; padding: 8px 12px; border-radius: 8px;
+  }
+  .maplibregl-popup-anchor-bottom .maplibregl-popup-tip { border-top-color: #10172a; }
+  .maplibregl-popup-anchor-top .maplibregl-popup-tip,
+  .maplibregl-popup-anchor-top-left .maplibregl-popup-tip,
+  .maplibregl-popup-anchor-top-right .maplibregl-popup-tip { border-bottom-color: #10172a; }
+  .maplibregl-popup-anchor-bottom-left .maplibregl-popup-tip,
+  .maplibregl-popup-anchor-bottom-right .maplibregl-popup-tip { border-top-color: #10172a; }
+  .maplibregl-popup-anchor-left .maplibregl-popup-tip { border-right-color: #10172a; }
+  .maplibregl-popup-anchor-right .maplibregl-popup-tip { border-left-color: #10172a; }
+
+  .pinPop .maplibregl-popup-content { padding: 0; overflow: hidden; border-radius: 14px; }
+  .pinCard { width: min(350px, 88vw); }
+  .pinCard img { width: 100%; height: 190px; object-fit: cover; display: block; cursor: pointer; }
+  .pinCard .in { padding: 14px 18px 16px; }
+  .pinCard .title {
+    display: block; width: 100%; text-align: left; padding: 0; border: 0; background: none;
+    color: var(--text); font: inherit; font-size: 20px; font-weight: 700; cursor: pointer;
+  }
+  .pinCard .title::after { content: ' ›'; color: var(--accent); }
+  .pinCard .title:hover, .pinCard .title:focus-visible { color: var(--accent); outline: none; }
+  .pinCard .where { font-size: 13px; color: var(--accent); margin: 3px 0 8px; }
+  .pinCard p { margin: 0 0 6px; font-size: 14.5px; line-height: 1.7; color: #dbe2f0; }
+  .pinCard p.more {
+    color: #aeb9cf; font-size: 13.5px;
+    display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 5; overflow: hidden;
+  }
+  .pinCard.slim, .pinCard.food { width: min(270px, 80vw); }
+  .pinCard.slim .title, .pinCard.food .title { font-size: 17px; padding-right: 26px; }
+  .pinCard .title.plain { cursor: default; }
+  .pinCard .title.plain::after { content: none; }
+  .pinCard .title.plain:hover { color: var(--text); }
+  .pinCard.food .where { color: #ffb454; }
+  .pinCard .dish { padding: 7px 0; border-top: 1px solid var(--line); }
+  .pinCard .dish b { display: block; font-size: 14.5px; }
+  .pinCard .dish span { font-size: 13px; color: #aeb9cf; line-height: 1.6; }
+  .pinCard.food .in { max-height: 60vh; overflow-y: auto; }
+  /* 隨機抽中的那一道美食 */
+  .pinCard.food .dish.pick { background: rgba(255,180,84,0.14); border-radius: 8px; padding-left: 8px; padding-right: 8px; margin-left: -8px; margin-right: -8px; }
+  .pinCard.food .dish.pick b::before { content: '🎲 '; }
+  /* 美食多的城市卡片會捲動：捲軸用和面板一樣的深色細捲軸 */
+  .pinCard.food .in { scrollbar-width: thin; scrollbar-color: rgba(255,255,255,0.25) transparent; }
+  .pinCard.food .in::-webkit-scrollbar { width: 8px; }
+  .pinCard.food .in::-webkit-scrollbar-thumb { background: rgba(255,255,255,0.2); border-radius: 4px; }
+  .pinCard .links { margin-top: 10px; align-items: center; }
+  .pinCard .links a { font-size: 12.5px; padding: 4px 10px; }
+  .pinCard .fullBtn {
+    font: inherit; font-size: 13px; font-weight: 600; padding: 5px 12px; border-radius: 999px; cursor: pointer;
+    border: 1px solid var(--accent); background: rgba(255, 180, 84, 0.16); color: var(--accent);
+  }
+  .pinCard .fullBtn:hover { background: rgba(255, 180, 84, 0.3); }
+  .hero.big { max-height: 280px; }
+  .sec h4 { margin: 16px 0 6px; font-size: 15px; color: var(--accent); }
+  .sec h4.sub { font-size: 14px; color: var(--text); }
+  .pinPop .maplibregl-popup-close-button {
+    color: #fff; font-size: 18px; width: 26px; height: 26px; margin: 5px;
+    background: rgba(0, 0, 0, 0.45); border-radius: 50%; line-height: 1;
+  }
+
+  @media (min-width: 721px) {
+    #panel.open ~ #hint { left: calc((100% - 400px) / 2); }
+  }
+  @media (max-width: 720px) {
+    #panel {
+      top: auto; left: 0; width: 100%; height: 58%;
+      border-left: none; border-top: 1px solid var(--line);
+      border-radius: 16px 16px 0 0; transform: translateY(100%);
+    }
+    #hint { bottom: 14px; font-size: 12.5px; max-width: calc(100% - 28px); white-space: normal; text-align: center; }
+    #topbar { right: 14px; gap: 6px; flex-wrap: wrap; }
+    /* 手機：兩個隨機按鈕換到第二列，各佔一半 */
+    #rnd { width: 100%; gap: 6px; }
+    #rnd .btn { flex: 1; }
+    #brand { display: none; }
+    #search { flex: 1; min-width: 0; }
+    #searchInput { width: 100%; }
+    #searchList { width: 100%; }
+    #panel.open ~ #hint { opacity: 0; }
+  }
+</style>
+</head>
+<body>
+<div id="map"></div>
+
+<div id="topbar">
+  <div id="brand">環遊<span>世界</span></div>
+  <button class="btn" id="homeBtn" title="回到整顆地球">🌍 回到地球</button>
+  <div id="search">
+    <input id="searchInput" type="search" placeholder="🔍 搜尋地名、景點、美食" autocomplete="off" spellcheck="false" aria-label="搜尋地名、景點、美食">
+    <div id="searchList" role="listbox"></div>
+  </div>
+  <div id="rnd">
+    <button class="btn" id="rndSpot" title="隨機探訪一個景點">🎲 隨機景點</button>
+    <button class="btn" id="rndFood" title="隨機探訪一個美食">🎲 隨機美食</button>
+  </div>
+</div>
+
+<aside id="panel" aria-live="polite">
+  <div id="panelHead">
+    <span id="level"></span>
+    <h2 id="placeName"></h2>
+    <div id="crumb"></div>
+    <button id="closeBtn" aria-label="關閉">✕</button>
+  </div>
+  <div id="panelBody"></div>
+</aside>
+
+<div id="hint">拖曳旋轉地球，點一下國家即可放大；再點一次可往下到縣市、鄉鎮</div>
+
+<script src="https://unpkg.com/maplibre-gl@5/dist/maplibre-gl.js"></script>
+<script src="data/index.js?v=my0wv0jn"></script>
+<script>
+/* 資料分三層（都由 tools/build-pins.mjs 產生或讀取）：
+   - data/index.js：總索引，開頁就載入，很小。只有「有哪些國家、各屬於哪一區、範圍與圖釘數」。
+   - data/index/<分區>.js：分區索引。該區所有圖釘的名稱與座標、城市範圍、美食名稱，足夠畫圖釘與搜尋；
+     地圖移到那一區、搜尋或隨機探訪時才載入。
+   - data/<國家>.js（精選資料）與 data/pins/<代碼>.js（圖釘的說明、照片、摘要）：用到那一國時才載入。 */
+const IDX = window.TT_INDEX || { regions: {}, countries: {} };
+/* 以下四個隨分區載入逐漸變多；已經放進去的項目位置不會變，所以圖釘可以用「第幾個」當編號 */
+const TOWNS = {};                           // key → { c: 國家代碼, q, osm, bb, f: [美食名稱] }
+const TOWN_KEYS = [];
+const PINS = [];                            // { n, town, rank, lng, lat }；載入該國詳細檔後會多出 d、img、x 等欄位
+const FOOD_PINS = [];
+const CURATED = {};                         // key → { spots, foods }；載入該國後才有內容
+const scriptLoads = {};
+function loadScript(src) {
+  return scriptLoads[src] || (scriptLoads[src] = new Promise((ok, fail) => {
+    const tag = document.createElement('script');
+    tag.src = src + '?v=' + (IDX.v || 0);   // 版本號跟著索引走，腳本重跑後自動換新
+    tag.onload = ok;
+    tag.onerror = () => { delete scriptLoads[src]; tag.remove(); fail(new Error('載入失敗：' + src)); };
+    document.head.appendChild(tag);
+  }));
+}
+/* 以城市為單位的國家（台灣、日本以外）：每個城市的 OpenStreetMap 編號與範圍 */
+const TOWN_INFO = {};
+const TOWN_BY_OSM = {};
+const regionLoads = {};
+/* 載入一區的索引，把城市與圖釘接到清單後面；重複呼叫只會載入一次 */
+function ensureRegion(id) {
+  if (!IDX.regions[id]) return Promise.resolve();
+  return regionLoads[id] || (regionLoads[id] = loadScript('data/index/' + id + '.js').then(() => {
+    const r = (window.TT_REGION || {})[id];
+    if (!r) throw new Error('分區索引內容不對：' + id);
+    const keys = Object.keys(r.towns);
+    for (const k of keys) {
+      TOWNS[k] = r.towns[k];
+      TOWN_KEYS.push(k);
+      if (r.towns[k].osm) { TOWN_INFO[k] = r.towns[k]; TOWN_BY_OSM[r.towns[k].osm] = k; }
+    }
+    // 分區檔裡的圖釘依 countries 的順序排，記下每一國從第幾個開始
+    let at = PINS.length, fat = FOOD_PINS.length;
+    for (const [cc, n] of Object.entries(r.countries)) {
+      const c = IDX.countries[cc];
+      if (c) { c.at = at; c.fat = fat; }
+      at += n.n; fat += n.fn;
+    }
+    for (const [n, t, rank, lng, lat] of r.pins) PINS.push({ n, town: keys[t], rank, lng, lat });
+    for (const [n, t, lng, lat] of r.foods) FOOD_PINS.push({ n, town: keys[t], lng, lat });
+    regionLoads[id].done = true;
+    refreshPins();
+  }).catch((e) => { delete regionLoads[id]; throw e; }));
+}
+const allRegionsLoaded = () => Object.keys(IDX.regions).every((id) => regionLoads[id] && regionLoads[id].done);
+/* 搜尋要比對全部的名稱：一次把還沒載入的分區都載進來（個別失敗不影響其他區） */
+const ensureAllRegions = () => Promise.all(Object.keys(IDX.regions).map((id) => ensureRegion(id).catch(() => {})));
+/* 範圍 [南, 北, 西, 東] 內有資料的分區。各國的範圍外擴 1 度，畫面一靠近就先載入 */
+function regionsIn(s, n, w, e) {
+  const out = new Set();
+  for (const c of Object.values(IDX.countries)) {
+    const bb = c.bb;
+    if (!bb || bb[1] + 1 < s || bb[0] - 1 > n) continue;
+    // 畫面跨過 180 度經線時西邊界會比東邊界大
+    const hit = w <= e ? !(bb[3] + 1 < w || bb[2] - 1 > e) : !(bb[3] + 1 < w && bb[2] - 1 > e);
+    if (hit) out.add(c.r);
+  }
+  return [...out];
+}
+const ensureRegionsAt = (lng, lat) => Promise.all(regionsIn(lat, lat, lng, lng).map((id) => ensureRegion(id).catch(() => {})));
+
+const countryLoads = {};
+/* 載入一個國家的精選資料與圖釘詳細資料（會先載入它所屬的分區索引）；重複呼叫只會載入一次 */
+function ensureCountry(cc) {
+  const c = IDX.countries[cc];
+  if (!c) return Promise.resolve();
+  return countryLoads[cc] || (countryLoads[cc] = Promise.all([ensureRegion(c.r), loadScript('data/' + c.file), loadScript('data/pins/' + cc + '.js')]).then(() => {
+    const all = Object.assign({}, ...Object.keys(window).filter((k) => k.startsWith('CURATED_')).map((k) => window[k]));
+    for (const k of TOWN_KEYS) if (TOWNS[k].c === cc && all[k]) CURATED[k] = all[k];
+    const d = (window.TT_PINS || {})[cc] || { pins: [] };
+    d.pins.forEach((p, j) => { const t = PINS[c.at + j]; if (t && t.n === p.n && t.town === p.town) Object.assign(t, p); });
+  }).catch((e) => { delete countryLoads[cc]; throw e; }));
+}
+const ensureTown = (key) => (TOWNS[key] ? ensureCountry(TOWNS[key].c) : Promise.resolve());
+/* 卡片上的所在地：「縣市 鄉鎮」或「國家 城市」；兩段相同（香港、澳門、新加坡）只顯示一次 */
+function townLabel(key, sep) {
+  const [a, b] = norm(key).split('/');
+  return a === b ? a : a + sep + b;
+}
+/* ============================================================
+ * 地圖
+ * ============================================================ */
+const $ = (id) => document.getElementById(id);
+const HOME = { center: [121, 23.5], zoom: 1.6 };
+
+const map = new maplibregl.Map({
+  container: 'map',
+  style: 'https://tiles.openfreemap.org/styles/liberty',
+  center: HOME.center,
+  zoom: HOME.zoom,
+  minZoom: 1,
+  maxZoom: 17,
+  attributionControl: { compact: true }
+});
+map.addControl(new maplibregl.NavigationControl({ visualizePitch: false }), 'bottom-left');
+
+/* 底圖樣式有幾類地點在圖示集裡沒有圖，補一張透明圖避免 Console 警告 */
+map.on('styleimagemissing', (e) => {
+  if (!map.hasImage(e.id)) map.addImage(e.id, { width: 1, height: 1, data: new Uint8Array(4) });
+});
+
+map.on('style.load', () => {
+  map.setProjection({ type: 'globe' });
+  try {
+    map.setSky({ 'atmosphere-blend': ['interpolate', ['linear'], ['zoom'], 0, 1, 5, 1, 7, 0] });
+  } catch (e) { /* 舊版不支援就略過 */ }
+  localizeLabels();
+  map.addSource('hl', { type: 'geojson', data: { type: 'FeatureCollection', features: [] } });
+  map.addLayer({ id: 'hl-fill', type: 'fill', source: 'hl', paint: { 'fill-color': '#ffb454', 'fill-opacity': 0.12 } });
+  map.addLayer({ id: 'hl-line', type: 'line', source: 'hl', paint: { 'line-color': '#ffb454', 'line-width': 2.5 } });
+  addPins();
+});
+
+/* ============================================================
+ * 景點圖釘：放大到一定程度才出現，只顯示名稱；點了才跳出詳細卡片。
+ * 用地圖的符號圖層繪製（GPU），數百個點也不影響流暢度。
+ * ============================================================ */
+const PIN_MIN_ZOOM = 8;
+const PIN_SVG = `<svg xmlns="http://www.w3.org/2000/svg" width="64" height="80" viewBox="0 0 64 80">
+  <ellipse cx="32" cy="75" rx="11" ry="3.5" fill="rgba(0,0,0,.28)"/>
+  <path d="M32 3C17.6 3 6 14.3 6 28.4 6 47 32 73 32 73s26-26 26-44.6C58 14.3 46.400 3 32 3z" fill="#ff6b8b" stroke="#fff" stroke-width="4" stroke-linejoin="round"/>
+  <circle cx="32" cy="28" r="14" fill="#fff"/>
+  <path d="M32 37.500l-1.500-1.400C24.800 31 22 28.400 22 25.100 22 22.400 24.100 20.300 26.800 20.300c1.500 0 3 .700 4 1.800.200.300.900.300 1.200.300.300 0 1-.000 1.200-.300 1-1.100 2.500-1.800 4-1.800 2.700 0 4.800 2.100 4.800 4.800 0 3.300-2.800 5.900-8.500 11z" fill="#ff6b8b"/>
+</svg>`;
+
+const FOOD_SVG = `<svg xmlns="http://www.w3.org/2000/svg" width="64" height="80" viewBox="0 0 64 80">
+  <ellipse cx="32" cy="75" rx="11" ry="3.5" fill="rgba(0,0,0,.28)"/>
+  <path d="M32 3C17.6 3 6 14.3 6 28.4 6 47 32 73 32 73s26-26 26-44.6C58 14.3 46.4 3 32 3z" fill="#ff9f1c" stroke="#fff" stroke-width="4" stroke-linejoin="round"/>
+  <circle cx="32" cy="28" r="14" fill="#fff"/>
+  <path d="M22.5 28h19a9.5 9.5 0 0 1-19 0z" fill="#ff9f1c"/>
+  <rect x="27" y="36.5" width="10" height="2.4" rx="1.2" fill="#ff9f1c"/>
+  <path d="M27.5 17.5c-1.6 2 1.600 3.200 0 5.500M32 16.500c-1.600 2 1.600 3.200 0 5.500M36.500 17.500c-1.600 2 1.600 3.200 0 5.500" fill="none" stroke="#ff9f1c" stroke-width="2" stroke-linecap="round"/>
+</svg>`;
+
+function loadIcon(id, svg) {
+  return new Promise((resolve) => {
+    const img = new Image(64, 80);
+    img.onload = () => { if (!map.hasImage(id)) map.addImage(id, img, { pixelRatio: 2 }); resolve(); };
+    img.src = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svg);
+  });
+}
+
+function pinLayer(id, icon, color, extra) {
+  return {
+    id, type: 'symbol', source: id, minzoom: PIN_MIN_ZOOM,
+    layout: Object.assign({
+      'icon-image': icon,
+      'icon-anchor': 'bottom',
+      'icon-size': ['interpolate', ['linear'], ['zoom'], PIN_MIN_ZOOM, 0.75, 13, 1.05],
+      'text-field': ['get', 'n'],
+      'text-font': ['Noto Sans Bold'],
+      'text-size': ['interpolate', ['linear'], ['zoom'], PIN_MIN_ZOOM, 11.5, 13, 14],
+      'text-anchor': 'top',
+      'text-offset': [0, 0.15],
+      'text-max-width': 9
+    }, extra),
+    paint: { 'text-color': color, 'text-halo-color': '#ffffff', 'text-halo-width': 2 }
+  };
+}
+const pointData = (list, props) => ({
+  type: 'FeatureCollection',
+  features: list.map((p, i) => ({ type: 'Feature', geometry: { type: 'Point', coordinates: [p.lng, p.lat] }, properties: props(p, i) }))
+});
+
+const pinData = () => pointData(PINS, (p, i) => ({ i, n: p.n, rank: p.rank }));
+const foodData = () => pointData(FOOD_PINS, (p, i) => ({ i, n: p.n }));
+async function addPins() {
+  if (map.getSource('pins') || map.getSource('foods')) return;
+  await Promise.all([loadIcon('cute-pin', PIN_SVG), loadIcon('food-pin', FOOD_SVG)]);
+  if (map.getSource('pins') || map.getSource('foods')) return;
+  // 地圖會讓「後加的圖層」先佔位置，所以先加美食、再加景點：擠的時候景點優先
+  map.addSource('foods', { type: 'geojson', data: foodData() });
+  // 美食一個鄉鎮才一個，圖釘一律顯示（名稱放不下時先省略），不會被景點擠掉
+  map.addLayer(pinLayer('foods', 'food-pin', '#b45309', { 'icon-allow-overlap': true, 'text-optional': true }));
+  map.addSource('pins', { type: 'geojson', data: pinData() });
+  // 每個鄉鎮排前面的景點優先顯示，擠不下的放大後才出現；名稱放不下時先只顯示圖釘
+  map.addLayer(pinLayer('pins', 'cute-pin', '#c2254a', { 'symbol-sort-key': ['get', 'rank'], 'text-optional': true }));
+  for (const id of ['pins', 'foods']) {
+    if (!map.getLayer(id)) continue;
+    map.on('mouseenter', id, () => { map.getCanvas().style.cursor = 'pointer'; });
+    map.on('mouseleave', id, () => { map.getCanvas().style.cursor = ''; });
+  }
+}
+
+/* 分區索引載入後，把新的圖釘畫上地圖 */
+function refreshPins() {
+  if (typeof map === 'undefined' || !map.getSource('pins')) return;   // 圖層還沒建好：建的時候會用到最新的清單
+  map.getSource('pins').setData(pinData());
+  map.getSource('foods').setData(foodData());
+}
+/* 畫面拉近到看得出是哪一帶時，載入畫面內各區的索引（圖釘要到 PIN_MIN_ZOOM 才顯示，提早載入才不會慢半拍） */
+const REGION_LOAD_ZOOM = 4;
+function loadRegionsInView() {
+  if (map.getZoom() < REGION_LOAD_ZOOM) return;
+  const b = map.getBounds();
+  regionsIn(b.getSouth(), b.getNorth(), b.getWest(), b.getEast()).forEach((id) => ensureRegion(id).catch(() => {}));
+}
+map.on('moveend', loadRegionsInView);
+map.on('zoomend', loadRegionsInView);
+
+/* 卡片要往哪個方向彈出：上、右、左、下依序試，選第一個整張卡片都放得進畫面的方向；
+ * 都放不進去就選露出面積最大的。右側面板開著時，面板蓋住的範圍不算可用空間。 */
+const PIN_H = 38;   // 圖釘在畫面上的大約高度
+const POP_OFFSET = {
+  'bottom': [0, -PIN_H], 'top': [0, 8],
+  'left': [18, -PIN_H / 2], 'right': [-18, -PIN_H / 2],
+  'bottom-left': [8, -PIN_H + 6], 'bottom-right': [-8, -PIN_H + 6],
+  'top-left': [8, 4], 'top-right': [-8, 4]
+};
+function placePopup(pop) {
+  const node = pop.getElement();
+  if (!node) return;
+  const w = node.offsetWidth, h = node.offsetHeight;
+  const box = map.getContainer();
+  const wide = window.innerWidth > 720;
+  const panelOpen = $('panel').classList.contains('open');
+  const W = box.clientWidth - (wide && panelOpen ? 400 : 0);
+  const H = box.clientHeight - (!wide && panelOpen ? box.clientHeight * 0.58 : 0);
+  const pt = map.project(pop.getLngLat());
+  const m = 8, tip = 10;
+  let best = 'bottom', bestArea = -1;
+  for (const a of ['bottom', 'left', 'right', 'top', 'bottom-left', 'bottom-right', 'top-left', 'top-right']) {
+    const [ox, oy] = POP_OFFSET[a];
+    const x = pt.x + ox, y = pt.y + oy;
+    // 卡片左上角：anchor 名稱指的是「卡片的哪一邊貼著圖釘」
+    let left = x - w / 2, top = y - h / 2;
+    if (a.includes('left')) left = x + (a === 'left' ? tip : 0);
+    if (a.includes('right')) left = x - w - (a === 'right' ? tip : 0);
+    if (a.startsWith('bottom')) top = y - h - tip;
+    if (a.startsWith('top')) top = y + tip;
+    const visW = Math.min(left + w, W - m) - Math.max(left, m);
+    const visH = Math.min(top + h, H - m) - Math.max(top, m);
+    const area = Math.max(0, visW) * Math.max(0, visH);
+    if (visW >= w - 0.5 && visH >= h - 0.5) { best = a; break; }
+    if (area > bestArea) { bestArea = area; best = a; }
+  }
+  pop.options.anchor = best;
+  pop.setLngLat(pop.getLngLat());   // 讓地圖依新的方向重新擺放
+}
+function openPopup(lngLat, card) {
+  if (pinPopup) pinPopup.remove();
+  pinPopup = new maplibregl.Popup({ offset: POP_OFFSET, className: 'pinPop', maxWidth: 'none', anchor: 'bottom', focusAfterOpen: false })
+    .setLngLat(lngLat).setDOMContent(card).addTo(map);
+  placePopup(pinPopup);
+  return pinPopup;
+}
+
+let pinPopup = null;
+/* 先載入該國的詳細資料再開卡片；載入期間又點了別的圖釘，就只開最後點的那個 */
+let cardSeq = 0;
+async function showPin(i) {
+  const p = PINS[i];
+  if (!p) return;
+  const seq = ++cardSeq;
+  try { await ensureTown(p.town); } catch (e) { /* 載不到詳細資料：照樣開只有名稱的小卡片 */ }
+  if (seq === cardSeq) showPinNow(i);
+}
+function showPinNow(i) {
+  const p = PINS[i];
+  if (!p) return;
+  // 點標題／圖片開啟完整介紹；面板已經是這個景點時，再點一次就收起來
+  const open = () => (detailPin === p && $('panel').classList.contains('open') ? closePanel() : showPinDetail(p));
+  const card = el('div', 'pinCard');
+  if (p.img) {
+    const im = el('img'); im.src = p.img; im.alt = p.n; im.title = '看完整介紹';
+    im.addEventListener('click', open);
+    // 照片載不到就整塊拿掉，卡片縮回文字大小
+    im.addEventListener('error', () => { im.remove(); card.classList.add('slim'); if (pinPopup && pinPopup.isOpen()) placePopup(pinPopup); });
+    card.appendChild(im);
+  }
+  // 沒有照片也沒有較長的說明時，用小一號的卡片
+  if (!p.img && !p.x) card.classList.add('slim');
+  const inner = el('div', 'in');
+  const title = el('button', 'title', p.n);
+  title.type = 'button'; title.title = '看完整介紹';
+  title.addEventListener('click', open);
+  inner.appendChild(title);
+  inner.appendChild(el('div', 'where', townLabel(p.town, ' ')));
+  if (p.d) inner.appendChild(el('p', null, p.d));
+  if (p.x) inner.appendChild(el('p', 'more', p.x));
+  const l = el('div', 'links');
+  const full = el('button', 'fullBtn', '完整介紹 ›');
+  full.type = 'button';
+  full.addEventListener('click', open);
+  l.appendChild(full);
+  l.appendChild(link('Google 地圖 ↗', pinMapUrl(p)));
+  inner.appendChild(l);
+  card.appendChild(inner);
+  openPopup([p.lng, p.lat], card);
+}
+
+/* 美食圖釘：一個鄉鎮一個，卡片列出該鄉鎮的特色美食 */
+async function showFood(i, pick) {
+  const f = FOOD_PINS[i];
+  if (!f) return;
+  const seq = ++cardSeq;
+  try { await ensureTown(f.town); } catch (e) { return; }
+  if (seq === cardSeq) showFoodNow(i, pick);
+}
+function showFoodNow(i, pick) {
+  const f = FOOD_PINS[i];
+  const cur = f && CURATED[f.town];
+  if (!cur) return;
+  const [county, town] = norm(f.town).split('/');
+  const card = el('div', 'pinCard food');
+  const inner = el('div', 'in');
+  inner.appendChild(el('div', 'title plain', town + '的特色美食'));
+  inner.appendChild(el('div', 'where', townLabel(f.town, ' ')));
+  for (const [name, desc] of cur.foods) {
+    const row = el('div', 'dish' + (name === pick ? ' pick' : ''));
+    row.appendChild(el('b', null, name));
+    row.appendChild(el('span', null, desc));
+    inner.appendChild(row);
+  }
+  const l = el('div', 'links');
+  const place = town.replace(/[區区鄉鎮市町村]$/, '');
+  l.appendChild(link('找店家 ↗', 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(place + ' ' + (pick || cur.foods[0][0]))));
+  inner.appendChild(l);
+  card.appendChild(inner);
+  openPopup([f.lng, f.lat], card);
+  // 抽中的那道捲到看得見的位置
+  const hit = inner.querySelector('.dish.pick');
+  if (hit) inner.scrollTop = Math.max(0, hit.offsetTop - inner.clientHeight / 2 + hit.offsetHeight / 2);
+}
+
+const pinWikiUrl = (p) => 'https://zh.wikipedia.org/wiki/' + encodeURIComponent(p.wiki.replace(/ /g, '_'));
+const pinSearchUrl = (p) => 'https://www.google.com/search?q=' + encodeURIComponent(p.n + ' ' + p.town.split('/')[1]);
+const pinMapUrl = (p) => 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(p.n);
+
+const pinSummaryCache = {};
+function pinSummary(p) {
+  if (!p.wiki) return Promise.resolve(null);
+  if (!pinSummaryCache[p.wiki]) {
+    pinSummaryCache[p.wiki] = getJSON('https://zh.wikipedia.org/api/rest_v1/page/summary/' + encodeURIComponent(p.wiki.replace(/ /g, '_')),
+      { headers: { 'Accept-Language': 'zh-TW' } }).catch(() => null);
+  }
+  return pinSummaryCache[p.wiki];
+}
+
+/* 完整介紹：在側邊面板顯示維基百科條目的內文（純文字），並列出同鄉鎮的其他景點與美食 */
+const SKIP_SEC = /^(參考|参考|參見|参见|參看|注釋|註釋|注释|註解|腳註|脚注|外部連結|外部链接|相關條目|相关条目|相關連結|延伸閱讀|延伸阅读|資料來源|來源|圖集|圖片集|画廊|參考文獻|參考資料)/;
+const FULL_MAX = 6000;
+
+async function loadPinArticle(p) {
+  if (!p.wiki) return null;
+  const d = await getJSON('https://zh.wikipedia.org/w/api.php?action=query&format=json&origin=*&redirects=1&variant=zh-tw'
+    + '&prop=extracts&explaintext=1&exsectionformat=wiki&titles=' + encodeURIComponent(p.wiki));
+  const pages = (d.query && d.query.pages) || {};
+  const text = (Object.values(pages)[0] || {}).extract || '';
+  const f = document.createDocumentFragment();
+  let used = 0, skip = false, pending = [], cut = false;
+  for (const raw of text.split('\n')) {
+    const line = raw.trim();
+    if (!line) continue;
+    const h = line.match(/^(={2,})\s*(.+?)\s*=+$/);
+    if (h) {
+      const lvl = h[1].length;
+      if (lvl === 2) { skip = SKIP_SEC.test(h[2]); pending = []; }
+      if (!skip) {
+        pending = pending.filter((x) => x.lvl < lvl);   // 沒有內文的標題不顯示
+        pending.push({ lvl, node: el('h4', lvl > 2 ? 'sub' : null, h[2]) });
+      }
+      continue;
+    }
+    if (skip) continue;
+    if (used + line.length > FULL_MAX) { cut = true; break; }
+    pending.forEach((x) => f.appendChild(x.node));
+    pending = [];
+    f.appendChild(el('p', null, line));
+    used += line.length;
+  }
+  if (!used) return null;
+  if (cut) f.appendChild(el('p', 'muted', '（內容較長，以下省略，可到維基百科看全文）'));
+  return f;
+}
+
+let detailPin = null;   // 右側面板目前顯示的是哪個景點（顯示行政區時為 null）
+async function showPinDetail(p) {
+  detailPin = p;
+  const seq = ++showSeq;
+  ++reqSeq;                       // 丟棄還在路上的行政區查詢
+  lastKey = null; lastParentKey = null;
+  clearMarkers();
+  const hl = map.getSource('hl');
+  if (hl) hl.setData({ type: 'FeatureCollection', features: [] });
+
+  $('level').textContent = '景點';
+  $('placeName').textContent = p.n;
+  $('crumb').textContent = townLabel(p.town, ' › ');
+  const body = $('panelBody');
+  body.textContent = '';
+  body.scrollTop = 0;
+  $('panel').classList.add('open');
+  if (pinPopup && pinPopup.isOpen()) placePopup(pinPopup);   // 面板打開後，卡片改到沒被蓋住的方向
+
+  const hero = el('img', 'hero big');
+  if (p.img) { hero.src = p.img; hero.alt = p.n; body.appendChild(hero); }
+  pinSummary(p).then((s) => {     // 有較大的圖就換上
+    const src = s && ((s.originalimage && s.originalimage.width <= 2000 && s.originalimage.source) || (s.thumbnail && s.thumbnail.source));
+    if (seq !== showSeq || !src) return;
+    if (!hero.parentNode) { hero.alt = p.n; body.insertBefore(hero, body.firstChild); }
+    hero.src = src;
+  });
+
+  const lead = el('div', 'sec');
+  lead.appendChild(curatedBlock([[p.n, p.d]]));
+  const links = el('div', 'links');
+  links.appendChild(p.wiki ? link('維基百科全文 ↗', pinWikiUrl(p)) : link('搜尋更多介紹 ↗', pinSearchUrl(p)));
+  links.appendChild(link('Google 地圖 ↗', pinMapUrl(p)));
+  lead.appendChild(links);
+  body.appendChild(lead);
+
+  const secFull = section('📖 完整介紹');
+  secFull.appendChild(loading());
+  body.appendChild(secFull);
+
+  // 同鄉鎮的其他景點與美食（本站精選資料，不需連線）
+  const cur = CURATED[p.town];
+  const townName = norm(p.town).split('/')[1];
+  if (cur) {
+    const others = cur.spots.filter(([n]) => n !== p.n);
+    if (others.length) { const s = section(`🏛️ ${townName}的其他景點`); s.appendChild(curatedBlock(others)); body.appendChild(s); }
+    if (cur.foods.length) { const s = section(`🍜 ${townName}的特色美食`); s.appendChild(curatedBlock(cur.foods)); body.appendChild(s); }
+  }
+
+  let node = null;
+  try { node = await loadPinArticle(p); } catch (e) { /* 走下面的備援 */ }
+  if (!node) {
+    const s = await pinSummary(p);
+    node = el('p', s && s.extract ? null : 'muted', s && s.extract ? s.extract
+      : p.wiki ? '目前無法取得維基百科的內容，請稍後再試。' : '這個景點沒有對應的維基百科條目，可以用上面的連結搜尋更多介紹。');
+  }
+  if (seq === showSeq) replaceBody(secFull, node);
+}
+
+/* 地名標籤優先顯示中文 */
+function localizeLabels() {
+  for (const layer of map.getStyle().layers) {
+    if (layer.type !== 'symbol' || !layer.layout || !layer.layout['text-field']) continue;
+    const tf = JSON.stringify(layer.layout['text-field']);
+    if (!tf.includes('name') || /transportation|highway|road|shield/.test(layer.id + (layer['source-layer'] || ''))) continue;
+    try {
+      map.setLayoutProperty(layer.id, 'text-field',
+        ['coalesce', ['get', 'name:zh-Hant'], ['get', 'name:zh'], ['get', 'name'], ['get', 'name:latin']]);
+    } catch (e) { /* 個別圖層失敗不影響其他 */ }
+  }
+}
+
+/* ---- 自動旋轉：使用者一操作就停，按「回到地球」再恢復 ---- */
+let spinning = true;
+let lastT = 0;
+function spin(t) {
+  if (spinning && map.getZoom() < 3.5 && !map.isMoving()) {
+    const dt = lastT ? Math.min(t - lastT, 100) : 16;
+    const c = map.getCenter();
+    map.jumpTo({ center: [c.lng + dt * 0.004, c.lat] });
+  }
+  lastT = t;
+  requestAnimationFrame(spin);
+}
+requestAnimationFrame(spin);
+['mousedown', 'touchstart', 'wheel', 'dragstart'].forEach((ev) => map.on(ev, () => { spinning = false; }));
+
+/* 隨機探訪：先隨機挑一個國家、再從那個國家挑，否則幾乎都會抽到景點最多的台灣和日本；最近抽過的先不重複 */
+const recentPick = { spot: [], food: [] };
+async function pickRandom(kind) {
+  const nKey = kind === 'spot' ? 'n' : 'fn', atKey = kind === 'spot' ? 'at' : 'fat';
+  const ccs = Object.keys(IDX.countries).filter((cc) => IDX.countries[cc][nKey] > 0);
+  const seen = recentPick[kind];
+  let last = -1;
+  for (let t = 0; t < 40 && ccs.length; t++) {
+    const c = IDX.countries[ccs[Math.floor(Math.random() * ccs.length)]];
+    try { await ensureRegion(c.r); } catch (e) { continue; }   // 這一區載不到就改抽別的國家
+    if (c[atKey] == null) continue;
+    const i = c[atKey] + Math.floor(Math.random() * c[nKey]);
+    last = i;
+    if (seen.includes(i)) continue;
+    seen.push(i);
+    if (seen.length > 60) seen.shift();
+    return i;
+  }
+  return last;
+}
+function visit(center, zoom, then) {
+  ++reqSeq;                       // 丟棄還在路上的行政區查詢
+  closePanel();
+  closeSearch();
+  if (pinPopup) pinPopup.remove();
+  map.stop();
+  map.flyTo({ center, zoom, duration: 2400, essential: true });
+  map.once('moveend', then);
+}
+let rndSeq = 0;   // 連按時只走最後一次
+$('rndSpot').addEventListener('click', async () => {
+  const seq = ++rndSeq;
+  const i = await pickRandom('spot');
+  const p = PINS[i];
+  if (!p || seq !== rndSeq) return;
+  ensureTown(p.town).catch(() => {});   // 飛過去的同時先載入那一國的資料
+  visit([p.lng, p.lat], 13, () => showPin(i));
+});
+$('rndFood').addEventListener('click', async () => {
+  const seq = ++rndSeq;
+  const i = await pickRandom('food');
+  const f = FOOD_PINS[i];
+  if (!f || seq !== rndSeq) return;
+  const names = TOWNS[f.town].f || [];
+  const pick = names[Math.floor(Math.random() * names.length)];
+  ensureTown(f.town).catch(() => {});
+  visit([f.lng, f.lat], 11.5, () => showFood(i, pick));
+});
+
+$('homeBtn').addEventListener('click', () => {
+  closePanel();
+  map.flyTo({ ...HOME, center: [map.getCenter().lng, 20], duration: 1800 });
+  map.once('moveend', () => { spinning = true; });
+});
+$('closeBtn').addEventListener('click', closePanel);
+
+function closePanel() {
+  detailPin = null;
+  lastKey = null;
+  lastParentKey = null;
+  $('panel').classList.remove('open');
+  clearMarkers();
+  const src = map.getSource('hl');
+  if (src) src.setData({ type: 'FeatureCollection', features: [] });
+}
+
+/* ============================================================
+ * 點擊 → 反查地名 → 放大 → 載入介紹
+ * ============================================================ */
+let reqSeq = 0;   // 每次點擊遞增：用來丟棄過期的地名查詢
+let showSeq = 0;  // 每次面板換地點遞增：用來丟棄過期的介紹內容
+let markers = [];
+function clearMarkers() { markers.forEach((m) => m.remove()); markers = []; }
+
+function flashHint(msg) {
+  const h = $('hint');
+  h.textContent = msg;
+  h.classList.add('flash');
+  clearTimeout(flashHint.t);
+  flashHint.t = setTimeout(() => h.classList.remove('flash'), 2200);
+}
+
+/* 依目前縮放決定這次點擊要查到哪一層 */
+const LEVELS = [
+  { nz: 3, label: '國家' },
+  { nz: 5, label: '省／州／直轄市' },
+  { nz: 8, label: '縣市' },
+  { nz: 10, label: '鄉鎮市區' },
+  { nz: 12, label: '區' } // 只有重複點同一個地方才會到這層（例如日本的市 → 區）
+];
+const TOO_SMALL = /neighbourhood|village|hamlet|quarter|city_block|residential|road|isolated_dwelling/;
+let lastKey = null;
+let lastParentKey = null; // 上一次是從哪個地方往下鑽的，避免在最細層級來回跳
+function levelForZoom(z) {
+  return LEVELS[z < 4 ? 0 : z < 6.5 ? 1 : z < 9 ? 2 : 3]; // 用縮放最深只到鄉鎮市區
+}
+
+map.on('click', async (e) => {
+  spinning = false;
+  // 點到圖釘：只開景點卡片，不觸發行政區查詢
+  if (e.point && (map.getLayer('pins') || map.getLayer('foods'))) {
+    const hit = map.queryRenderedFeatures(e.point, { layers: ['pins', 'foods'].filter((id) => map.getLayer(id)) });
+    if (hit.length) { (hit[0].layer.id === 'foods' ? showFood : showPin)(hit[0].properties.i); return; }
+  }
+  const seq = ++reqSeq;
+  const { lng, lat } = e.lngLat;
+  let lv = levelForZoom(map.getZoom());
+  flashHint('查詢這個地點…');
+
+  let place;
+  let parentKey = null;
+  try {
+    place = await reverseGeocode(lat, lng, lv.nz);
+    // 點到的還是上一次那個地方（例如直轄市同時是省級與縣市級）→ 自動往下一層
+    while (place && (place.key === lastKey || place.key === lastParentKey) && lv.nz < 12) {
+      const deeperLv = LEVELS[LEVELS.findIndex((l) => l.nz === lv.nz) + 1];
+      if (seq !== reqSeq) return;
+      const deeper = await reverseGeocode(lat, lng, deeperLv.nz);
+      // 村里、街區等太細的層級沒有介紹資料，停在目前這層
+      if (!deeper || (deeperLv.nz === 12 && TOO_SMALL.test(deeper.type))) break;
+      parentKey = place.key;
+      place = deeper; lv = deeperLv;
+    }
+  } catch (err) {
+    flashHint('地名查詢失敗，請稍後再試');
+    return;
+  }
+  if (seq !== reqSeq) return;
+  if (!place) { flashHint('這裡沒有地名資料（可能是海洋），換個地方點點看'); return; }
+  lastParentKey = parentKey;
+  const next = { 3: '再點一次可看省／州', 5: '再點一次可看縣市', 8: '再點一次可看鄉鎮市區', 10: '已到鄉鎮層級，可點其他鄉鎮', 12: '已到最細層級，可點其他地方' }[lv.nz];
+  goToPlace(place, lv, { lat, lng }, next);
+});
+
+/* 高亮邊界、把地圖移過去、打開介紹面板 */
+function goToPlace(place, lv, pt, hint) {
+  lastKey = place.key;
+  const { lat, lng } = pt;
+  const src = map.getSource('hl');
+  if (src) {
+    src.setData(place.geojson && /Polygon/.test(place.geojson.type)
+      ? { type: 'Feature', geometry: place.geojson, properties: {} }
+      : { type: 'FeatureCollection', features: [] });
+  }
+  const wide = window.innerWidth > 720;
+  const padding = wide ? { top: 70, bottom: 70, left: 60, right: 440 } : { top: 70, bottom: window.innerHeight * 0.6, left: 30, right: 30 };
+  if (place.bbox) {
+    const [w, s, e2, n] = place.bbox;
+    if (e2 - w > 180) { // 跨換日線的國家（如俄羅斯、斐濟）：改以該點為中心
+      map.flyTo({ center: [lng, lat], zoom: Math.max(map.getZoom(), 3), padding, duration: 1600 });
+    } else {
+      map.fitBounds([[w, s], [e2, n]], { padding, maxZoom: 13.5, duration: 1600 });
+    }
+  } else {
+    map.flyTo({ center: [lng, lat], zoom: Math.min(map.getZoom() + 2.5, 12), padding, duration: 1600 });
+  }
+  if (hint) flashHint(hint);
+  showPlace(place, lv, pt, ++showSeq);
+}
+
+/* ============================================================
+ * 搜尋：打字時只比對本站的景點／鄉鎮／美食（不連線）；
+ * 按 Enter 或選「搜尋全世界」才向 OpenStreetMap 查一次地名。
+ * ============================================================ */
+const sInput = $('searchInput');
+const sList = $('searchList');
+let sItems = [];      // 目前清單：{ icon, text, sub, run }
+let sActive = -1;
+let sSeq = 0;
+
+function renderSearch(note) {
+  sList.textContent = '';
+  if (note) sList.appendChild(el('div', 'sNote', note));
+  sItems.forEach((it, i) => {
+    const row = el('div', 'sItem' + (i === sActive ? ' on' : ''));
+    row.setAttribute('role', 'option');
+    row.appendChild(el('span', 'ic', it.icon));
+    const t = el('span', 'tx');
+    t.appendChild(el('b', null, it.text));
+    if (it.sub) t.appendChild(el('small', null, it.sub));
+    row.appendChild(t);
+    row.addEventListener('mousedown', (ev) => { ev.preventDefault(); runSearchItem(i); });
+    sList.appendChild(row);
+  });
+  sList.classList.toggle('open', !!(note || sItems.length));
+}
+function closeSearch() { sItems = []; sActive = -1; sList.classList.remove('open'); }
+function runSearchItem(i) {
+  const it = sItems[i];
+  if (!it) return;
+  if (!it.keepOpen) { closeSearch(); sInput.blur(); }
+  spinning = false;
+  it.run();
+}
+
+function flyThen(center, zoom, then) {
+  map.flyTo({ center, zoom: Math.max(map.getZoom(), zoom), duration: 1600 });
+  map.once('moveend', then);
+}
+function localMatches(q) {
+  const n = norm(q);
+  const out = [];
+  const pins = PINS;
+  const starts = [], contains = [];
+  pins.forEach((p, i) => { const k = norm(p.n).indexOf(n); if (k === 0) starts.push(i); else if (k > 0) contains.push(i); });
+  starts.concat(contains).slice(0, 6).forEach((i) => {
+    const p = pins[i];
+    out.push({ icon: '📍', text: p.n, sub: townLabel(p.town, ' '), run: () => flyThen([p.lng, p.lat], 13, () => showPin(i)) });
+  });
+  TOWN_KEYS.filter((k) => norm(k.replace('/', '')).includes(n)).slice(0, 4).forEach((k) => {
+    const [county, town] = k.split('/');
+    const info = TOWN_INFO[k];
+    out.push(info
+      ? { icon: '🏙️', text: town, sub: county + '・城市', keepOpen: true, run: () => worldSearch(info.q, null, info.osm) }
+      : { icon: '🏘️', text: norm(town), sub: norm(county) + '・鄉鎮市區', keepOpen: true, run: () => worldSearch(county + town, town) });
+  });
+  const foods = FOOD_PINS;
+  let nf = 0;
+  foods.forEach((fp, i) => {
+    const hit = nf < 3 && (TOWNS[fp.town].f || []).find((name) => norm(name).includes(n));
+    if (!hit) return;
+    nf++;
+    out.push({ icon: '🍜', text: hit, sub: townLabel(fp.town, ' ') + '・美食', run: () => flyThen([fp.lng, fp.lat], 11.5, () => showFood(i)) });
+  });
+  return out;
+}
+function suggest() {
+  const q = sInput.value.trim();
+  sSeq++;
+  if (!q) { closeSearch(); return; }
+  if (!allRegionsLoaded()) { const seq = sSeq; ensureAllRegions().then(() => { if (seq === sSeq) suggest(); }); }
+  sItems = localMatches(q);
+  sItems.push({ icon: '🌐', text: '搜尋全世界的地名「' + q + '」', keepOpen: true, run: () => worldSearch(q) });
+  sActive = 0;
+  renderSearch();
+}
+
+const SEARCH_LEVEL = [
+  [/^country$/, { nz: 3, label: '國家' }],
+  [/^(state|province|region)$/, { nz: 5, label: '省／州／直轄市' }],
+  [/^(county|city|state_district)$/, { nz: 8, label: '縣市' }],
+  [/^(town|suburb|city_district|municipality|district|borough|village)$/, { nz: 10, label: '鄉鎮市區' }]
+];
+const searchLevel = (type) => (SEARCH_LEVEL.find(([re]) => re.test(type)) || [null, { nz: 10, label: '地點' }])[1];
+
+/* 向 Nominatim 查地名；exactName 有給時（從本站鄉鎮清單點的），找到同名的就直接前往 */
+async function worldSearch(q, exactName, osm) {
+  const seq = ++sSeq;
+  sItems = []; sActive = -1;
+  renderSearch('搜尋中…');
+  let hits;
+  try {
+    hits = await getJSON(NOMINATIM + 'search?format=jsonv2&limit=6&polygon_threshold=0.002' + NOMI_OPTS + '&q=' + encodeURIComponent(q));
+  } catch (e) {
+    if (seq === sSeq) renderSearch('搜尋失敗，請稍後再試');
+    return;
+  }
+  if (seq !== sSeq) return;
+  const go = (d) => {
+    const place = toPlace(d);
+    ++reqSeq;   // 丟棄還在路上的點擊查詢
+    if (pinPopup) pinPopup.remove();
+    lastParentKey = null;
+    goToPlace(place, searchLevel(place.type), { lat: place.center[1], lng: place.center[0] }, '已前往「' + place.name + '」');
+  };
+  if (exactName || osm) {
+    const d = hits.find((h) => (osm ? h.osm_type + h.osm_id === osm : norm(h.name) === norm(exactName)));
+    if (d) { closeSearch(); sInput.blur(); go(d); return; }
+  }
+  if (!hits.length) { renderSearch('找不到「' + q + '」，換個寫法試試'); return; }
+  // 同一個地方常有好幾筆（點、邊界各一筆），名稱與地址相同的只留第一筆
+  const seen = new Set();
+  hits = hits.filter((d) => !seen.has(d.display_name) && seen.add(d.display_name));
+  sItems = hits.map((d) => {
+    const name = d.name || d.display_name.split(',')[0];
+    return { icon: '🌐', text: name, sub: d.display_name, run: () => go(d) };
+  });
+  sActive = 0;
+  renderSearch();
+}
+
+sInput.addEventListener('input', suggest);
+sInput.addEventListener('focus', () => { if (sInput.value.trim() && !sItems.length) suggest(); });
+sInput.addEventListener('blur', () => setTimeout(() => { if (document.activeElement !== sInput) sList.classList.remove('open'); }, 150));
+sInput.addEventListener('keydown', (ev) => {
+  if (ev.isComposing) return;   // 注音／倉頡選字中的 Enter 不算送出
+  if (ev.key === 'ArrowDown' || ev.key === 'ArrowUp') {
+    if (!sItems.length) return;
+    ev.preventDefault();
+    sActive = (sActive + (ev.key === 'ArrowDown' ? 1 : sItems.length - 1)) % sItems.length;
+    renderSearch();
+  } else if (ev.key === 'Enter') {
+    ev.preventDefault();
+    if (!sItems.length) suggest();
+    if (sItems.length) runSearchItem(Math.max(sActive, 0));
+  } else if (ev.key === 'Escape') {
+    closeSearch(); sInput.blur();
+  }
+});
+
+async function getJSON(url, opts) {
+  const r = await fetch(url, opts);
+  if (!r.ok) throw new Error(r.status + ' ' + url);
+  return r.json();
+}
+
+/* 用 OpenStreetMap Nominatim 反查地名（含邊界、Wikidata 編號） */
+const NOMINATIM = 'https://nominatim.openstreetmap.org/';
+const NOMI_OPTS = '&accept-language=zh-TW,zh-Hant,zh&addressdetails=1&extratags=1&namedetails=1&polygon_geojson=1';
+
+async function reverseGeocode(lat, lng, nz) {
+  const pt = `&lat=${lat.toFixed(5)}&lon=${lng.toFixed(5)}`;
+  const url = NOMINATIM + 'reverse?format=jsonv2' + pt + `&zoom=${nz}` + NOMI_OPTS
+    + '&polygon_threshold=' + (nz <= 3 ? 0.05 : nz <= 5 ? 0.01 : 0.002);
+  let d = await getJSON(url);
+  if (!d || d.error) return null;
+
+  // 台北市部分地區會查到「次分區」而不是行政區：改用更細一層的地址找出所屬的區，再查那個區
+  if (d.addresstype === 'subdistrict') {
+    try {
+      const fine = await getJSON(NOMINATIM + 'reverse?format=jsonv2' + pt + '&zoom=12&accept-language=zh-TW&addressdetails=1');
+      const fa = (fine && fine.address) || {};
+      const dist = fa.suburb || fa.city_district || fa.town;
+      if (dist) {
+        const hits = await getJSON(NOMINATIM + 'search?format=jsonv2&limit=3&polygon_threshold=0.002' + NOMI_OPTS
+          + '&countrycodes=' + (fa.country_code || '') + '&q=' + encodeURIComponent((fa.city || fa.county || '') + dist));
+        const hit = hits.find((h) => h.name === dist);
+        if (hit) d = hit;
+      }
+    } catch (e) { /* 查不到就沿用原本的結果 */ }
+  }
+  return toPlace(d);
+}
+
+function toPlace(d) {
+  const a = d.address || {};
+  const bb = d.boundingbox ? d.boundingbox.map(Number) : null; // [s, n, w, e]
+  const name = d.name || (d.display_name || '').split(',')[0].trim();
+  return {
+    key: (d.osm_type || '') + (d.osm_id || name),
+    type: d.addresstype || '',
+    name,
+    display: d.display_name || name,
+    address: a,
+    bbox: bb ? [bb[2], bb[0], bb[3], bb[1]] : null,
+    geojson: d.geojson || null,
+    wikidata: d.extratags && d.extratags.wikidata,
+    wikipediaTag: d.extratags && d.extratags.wikipedia,
+    center: [Number(d.lon), Number(d.lat)]
+  };
+}
+
+/* ============================================================
+ * 介紹面板
+ * ============================================================ */
+function el(tag, cls, text) {
+  const n = document.createElement(tag);
+  if (cls) n.className = cls;
+  if (text != null) n.textContent = text;
+  return n;
+}
+function section(title, tagText, tagCls) {
+  const s = el('div', 'sec');
+  const h = el('h3', null, title);
+  if (tagText) h.appendChild(el('span', 'tag ' + (tagCls || ''), tagText));
+  s.appendChild(h);
+  return s;
+}
+function loading() { const p = el('p', 'muted'); p.appendChild(el('span', 'spinner')); p.append(' 載入中…'); return p; }
+
+/* 比對地名用：把「台」與常見的日文漢字換成繁體字，讓 台東区／臺東區、広島県／廣島縣 視為相同 */
+const KANJI = { '台': '臺', '区': '區', '県': '縣', '広': '廣', '浜': '濱', '戸': '戶', '沢': '澤', '児': '兒', '縄': '繩', '徳': '德',
+  '軽': '輕', '会': '會', '郷': '鄉', '覇': '霸', '姫': '姬', '豊': '豐', '渋': '澀', '竜': '龍', '関': '關', '国': '國', '条': '條',
+  '塩': '鹽', '鉄': '鐵', '彦': '彥', '万': '萬', '内': '內', '栃': '櫪', '静': '靜', '横': '橫', '冨': '富', 'ノ': '之', '鎌': '鐮',
+  '気': '氣', '満': '滿', '斉': '齊', '桜': '櫻', '宮': '宮', '滝': '瀧', '恵': '惠', '険': '險', '蔵': '藏', '歳': '歲', '釧': '釧' };
+const norm = (s) => (s || '').replace(/[\u3000-\u9fff]/g, (ch) => KANJI[ch] || ch);
+/* 回傳精選資料的 key（不是資料本身：那一國可能還沒載入） */
+function findCuratedKey(place) {
+  if (TOWN_BY_OSM[place.key]) return TOWN_BY_OSM[place.key];   // 點到的正是資料裡的那個城市
+  const vals = Object.values(place.address).map(norm);
+  const disp = norm(place.display) + ' ' + vals.join(' ');
+  let inside = null;
+  for (const key of TOWN_KEYS) {
+    const [county, town] = norm(key).split('/');
+    if (!disp.includes(county)) continue;
+    if (norm(place.name) === town) return key;
+    // 日本的政令指定都市：點到底下的區（例如京都市中京区）時，顯示所屬城市的資料
+    if (TOWNS[key].c === 'jp' && vals.includes(town)) inside = key;
+  }
+  if (inside) return inside;
+  // 點到城市底下的區（例如巴黎第七區、首爾鐘路區）：中心點落在哪個城市的範圍內，就顯示那個城市的資料；
+  // 重疊時取範圍最小的，而且點到的地方不能比城市本身還大
+  const [lng, lat] = place.center;
+  const size = (bb) => (bb[1] - bb[0]) * (bb[3] - bb[2]);
+  const mine = place.bbox ? (place.bbox[3] - place.bbox[1]) * (place.bbox[2] - place.bbox[0]) : 0;
+  let best = null;
+  for (const [key, t] of Object.entries(TOWN_INFO)) {
+    const bb = t.bb;   // [南, 北, 西, 東]
+    if (lat < bb[0] || lat > bb[1] || lng < bb[2] || lng > bb[3] || mine > size(bb)) continue;
+    if (!best || size(bb) < size(TOWN_INFO[best].bb)) best = key;
+  }
+  return best;
+}
+
+async function showPlace(place, lv, pt, seq) {
+  detailPin = null;
+  clearMarkers();
+  $('level').textContent = lv.label;
+  $('placeName').textContent = place.name;
+  const a = place.address;
+  const crumbs = [a.country, a.state || a.province, a.county || a.city, a.town || a.suburb || a.city_district || a.village]
+    .filter((x, i, arr) => x && x !== place.name && arr.indexOf(x) === i && !/次分區$/.test(x));
+  $('crumb').textContent = crumbs.join(' › ');
+  const body = $('panelBody');
+  body.textContent = '';
+  $('panel').classList.add('open');
+
+  const secIntro = section('📖 簡介');
+  const secSee = section('🏛️ 特色景點');
+  const secEat = section('🍜 特色美食');
+  [secIntro, secSee, secEat].forEach((s) => { s.appendChild(loading()); body.appendChild(s); });
+
+  // 1) 找出對應的維基百科／維基導遊條目
+  let titles = {};
+  try { titles = await resolveTitles(place); } catch (e) { /* 查不到就走備援 */ }
+  if (seq !== showSeq) return;
+
+  // 2) 簡介
+  loadIntro(place, titles, seq).then((node) => { if (seq === showSeq) replaceBody(secIntro, node); });
+
+  // 3) 景點與美食
+  await ensureRegionsAt(place.center[0], place.center[1]);   // 要先有這一帶的城市清單才比對得到
+  if (seq !== showSeq) return;
+  const curKey = findCuratedKey(place);
+  if (curKey) {
+    try { await ensureTown(curKey); } catch (e) { /* 載不到就當作沒有精選資料 */ }
+    if (seq !== showSeq) return;
+  }
+  const curated = curKey ? CURATED[curKey] || null : null;
+  const voyage = loadVoyage(titles);
+  const nearby = lv.nz >= 8 ? loadNearby(pt, place.name).catch(() => []) : Promise.resolve([]);
+
+  Promise.all([voyage, nearby]).then(([v, pois]) => {
+    if (seq !== showSeq) return;
+    // --- 景點 ---
+    const see = document.createDocumentFragment();
+    if (curated && curated.spots.length) see.appendChild(curatedBlock(curated.spots));
+    if (v.see.lines.length) see.appendChild(voyageBlock(v.see.lines, v.see.url, v.see));
+    if (pois.length) see.appendChild(poiBlock(pois));
+    if (!see.childNodes.length) see.appendChild(emptyBlock(place.name, '景點'));
+    replaceBody(secSee, see);
+    // --- 美食 ---
+    const eat = document.createDocumentFragment();
+    if (curated && curated.foods.length) eat.appendChild(curatedBlock(curated.foods));
+    if (v.eat.lines.length) eat.appendChild(voyageBlock(v.eat.lines, v.eat.url, v.eat));
+    if (!eat.childNodes.length) eat.appendChild(emptyBlock(place.name, '美食'));
+    replaceBody(secEat, eat);
+  });
+}
+
+function replaceBody(sec, node) {
+  while (sec.childNodes.length > 1) sec.removeChild(sec.lastChild);
+  sec.appendChild(node);
+}
+
+function curatedBlock(items) {
+  const f = document.createDocumentFragment();
+  const tag = el('p'); tag.appendChild(el('span', 'tag pick', '本站精選')); f.appendChild(tag);
+  for (const [name, desc] of items) {
+    const c = el('div', 'card');
+    c.appendChild(el('b', null, name));
+    c.appendChild(el('span', null, desc));
+    f.appendChild(c);
+  }
+  return f;
+}
+function voyageBlock(lines, url, v) {
+  const f = document.createDocumentFragment();
+  const tag = el('p'); tag.appendChild(el('span', 'tag', '維基導遊'));
+  if (v && v.translated) { tag.append(' '); tag.appendChild(el('span', 'tag', '機器翻譯自英文版')); }
+  if (v && v.english) { tag.append(' '); tag.appendChild(el('span', 'tag', '翻譯服務暫時無法使用，顯示英文原文')); }
+  f.appendChild(tag);
+  const ul = el('ul');
+  lines.forEach((t) => ul.appendChild(el('li', null, t)));
+  f.appendChild(ul);
+  if (url) { const l = el('div', 'links'); l.appendChild(link(v && (v.translated || v.english) ? '在維基導遊看英文原文 ↗' : '在維基導遊看完整內容', url)); f.appendChild(l); }
+  return f;
+}
+function poiBlock(pois) {
+  const f = document.createDocumentFragment();
+  const tag = el('p'); tag.appendChild(el('span', 'tag', '附近的維基百科條目')); f.appendChild(tag);
+  pois.forEach((p) => {
+    const row = el('div', 'poi');
+    if (p.thumb) { const im = el('img'); im.src = p.thumb; im.alt = ''; im.loading = 'lazy'; row.appendChild(im); }
+    else row.appendChild(el('div', 'noimg'));
+    const tx = el('div');
+    tx.appendChild(el('div', 't', p.title));
+    if (p.desc) tx.appendChild(el('div', 'd', p.desc));
+    row.appendChild(tx);
+    row.addEventListener('click', () => {
+      map.flyTo({ center: [p.lon, p.lat], zoom: Math.max(map.getZoom(), 14), duration: 1200 });
+      p.marker.togglePopup();
+    });
+    f.appendChild(row);
+
+    const dot = el('div', 'poiMarker');
+    dot.addEventListener('click', (ev) => ev.stopPropagation());
+    const pop = new maplibregl.Popup({ offset: 12, closeButton: false }).setDOMContent(popupNode(p));
+    p.marker = new maplibregl.Marker({ element: dot }).setLngLat([p.lon, p.lat]).setPopup(pop).addTo(map);
+    markers.push(p.marker);
+  });
+  return f;
+}
+function popupNode(p) {
+  const d = el('div');
+  d.appendChild(el('b', null, p.title));
+  d.appendChild(el('br'));
+  d.appendChild(link('維基百科 ↗', 'https://zh.wikipedia.org/wiki/' + encodeURIComponent(p.title.replace(/ /g, '_'))));
+  d.lastChild.style.color = '#5ec8ff';
+  return d;
+}
+function emptyBlock(name, kind) {
+  const f = document.createDocumentFragment();
+  f.appendChild(el('p', 'muted', `目前的公開資料來源沒有「${name}」的${kind}介紹。`));
+  const l = el('div', 'links');
+  l.appendChild(link(`搜尋「${name} ${kind}」`, 'https://www.google.com/search?q=' + encodeURIComponent(name + ' ' + kind)));
+  f.appendChild(l);
+  return f;
+}
+function link(text, href) {
+  const a = el('a', null, text);
+  a.href = href; a.target = '_blank'; a.rel = 'noopener';
+  return a;
+}
+
+/* ---- 由 Wikidata 找各維基站台的條目名稱 ---- */
+async function resolveTitles(place) {
+  const out = {};
+  if (place.wikidata) {
+    const d = await getJSON('https://www.wikidata.org/w/api.php?action=wbgetentities&format=json&origin=*'
+      + '&props=sitelinks&sitefilter=zhwiki|enwiki|zhwikivoyage|enwikivoyage&ids=' + encodeURIComponent(place.wikidata));
+    const sl = (d.entities && d.entities[place.wikidata] && d.entities[place.wikidata].sitelinks) || {};
+    for (const k of Object.keys(sl)) out[k] = sl[k].title;
+  }
+  if (!out.zhwiki && !out.enwiki && place.wikipediaTag) {
+    const m = place.wikipediaTag.match(/^(\w+):(.+)$/);
+    if (m && (m[1] === 'zh' || m[1] === 'en')) out[m[1] + 'wiki'] = m[2];
+  }
+  return out;
+}
+
+async function loadIntro(place, titles, seq) {
+  const f = document.createDocumentFragment();
+  const tries = [];
+  if (titles.zhwiki) tries.push(['zh', titles.zhwiki]);
+  else tries.push(['zh', place.name]);
+  if (titles.enwiki) tries.push(['en', titles.enwiki]);
+  for (const [lang, title] of tries) {
+    try {
+      const s = await getJSON(`https://${lang}.wikipedia.org/api/rest_v1/page/summary/` + encodeURIComponent(title.replace(/ /g, '_')),
+        { headers: { 'Accept-Language': lang === 'zh' ? 'zh-TW' : 'en' } });
+      if (!s.extract || s.type === 'disambiguation') continue;
+      if (s.thumbnail && s.thumbnail.source) {
+        const im = el('img', 'hero'); im.src = s.thumbnail.source; im.alt = s.title; f.appendChild(im);
+      }
+      let desc = s.description, text = s.extract, note = null;
+      if (lang === 'en') {
+        // 摘要依句子切開再翻，太長的句子翻譯品質較差
+        const sentences = text.split(/(?<=[.!?])\s+(?=[A-Z])/);
+        const tr = await toZhLines([desc || ''].concat(sentences.map((x) => x.trim())));
+        if (tr.done) { desc = tr.lines[0]; text = tr.lines.slice(1).join(''); note = '（此地點沒有中文維基條目，以上為英文版的機器翻譯）'; }
+        else note = '（此地點沒有中文維基條目，翻譯服務暫時無法使用，顯示英文版）';
+      }
+      if (desc) f.appendChild(el('p', 'muted', desc));
+      f.appendChild(el('p', null, text));
+      if (note) f.appendChild(el('p', 'muted', note));
+      const l = el('div', 'links');
+      l.appendChild(link('維基百科全文 ↗', s.content_urls.desktop.page));
+      f.appendChild(l);
+      return f;
+    } catch (e) { /* 換下一個來源 */ }
+  }
+  f.appendChild(el('p', 'muted', '維基百科沒有這個地點的介紹。'));
+  f.appendChild(el('p', 'muted', place.display));
+  return f;
+}
+
+/* ---- 英文內容翻成繁體中文 ----
+ * 純靜態網頁沒有自己的翻譯服務，依序試三種來源，都失敗就顯示英文原文：
+ *   1. 瀏覽器內建翻譯（Chrome／Edge 新版的 Translator API，在本機翻譯、不需連線）
+ *   2. Google 翻譯的公開端點（非正式 API，可能改版或限流）
+ *   3. MyMemory（正式的免費 API，但每天額度有限）
+ * 翻過的句子會記在 localStorage，同一段不會重翻。 */
+const needsZh = (t) => (t.match(/[A-Za-z]/g) || []).length > (t.match(/[\u3400-\u9fff]/g) || []).length * 2 + 8;
+const trKey = (t) => 'tr1:' + t;
+function trGet(t) { try { return localStorage.getItem(trKey(t)); } catch (e) { return null; } }
+function trPut(t, v) { try { localStorage.setItem(trKey(t), v); } catch (e) { /* 存滿了就不記 */ } }
+const within = (p, ms) => Promise.race([p, new Promise((_, rej) => setTimeout(() => rej(new Error('timeout')), ms))]);
+
+let builtinTr;   // Promise<翻譯器 | null>，整個頁面只建立一次
+function getBuiltinTr() {
+  if (builtinTr === undefined) {
+    builtinTr = (async () => {
+      if (!('Translator' in self)) return null;
+      const opt = { sourceLanguage: 'en', targetLanguage: 'zh-Hant' };
+      const av = await within(Translator.availability(opt), 1500);
+      if (av !== 'available' && av !== 'downloadable') return null;
+      return await within(Translator.create(opt), 4000);   // 語言包還沒下載好就先用線上來源
+    })().catch(() => null);
+  }
+  return builtinTr;
+}
+async function builtinBatch(texts) {
+  const tr = await getBuiltinTr();
+  if (!tr) throw new Error('no builtin translator');
+  const out = [];
+  for (const t of texts) out.push(await within(tr.translate(t), 8000));
+  return out;
+}
+async function googleBatch(texts) {
+  const d = await getJSON('https://clients5.google.com/translate_a/t?client=dict-chrome-ex&sl=en&tl=zh-TW'
+    + texts.map((t) => '&q=' + encodeURIComponent(t)).join(''));
+  const out = d.map((x) => (Array.isArray(x) ? x[0] : x));
+  if (out.length !== texts.length) throw new Error('unexpected reply');
+  return out;
+}
+async function myMemoryBatch(texts) {
+  const out = [];
+  for (const t of texts) {
+    const d = await getJSON('https://api.mymemory.translated.net/get?langpair=en|zh-TW&q=' + encodeURIComponent(t.slice(0, 450)));
+    if (d.responseStatus !== 200 || !d.responseData.translatedText) throw new Error('MyMemory ' + d.responseStatus);
+    out.push(d.responseData.translatedText);
+  }
+  return out;
+}
+
+/* 回傳 { lines, done }：done 表示需要翻的句子都已是中文 */
+async function toZhLines(lines) {
+  const out = lines.slice();
+  const todo = [];
+  lines.forEach((t, i) => {
+    if (!needsZh(t)) return;
+    const hit = trGet(t);
+    if (hit) out[i] = hit; else todo.push(i);
+  });
+  if (!todo.length) return { lines: out, done: true };
+  // 每次請求約 1500 字以內
+  const groups = [];
+  let cur = [], len = 0;
+  for (const i of todo) {
+    if (cur.length && len + lines[i].length > 1500) { groups.push(cur); cur = []; len = 0; }
+    cur.push(i); len += lines[i].length;
+  }
+  groups.push(cur);
+  let ok = true;
+  for (const g of groups) {
+    const texts = g.map((i) => lines[i]);
+    let parts = null;
+    for (const source of [builtinBatch, googleBatch, myMemoryBatch]) {
+      try { parts = await source(texts); break; } catch (e) { /* 換下一個來源 */ }
+    }
+    if (!parts) { ok = false; continue; }
+    g.forEach((i, k) => { if (parts[k]) { out[i] = parts[k]; trPut(lines[i], parts[k]); } });
+  }
+  return { lines: out, done: ok };
+}
+
+/* ---- 維基導遊：抓「景點」與「飲食」段落 ----
+ * 景點、飲食各自處理：中文版有內容就用中文版，沒有才拿英文版來翻譯 */
+async function loadVoyage(titles) {
+  const grabAll = async (lang, title) => {
+    const none = { see: [], eat: [] };
+    if (!title) return none;
+    try {
+      const base = `https://${lang}.wikivoyage.org/w/api.php?format=json&origin=*&action=parse&redirects=1&page=` + encodeURIComponent(title);
+      const d = await getJSON(base + '&prop=sections');
+      const secs = (d.parse && d.parse.sections) || [];
+      const pick = (re) => secs.find((s) => s.toclevel === 1 && re.test(s.line));
+      const grab = async (sec) => {
+        if (!sec) return [];
+        const t = await getJSON(base + '&prop=text&section=' + sec.index + (lang === 'zh' ? '&variant=zh-tw' : ''));
+        return extractLines(t.parse.text['*'], lang === 'en' ? 300 : 170);
+      };
+      const [see, eat] = await Promise.all([
+        grab(pick(/觀光|景點|遊覽|旅遊景點|看|^See$/i)), grab(pick(/飲食|美食|餐飲|用餐|食|^Eat$/i))]);
+      return { see, eat };
+    } catch (e) { return none; }
+  };
+  const pageUrl = (lang, title) => `https://${lang}.wikivoyage.org/wiki/` + encodeURIComponent(title.replace(/ /g, '_'));
+  const zh = await grabAll('zh', titles.zhwikivoyage);
+  const needEn = titles.enwikivoyage && (!zh.see.length || !zh.eat.length);
+  const en = needEn ? await grabAll('en', titles.enwikivoyage) : { see: [], eat: [] };
+  const part = async (kind) => {
+    if (zh[kind].length) return { lines: zh[kind], url: pageUrl('zh', titles.zhwikivoyage) };
+    if (!en[kind].length) return { lines: [], url: null };
+    const tr = await toZhLines(en[kind]);
+    return { lines: tr.lines, url: pageUrl('en', titles.enwikivoyage), translated: tr.done, english: !tr.done };
+  };
+  const [see, eat] = await Promise.all([part('see'), part('eat')]);
+  return { see, eat };
+}
+
+/* 把維基導遊的 HTML 轉成純文字重點（不直接插入遠端 HTML） */
+function extractLines(html, max = 170) {
+  const doc = new DOMParser().parseFromString(html, 'text/html');
+  doc.querySelectorAll('.mw-editsection, style, script, sup, table, .thumb, figure, .noprint, .mw-heading, h2, h3, h4').forEach((n) => n.remove());
+  const out = [];
+  doc.querySelectorAll('p, li').forEach((n) => {
+    if (n.tagName === 'LI' && n.querySelector('li')) return; // 巢狀清單只取葉節點
+    let t = n.textContent.replace(/\s+/g, ' ').trim();
+    if (/^\d+(\.\d+)+\s/.test(t)) return;            // 小節目錄列
+    t = t.replace(/^\d+\s+/, '').replace(/\s*電話號碼格式無效/g, '');
+    if (t.length < 6) return;
+    if (t.length > max) t = t.slice(0, max - 2).replace(/\s+\S*$/, '') + '…';
+    out.push(t);
+  });
+  return out.slice(0, 8);
+}
+
+/* ---- 附近有座標的維基百科條目 ---- */
+async function loadNearby(pt, selfName) {
+  const d = await getJSON('https://zh.wikipedia.org/w/api.php?action=query&format=json&origin=*&variant=zh-tw'
+    + '&generator=geosearch&ggsradius=10000&ggslimit=40&ggscoord=' + pt.lat.toFixed(5) + '%7C' + pt.lng.toFixed(5)
+    + '&prop=coordinates%7Cpageimages%7Cdescription%7Cinfo&inprop=varianttitles&colimit=40&piprop=thumbnail&pithumbsize=120&pilimit=40');
+  const pages = Object.values((d.query && d.query.pages) || {});
+  const skip = /國民小學|國小|國民中學|國中|高級中學|高中|大學|學校|車站|站$|公路|道路|線$|里$|村$|選舉|公司/;
+  const tw = (p) => (p.varianttitles && p.varianttitles['zh-tw']) || p.title;
+  const list = pages
+    .filter((p) => p.coordinates && p.coordinates[0] && tw(p) !== selfName && !skip.test(tw(p)))
+    .sort((x, y) => x.index - y.index)
+    .slice(0, 12)
+    .map((p) => ({
+      title: tw(p),
+      desc: p.description || '',
+      thumb: p.thumbnail && p.thumbnail.source,
+      lat: p.coordinates[0].lat,
+      lon: p.coordinates[0].lon
+    }));
+  // 條目的一句話說明有些是簡體：整批交給維基百科的繁簡轉換，失敗就照原樣顯示
+  const withDesc = list.filter((p) => p.desc);
+  if (withDesc.length) {
+    try {
+      const r = await getJSON('https://zh.wikipedia.org/w/api.php?action=parse&format=json&origin=*&contentmodel=wikitext&prop=text'
+        + '&disablelimitreport=1&variant=zh-tw&text=' + encodeURIComponent(withDesc.map((p) => '* ' + p.desc.replace(/[\[\]{}<>|'=*#\n]/g, ' ')).join('\n')));
+      const items = new DOMParser().parseFromString(r.parse.text['*'], 'text/html').querySelectorAll('li');
+      if (items.length === withDesc.length) withDesc.forEach((p, i) => { p.desc = items[i].textContent.trim() || p.desc; });
+    } catch (e) { /* 保留原文 */ }
+  }
+  return list;
+}
+</script>
+</body>
+</html>
