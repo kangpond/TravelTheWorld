@@ -382,6 +382,17 @@
    "x": "采琪蓮霍夫宮（德語：Schloss Cecilienhof）是位於德國與柏林相鄰，哈弗爾河邊布蘭登堡州波茨坦新花園公園（Neuer Garten）區的北端，東北面濱臨著永芬湖，由普魯士德皇威廉二世為承襲皇位的大兒子弗里德里希·威廉和兒媳塞西莉所建造的。"
   },
   {
+   "n": "格利尼克橋",
+   "d": "冷戰時期美蘇交換間諜的橋。",
+   "town": "德國/波茨坦",
+   "rank": 3,
+   "lng": 13.0901,
+   "lat": 52.4134,
+   "wiki": "格利尼克桥",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Glienicke_Bridge_%282018%29.jpg/500px-Glienicke_Bridge_%282018%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "格利尼克橋（德語：Glienicker Brücke）是位於德國哈非爾河上的一座連接柏林和布蘭登堡邦首府波茲坦的橋梁。橋的名稱來自於附近的格利尼克宮。現在的橋梁建成於1907年，已經是第四代橋梁（包括二戰後重建）。"
+  },
+  {
    "n": "瑪利亞廣場",
    "d": "新市政廳的機械鐘。",
    "town": "德國/慕尼黑",
@@ -525,6 +536,37 @@
    "x": "達浩集中營（德語：Konzentrationslager (KZ) Dachau），是納粹德國所建立的第一個集中營，位於德國南部巴伐利亞邦達浩鎮附近的一個廢棄兵工廠，距離慕尼黑16公里。1933年3月22日達浩集中營建成啟用。1945年4月29日美軍解放達浩集中營，同時發生達浩大屠殺。"
   },
   {
+   "n": "阿薩姆教堂",
+   "d": "小而極盡華麗的晚期巴洛克教堂。",
+   "town": "德國/慕尼黑",
+   "rank": 13,
+   "lng": 11.5694,
+   "lat": 48.135,
+   "wiki": "阿萨姆教堂",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Asamhaus_und_Asamkirche_in_M%C3%BCnchen_KSG_6428_Panorama.jpg/500px-Asamhaus_und_Asamkirche_in_M%C3%BCnchen_KSG_6428_Panorama.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "阿薩姆教堂（Asamkirche）的正式名稱是內波穆克聖若翰教堂，是德國慕尼黑的一座教堂，建於1733年到1746年，由阿薩姆兄弟（Egid Quirin Asam和Cosmas Damian Asam）建造，作為私人教堂使用。由於市民的反對，兄弟被迫將教堂向公眾開放，雖然他們繼續承擔建築的所有費用。"
+  },
+  {
+   "n": "冰溪衝浪",
+   "d": "市中心河道上全年有人衝浪。",
+   "town": "德國/慕尼黑",
+   "rank": 14,
+   "lng": 11.5908,
+   "lat": 48.1467,
+   "wiki": "艾斯巴赫河 (伊薩爾河支流)",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Munich-eisbach.jpg/500px-Munich-eisbach.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "艾斯巴赫河（德語：Eisbach）是德國的河流，位於該國東南部，由巴伐利亞負責管轄，屬於伊薩爾河的左支流，該河流處於慕尼黑，河道全長2.8公里。"
+  },
+  {
+   "n": "安德克斯修道院",
+   "d": "聖山上的修道院與自釀啤酒。",
+   "town": "德國/慕尼黑",
+   "rank": 15,
+   "lng": 11.1825,
+   "lat": 47.9747,
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Andechs%2C_Kloster_Andechs-HB-04.jpg/500px-Andechs%2C_Kloster_Andechs-HB-04.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
    "n": "新天鵝堡",
    "d": "童話城堡的原型。",
    "town": "德國/富森",
@@ -545,6 +587,17 @@
    "wiki": "霍恩施旺高城堡",
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/DE_Bavaria_Hohenschwangau_castle_Nov.jpg/500px-DE_Bavaria_Hohenschwangau_castle_Nov.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "x": "霍恩施旺高城堡（德語：Schloss Hohenschwangau，發音：[ˈʃlɔs ˈhoːənʃvaːnɡaʊ]），也稱舊天鵝堡、高天鵝堡、上施旺高城堡，是位於德國巴伐利亞邦施旺高鎮轄下的霍恩施旺高村的一座城堡，與新天鵝城堡隔山相望，毗鄰菲森市。"
+  },
+  {
+   "n": "維斯朝聖教堂",
+   "d": "草原中的洛可可傑作，世界遺產。",
+   "town": "德國/富森",
+   "rank": 2,
+   "lng": 10.9,
+   "lat": 47.6811,
+   "wiki": "維斯朝聖教堂",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Wieskirche_Luftaufnahme_%282020%29.jpg/500px-Wieskirche_Luftaufnahme_%282020%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "維斯教堂（Wieskirche，全稱：Wallfahrtskirche zum Gegeißelten Heiland auf der Wies，意為「維斯受鞭打的救世主朝聖教堂」）位於德國巴伐利亞邦史坦加登（Steingaden）鎮的維斯區。"
   },
   {
    "n": "楚格峰",
@@ -569,6 +622,50 @@
    "x": "林德霍夫宮（德語：Schloss Linderhof）是位於德國巴伐利亞西南部、距離埃塔爾村以西約10公里的一座宮殿。此宮殿由巴伐利亞國王路德維希二世興建，為其三座主要宮殿中規模最小者，也是唯一真正完工並長期作為居所使用的宮殿。 路德維希二世自1876年起大多居住於此。"
   },
   {
+   "n": "帕特納赫峽谷",
+   "d": "沿著岩壁步道走進的深谷。",
+   "town": "德國/加米施",
+   "rank": 2,
+   "lng": 11.1186,
+   "lat": 47.4692,
+   "wiki": "帕特纳赫峡谷",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Partnachklamm.jpg/500px-Partnachklamm.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "帕特納赫峽谷（德語：Partnachklamm）是一座長702米，深80米的峽谷，位於德國巴伐利亞州加爾米施-帕滕基興附近。它是由帕特納赫河在岩石中刻劃出來的。1912年它被設立為天然紀念物。"
+  },
+  {
+   "n": "艾布湖",
+   "d": "楚格峰腳下的翡翠色湖泊。",
+   "town": "德國/加米施",
+   "rank": 3,
+   "lng": 10.9731,
+   "lat": 47.4578,
+   "wiki": "艾布湖",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Eibseeblick2.jpg/500px-Eibseeblick2.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "艾布湖是德國的湖泊，由巴伐利亞負責管轄，長3.15公里、寬0.56公里，面積0.17平方公里，集水區面積13.39平方公里，海拔高度973米，平均水深12.2米，最大水深35.4米，湖岸線長度8.06公里，蓄水量2,161萬立方米。"
+  },
+  {
+   "n": "埃塔爾修道院",
+   "d": "圓頂壁畫宏偉的本篤會修道院。",
+   "town": "德國/加米施",
+   "rank": 4,
+   "lng": 11.095,
+   "lat": 47.5717,
+   "wiki": "埃塔尔修道院",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Abbazia_di_Ettal_-_Baviera.jpg/500px-Abbazia_di_Ettal_-_Baviera.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "埃塔爾修道院（德語：Kloster Ettal ) 是一座本篤會修道院，位於德國巴伐利亞州加米施-帕滕基興縣，上阿默高和加米施-帕滕基興 附近的埃塔爾村。截至 2005 年，修道院裡約有50 多名修士，另有 5 名修士在韋希塞爾堡，是最大的本篤會修道院之一，也是吸引遊客的著名景點。修道院曾在1803年關閉，1900年重建。"
+  },
+  {
+   "n": "上阿默高",
+   "d": "外牆彩繪與十年一度的耶穌受難劇。",
+   "town": "德國/加米施",
+   "rank": 5,
+   "lng": 11.0644,
+   "lat": 47.5967,
+   "wiki": "上阿默高",
+   "x": "上阿默高（德語：Oberammergau）是德國巴伐利亞州的一個市鎮，傍依安珀河（Amper）流經的谷地。小鎮以每隔十年演出大型耶穌受難劇（Passion Play）而聞名。當地民居建築的外墻彩色裝飾壁畫，亦為著名的景觀。",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/DEU_Oberammergau_COA.svg/500px-DEU_Oberammergau_COA.svg.png?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
    "n": "國王湖",
    "d": "翡翠綠的高山湖。",
    "town": "德國/貝希特斯加登",
@@ -589,6 +686,26 @@
    "wiki": "鹰巢",
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/4_Kehlsteinhaus_Orl%C3%AD_hn%C3%ADzdo_2026.jpg/500px-4_Kehlsteinhaus_Orl%C3%AD_hn%C3%ADzdo_2026.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "x": "鷹巢（德語：Kehlsteinhaus）位於德國南部巴伐利亞州的貝希特斯加登附近，坐落於阿爾卑斯山脈，海拔約1,834公尺。該建築於1937年由馬丁·鮑曼下令興建，並於1938年完工，原為贈予阿道夫·希特勒50歲生日的禮物，主要用於接待重要賓客。然而，希特勒實際造訪鷹巢的次數不多，據稱不到十次，且每次停留通常不超過30分鐘。"
+  },
+  {
+   "n": "貝希特斯加登鹽礦",
+   "d": "穿礦工服搭小火車與滑梯。",
+   "town": "德國/貝希特斯加登",
+   "rank": 2,
+   "lng": 13.0177,
+   "lat": 47.6377,
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Salzbergwerk-Berchtesgaden.jpg/500px-Salzbergwerk-Berchtesgaden.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+   "n": "拉姆紹",
+   "d": "溪邊小教堂與雪山的經典畫面。",
+   "town": "德國/貝希特斯加登",
+   "rank": 3,
+   "lng": 12.895,
+   "lat": 47.6072,
+   "wiki": "贝希特斯加登附近拉姆绍",
+   "x": "貝希特斯加登附近拉姆紹（德語：Ramsau bei Berchtesgaden）是德國巴伐利亞州的一個市鎮。總面積129.17平方公里，總人口1816人，其中男性902人，女性914人（2011年12月31日），人口密度14人/平方公里。",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Pfarrkirche_St._Sebastian_%28Ramsau%29.jpg/500px-Pfarrkirche_St._Sebastian_%28Ramsau%29.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
    "n": "羅馬廣場",
@@ -732,6 +849,17 @@
    "wiki": "大聖瑪爾定教堂",
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Koeln_gross_st_martin.jpg/500px-Koeln_gross_st_martin.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "x": "大聖瑪爾定教堂（德語：losterkirche Groß Sankt Martin），是位於德國科隆的天主教教堂，是科隆的十二座羅曼式教堂之一，為萊茵河重要的地景之一，從紀錄推測為西元一世紀，總主教Bruno起建教堂，其中經歷改建，至十五世紀中葉方有今日所見之雛形。"
+  },
+  {
+   "n": "奧古斯都堡",
+   "d": "布呂爾的洛可可宮殿，世界遺產。",
+   "town": "德國/科隆",
+   "rank": 6,
+   "lng": 6.9081,
+   "lat": 50.8275,
+   "wiki": "奧古斯都堡與獵趣園",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Schloss_Augustusburg_in_Br%C3%BChl_4.jpg/500px-Schloss_Augustusburg_in_Br%C3%BChl_4.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "奧古斯都堡與獵趣園（德語：Schlösser Augustusburg und Falkenlust）位於德國萊茵蘭地區的布呂爾東郊，包括了奧古斯都堡（德語：Augustusburg）、法爾肯拉斯特狩獵小屋（德語：Jagdschloss Falkenlust）、以及其間的鄉間小路與園林，是德國18世紀最重要的巴洛克和洛可可式建築之一，於1…"
   },
   {
    "n": "易北愛樂廳",
@@ -906,6 +1034,39 @@
    "x": "巴斯泰（德語：Bastei）是位於德國易北河砂岩山脈中一處引人注目的岩石群，它巍然聳立於易北河之上194米。這組鋸齒狀的岩石海拔高度達305米，由水蝕作用歷經一百多萬年雕琢而成。巴斯泰坐落於拉滕鎮附近，毗鄰皮爾納，位於德勒斯登市的東南方，是薩克森小瑞士國家公園的標誌性地標。"
   },
   {
+   "n": "國王岩要塞",
+   "d": "易北河砂岩山頂的巨大要塞。",
+   "town": "德國/德勒斯登",
+   "rank": 7,
+   "lng": 14.0567,
+   "lat": 50.9189,
+   "wiki": "國王岩堡壘",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Aerial_photo_of_Festung_K%C3%B6nigstein%2C_October_2008.jpg/500px-Aerial_photo_of_Festung_K%C3%B6nigstein%2C_October_2008.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "國王岩堡壘（德語：Festung Königstein，或譯國王石堡壘）俗稱「薩克森的巴士底監獄」，是一座位在德國薩克森小瑞士山區、易北河左岸，近德勒斯登的山頂堡壘，俯瞰著國王岩鎮。它是歐洲規模最大的山頂要塞之一。 國王岩堡壘高踞於9.5公頃的岩石高原（即同名的國王岩）上，距易北河高240公尺。"
+  },
+  {
+   "n": "莫里茨堡",
+   "d": "湖中央的狩獵宮殿。",
+   "town": "德國/德勒斯登",
+   "rank": 8,
+   "lng": 13.6796,
+   "lat": 51.1676,
+   "wiki": "莫里茨城堡",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Schloss_Moritzburg_in_der_Abenddammerung.JPG/500px-Schloss_Moritzburg_in_der_Abenddammerung.JPG?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "莫里茨城堡（德語：Schloss Moritzburg）是位於德國薩克森州城市莫里茨堡的一座城堡，為巴洛克式建築。莫里茨堡修建於1542年至1546年期間。"
+  },
+  {
+   "n": "皮爾尼茨宮",
+   "d": "易北河畔的中國風夏宮。",
+   "town": "德國/德勒斯登",
+   "rank": 9,
+   "lng": 13.8702,
+   "lat": 51.0089,
+   "wiki": "皮爾尼茨宮",
+   "x": "皮爾尼茨宮（德語：Schloss Pillnitz）是一座經過修復的巴洛克式宮殿建築，位於德國薩克森州城市德勒斯登東端，歷史上曾是許多薩克森國王的夏宮。皮爾尼茨宮位於易北河畔，可分為三大主體建築。現在宮殿建築被作為博物館使用。",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Aerial_image_of_Schlosspark_Pillnitz_%28view_from_the_south%29.jpg/500px-Aerial_image_of_Schlosspark_Pillnitz_%28view_from_the_south%29.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
    "n": "聖多馬教堂",
    "d": "巴哈長眠的教堂。",
    "town": "德國/萊比錫",
@@ -982,6 +1143,17 @@
    "x": "海德堡大學，全名魯普雷希特-卡爾斯-海德堡大學（德語：Ruprecht-Karls-Universität Heidelberg），位於德國巴登-符登堡州的海德堡市。"
   },
   {
+   "n": "施韋青根宮",
+   "d": "有清真寺造景的巴洛克庭園。",
+   "town": "德國/海德堡",
+   "rank": 4,
+   "lng": 8.5706,
+   "lat": 49.3842,
+   "wiki": "施韦青根宫",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Schwetzingen-Schloss-202-2009-gje.jpg/500px-Schwetzingen-Schloss-202-2009-gje.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "施韋青根宮（德語：Schloss Schwetzingen）是一座位於德國巴登-符騰堡的宮殿建築。這裡曾是卡爾·菲利普三世和卡爾·泰奧多爾的夏宮。宮殿以其寬敞而華麗的花園而著稱，並且保存狀態良好。宮殿主要修建於17世紀，內部還有一個劇場。施韋青根宮是施韋青根節的主辦會場。"
+  },
+  {
    "n": "梅賽德斯-賓士博物館",
    "d": "雙螺旋動線的汽車博物館。",
    "town": "德國/斯圖加特",
@@ -1024,6 +1196,17 @@
    "wiki": "王宫广场 (斯图加特)",
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/StuttgartSchlossPlatz.JPG/500px-StuttgartSchlossPlatz.JPG?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "x": "王宮廣場(Schlossplatz)是斯圖加特市中心最大的廣場，東南側為建於1746年至1807年的新王宮，西北側為古典主義風格的國王大廈。 王宮廣場毗鄰該市另外兩個受歡迎的廣場：南面的卡爾廣場和西南面的席勒廣場。王宮廣場每年舉行大型戶外活動，如露天音樂會，兒童交易會和聖誕市場，室外冰場。 在1977年整個廣場為國家園林展進行了全面翻修。"
+  },
+  {
+   "n": "路德維希堡宮",
+   "d": "德國最大的巴洛克宮殿之一。",
+   "town": "德國/斯圖加特",
+   "rank": 4,
+   "lng": 9.1958,
+   "lat": 48.9,
+   "wiki": "路德维希堡宫",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Ludwigsburg_Palace_December_2018_IMG_0846.jpg/500px-Ludwigsburg_Palace_December_2018_IMG_0846.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "路德維希堡宮（德語：Residenzschloss Ludwigsburg）是一座歷史建築位於德國司徒加特市中心以北12公里的路德維希堡。它是德國最大的巴洛克宮殿之一。"
   },
   {
    "n": "紐倫堡城堡",
@@ -1266,6 +1449,17 @@
    "x": "貝多芬之家（德語：Beethoven-Haus）是位於德國波恩的一處紀念館、博物館和文化機構。成立於1889年，建築本身曾是貝多芬生活和工作過的地方。貝多芬之家由貝多芬之家協會和公共資金運營。"
   },
   {
+   "n": "龍堡",
+   "d": "七峰山上的新哥德式城堡。",
+   "town": "德國/波昂",
+   "rank": 1,
+   "lng": 7.2063,
+   "lat": 50.6687,
+   "wiki": "龍堡",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Aerial_image_of_Schloss_Drachenburg_%28view_from_the_northeast%29.jpg/500px-Aerial_image_of_Schloss_Drachenburg_%28view_from_the_northeast%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "龍堡（德語：Schloss Drachenburg）是一座位於德國北萊茵-威斯伐倫州波恩近郊處，萊茵河旁的柯尼希斯溫特鎮龍岩山上的一座私人別墅式城堡。龍堡建造於19世紀末期，於1882至1884年間前後共花兩年完成。 龍堡別墅現在由北萊茵-威斯伐倫州基金會擁有及管理，並為龍岩山齒軌鐵路的其中一個中轉站。"
+  },
+  {
    "n": "亞琛主教座堂",
    "d": "查理曼大帝的宮廷教堂，世界遺產。",
    "town": "德國/亞琛",
@@ -1318,6 +1512,50 @@
    "lat": 50.1543
   },
   {
+   "n": "馬克斯堡",
+   "d": "中萊茵唯一未被毀壞的山頂城堡。",
+   "town": "德國/萊茵河谷",
+   "rank": 2,
+   "lng": 7.6492,
+   "lat": 50.2718,
+   "wiki": "馬克斯堡",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Marksburg-Braubach.jpg/500px-Marksburg-Braubach.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "馬克斯堡（德語：Marksburg，發音：[ˈmaʁksbʊʁk]）是位於德國城市布勞巴赫附近的一座城堡，是世界文化遺產萊茵峽谷的組成部分之一。馬克斯堡是萊茵河沿岸唯一一座未被戰火破壞的城堡。"
+  },
+  {
+   "n": "巴哈拉赫",
+   "d": "木筋屋與葡萄園的河畔小鎮。",
+   "town": "德國/萊茵河谷",
+   "rank": 3,
+   "lng": 7.7667,
+   "lat": 50.0667,
+   "wiki": "巴哈拉赫",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Bacharach1.jpg/500px-Bacharach1.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "巴哈拉赫（德語：Bacharach，發音：[ˈbaxaʁax] ）是德國萊因蘭-法爾茲州美茵茲-賓根郡的城市，面積23.35平方公里，2025年12月31日人口為1,525人。"
+  },
+  {
+   "n": "德意志之角",
+   "d": "萊茵河與摩澤爾河交會處。",
+   "town": "德國/萊茵河谷",
+   "rank": 4,
+   "lng": 7.606,
+   "lat": 50.3645,
+   "wiki": "德意志之角",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Koblenz_im_Buga-Jahr_2011_-_Deutsches_Eck_01.jpg/500px-Koblenz_im_Buga-Jahr_2011_-_Deutsches_Eck_01.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "德意志之角（德語：Deutsches Eck，發音：[ˈdɔʏtʃəs ˈʔɛk] ），又稱德意志角或德國之角，是位於德國科布倫茲市莫瑟爾河和萊因河交匯處的一塊陸地，建有一座宏偉的德意志帝國首任皇帝威廉一世銅製騎馬雕塑。"
+  },
+  {
+   "n": "下森林紀念碑",
+   "d": "搭纜車俯瞰呂德斯海姆葡萄園。",
+   "town": "德國/萊茵河谷",
+   "rank": 5,
+   "lng": 7.8997,
+   "lat": 49.9808,
+   "wiki": "尼德瓦爾德紀念碑",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Niederwalddenkmal_ohne_Personen.jpg/500px-Niederwalddenkmal_ohne_Personen.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "尼德瓦爾德紀念碑（德語：Niederwalddenkmal）是位於德國黑森萊因河畔綠德斯翰附近的尼德瓦爾德的一座紀念碑，它在1871年至1883年間建造，為了紀念德意志民族的統一。該紀念碑同時位於世界文化遺產——德國葡萄酒產區萊因峽谷之中。"
+  },
+  {
    "n": "科赫姆城堡",
    "d": "摩澤爾河畔山丘上的城堡。",
    "town": "德國/科赫姆",
@@ -1362,6 +1600,24 @@
    "x": "蒂蒂湖（Titisee）是德國西南部巴登-符滕堡邦黑森林南部的一個湖泊，據說得名於羅馬皇帝提圖斯。它的面積為1.3 km²，平均深度為20 米。蒂蒂湖由 Feldberg 冰川形成，在更新世，冰磧物挖掘形成了今天的湖岸。這個湖泊的出口，海拔840 米，是Gutach河（下游稱為 Wutach河）。"
   },
   {
+   "n": "歐洲主題公園",
+   "d": "德國最大的主題樂園。",
+   "town": "德國/弗萊堡",
+   "rank": 2,
+   "lng": 7.7208,
+   "lat": 48.2683,
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Haupteingang_Europa-Park_Rust.jpg/500px-Haupteingang_Europa-Park_Rust.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+   "n": "特里貝格瀑布",
+   "d": "黑森林裡的階梯瀑布。",
+   "town": "德國/弗萊堡",
+   "rank": 3,
+   "lng": 8.2275,
+   "lat": 48.1261,
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Triberg_waterfall.jpg/500px-Triberg_waterfall.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
    "n": "卡拉卡拉浴場",
    "d": "現代化的溫泉浴場。",
    "town": "德國/巴登巴登",
@@ -1389,6 +1645,28 @@
    "x": "邁瑙島（德語：Mainau，發音：[ˈmaɪnaʊ] ），暱稱「花島」（Blumeninsel），是在德國巴登-符騰堡邦波登湖中的一個島 （位於湖北部南岸康士坦茲附近）。它是一座花園島嶼，也是環保實踐的典範。在行政上，邁瑙島自1971年12月1日成為康士坦茲的一部分。"
   },
   {
+   "n": "賴歇瑙島",
+   "d": "中世紀修道院島，世界遺產。",
+   "town": "德國/康斯坦茨",
+   "rank": 1,
+   "lng": 9.0625,
+   "lat": 47.6944,
+   "wiki": "赖谢瑙岛",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Oberzell.jpg/500px-Oberzell.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "賴謝瑙島（德語：Reichenau，發音：[ˈʁaɪçənaʊ] ）位於波登湖上的德國巴登-符騰堡邦境內，以島上的多座修道院建築而聞名，被譽為「修道院之島」，2000年入選世界文化遺產。"
+  },
+  {
+   "n": "梅爾斯堡",
+   "d": "博登湖畔有古堡的山坡小鎮。",
+   "town": "德國/康斯坦茨",
+   "rank": 2,
+   "lng": 9.2667,
+   "lat": 47.7,
+   "wiki": "梅尔斯堡",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Meersburg_in_FN.svg/500px-Meersburg_in_FN.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "梅爾斯堡（德語：Meersburg，發音：[ˈmeːɐ̯sbʊʁk] ）是德國巴登-符騰堡邦圖賓根行政區波登湖郡的城市，面積12.07平方公里，2025年12月31日人口為6,019人。"
+  },
+  {
    "n": "烏爾姆主教座堂",
    "d": "世界最高的教堂尖塔。",
    "town": "德國/烏爾姆",
@@ -1398,6 +1676,17 @@
    "wiki": "乌尔姆大教堂",
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Landappbw_526530_1820_Ulmer_M%C3%BCnster_Luftaufnahme_Ulmer_M%C3%BCnster_%28cropped%29.jpg/500px-Landappbw_526530_1820_Ulmer_M%C3%BCnster_Luftaufnahme_Ulmer_M%C3%BCnster_%28cropped%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "x": "烏姆大教堂（德語：Ulmer Münster）是坐落在德國烏姆的一座哥德式教堂，屬基督新教路德宗。烏姆大教堂的塔頂高161.53米，共有768級台階，是2025年11月前世界上最高的教堂。儘管該教堂在歷史上從未成為主教座堂，但因其宏偉的哥德式教堂建築結構而聞名於世。烏姆大教堂最多可以容納3萬人，是僅次於科隆主教座堂的德國第二大哥德式教堂。"
+  },
+  {
+   "n": "藍泉",
+   "d": "布勞博伊倫的深藍色湧泉。",
+   "town": "德國/烏爾姆",
+   "rank": 1,
+   "lng": 9.7839,
+   "lat": 48.4158,
+   "wiki": "布劳托普夫泉",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Blautopf_Quelle.jpg/500px-Blautopf_Quelle.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "布勞托普夫泉（德語：Blautopf，發音：[ˈblaʊˌtɔpf]，意為「藍鍋」）是德國巴登-符騰堡邦布勞博伊倫的一個泉，位於士瓦本侏羅山南緣，是多瑙河支流布勞河發源地。"
   },
   {
    "n": "海恩豪森王宮花園",
@@ -1431,6 +1720,17 @@
    "wiki": "關稅同盟煤礦工業建築群",
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Aerial_image_of_shaft_12_of_the_Zollverein_Coal_Mine_Industrial_Complex_in_Essen_%28view_from_the_east%29.jpg/500px-Aerial_image_of_shaft_12_of_the_Zollverein_Coal_Mine_Industrial_Complex_in_Essen_%28view_from_the_east%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "x": "關稅同盟煤礦工業建築群位於德國埃森西部，為歷史性工業紀念物，並在2001年為聯合國教科文組織指定世界遺產，同年成立關稅同盟發展責任有限公司，如關稅同盟基金會與工業紀念物歷史文化保存基金會等，為這個已不再運作的工業建築群作保存與再利用。 礦業關稅同盟成就了建築與技術的專業結合，對於當時以實質機能為主的工業建築來說，有著指標性的意義。"
+  },
+  {
+   "n": "北杜伊斯堡景觀公園",
+   "d": "煉鐵廠改造的公園，夜間點燈。",
+   "town": "德國/埃森",
+   "rank": 1,
+   "lng": 6.78,
+   "lat": 51.4803,
+   "wiki": "北杜伊斯堡景观公园",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/LaPaDu_Panorama_2010-10-03.jpg/500px-LaPaDu_Panorama_2010-10-03.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "北杜伊斯堡景觀公園（Landschaftspark Duisburg-Nord）是德國杜伊斯堡的一個後工業景觀公園，由德國景觀設計師彼得·拉茲與合伙人於1991年建立，目的是為了讓人們理解過去的工業。"
   },
   {
    "n": "歌德故居",
@@ -1491,6 +1791,513 @@
    "wiki": "亞斯蒙德國家公園",
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Nationalpark_Jasmund_001.jpg/500px-Nationalpark_Jasmund_001.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "x": "亞斯蒙德國家公園（德語：Nationalpark Jasmund）是德國的國家公園，由梅克倫堡-前波莫瑞負責管轄，始建於1990年9月12日，面積30平方公里，該國家公園在2011年6月25日被聯合國教科文組織列為世界遺產。"
+  },
+  {
+   "n": "施特拉爾松德",
+   "d": "紅磚哥德式的漢薩老城。",
+   "town": "德國/呂根島",
+   "rank": 1,
+   "lng": 13.0819,
+   "lat": 54.3092,
+   "wiki": "施特拉尔松德",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/20-07-06-Stralsund-Innenstadt-RalfR-100-0613.jpg/500px-20-07-06-Stralsund-Innenstadt-RalfR-100-0613.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "史特拉頌（德語：Stralsund，發音：[ˈʃtʁaːlzʊnt] ），官方名稱漢薩城史特拉頌（Hansestadt Stralsund），是德國麥克倫堡-佛波門邦佛波門-綠根郡的城市，也是佛波門-綠根郡的郡治，面積54.14平方公里，2025年12月31日人口為55,481人，是該邦第五大城市，僅次於羅斯托克、施威林、新布蘭登堡和格來…"
+  },
+  {
+   "n": "塞林棧橋",
+   "d": "海上的白色棧橋建築。",
+   "town": "德國/呂根島",
+   "rank": 2,
+   "lng": 13.6992,
+   "lat": 54.3837,
+   "wiki": "塞林码头",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Seebr%C3%BCcke_Sellin_in_der_blauen_Stunde.jpg/500px-Seebr%C3%BCcke_Sellin_in_der_blauen_Stunde.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "塞林碼頭（德語：Seebrücke Sellin）是德國呂根島波羅的海海濱度假勝地塞林的一個碼頭。碼頭海灘附近有一家餐廳，並且還有一個潛水纜車（Tauchgondel）。"
+  },
+  {
+   "n": "林道",
+   "d": "以獅子與燈塔守門的博登湖島城。",
+   "town": "德國/林道",
+   "rank": 0,
+   "lng": 9.6833,
+   "lat": 47.5458,
+   "wiki": "博登湖畔林道",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Lindau_Insel_Luftbild3.jpg/500px-Lindau_Insel_Luftbild3.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "波登湖畔林道（德語：Lindau (Bodensee)），通稱林道（德語：Lindau，發音：[ˈlɪndaʊ] ；阿勒曼尼語：Lindau、Lindou、Linda、Linde；又譯林島），是德國巴伐利亞邦士瓦本行政區波登湖畔林道郡的城市，也是波登湖畔林道郡的郡治，面積33.06平方公里，2025年12月31日人口為25,702人。"
+  },
+  {
+   "n": "霍亨索倫城堡",
+   "d": "立在孤山頂、常浮於雲海的城堡。",
+   "town": "德國/黑欣根",
+   "rank": 0,
+   "lng": 8.9677,
+   "lat": 48.3232,
+   "wiki": "霍亨索伦城堡",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Burg_Hohenzollern_ak.jpg/500px-Burg_Hohenzollern_ak.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "霍亨索倫城堡（德語：Burg Hohenzollern）是德國南部最著名的兩大城堡之一，與巴伐利亞邦的新天鵝堡齊名。 山上的第一座城堡建於11世紀初。 多年來，霍亨索倫家族多次分裂，但城堡仍屬於斯瓦比亞分支，即法蘭克-布蘭登堡軍校分支的王朝前輩，後來獲得了自己的皇位。 這座城堡在 1423 年被士瓦本自由帝國圍困了十個月後被徹底摧毀。"
+  },
+  {
+   "n": "圖賓根",
+   "d": "內卡河畔的大學城，可搭平底船。",
+   "town": "德國/圖賓根",
+   "rank": 0,
+   "lng": 9.0556,
+   "lat": 48.52,
+   "wiki": "蒂宾根",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/T%C3%BCbingen_Neckarfront_BW_2015-04-27_15-31-07.jpg/500px-T%C3%BCbingen_Neckarfront_BW_2015-04-27_15-31-07.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "圖賓根（德語：Tübingen），本地發音：[ˈtyːbɪŋən] ，又譯蒂賓根、杜賓根，是德國巴登-符騰堡邦的城市，圖賓根行政區和圖賓根縣的首府，同時也是一座大學城，全市9萬多名市民當中，有28700名大學生（2022/2023年冬季學期）。"
+  },
+  {
+   "n": "毛爾布龍修道院",
+   "d": "阿爾卑斯以北保存最完整的中世紀修道院。",
+   "town": "德國/毛爾布龍",
+   "rank": 0,
+   "lng": 8.8128,
+   "lat": 49.0011,
+   "wiki": "毛尔布龙修道院",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Courtyard_facade_-_Maulbronn_Monastery.jpg/500px-Courtyard_facade_-_Maulbronn_Monastery.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "毛布朗修道院（德語：Kloster Maulbronn）原為熙篤會修道院，位於德國巴登-符騰堡邦毛布朗，靠近佛茨海姆。毛布朗的外圍，雷山西北方，為黑森林與歐登森林的交界處。修道院是阿爾卑斯山北面所存留保存最好的中世紀修道院群，皆是從羅馬式到後歌德式建築的形式潮流與發展過程代表。"
+  },
+  {
+   "n": "席爾塔赫",
+   "d": "黑森林最美的木筋屋小鎮之一。",
+   "town": "德國/席爾塔赫",
+   "rank": 0,
+   "lng": 8.3447,
+   "lat": 48.2906,
+   "wiki": "希尔塔赫",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/BadenWurttemberg_Schiltach1_tango7174.jpg/500px-BadenWurttemberg_Schiltach1_tango7174.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "希爾塔赫（德語：Schiltach，發音：[ˈʃɪltax] ）是德國巴登-符騰堡邦弗萊堡行政區羅特韋爾郡的城市，面積34.21平方公里，2025年12月31日人口為3,495人。"
+  },
+  {
+   "n": "丁克爾斯比爾",
+   "d": "比羅滕堡清靜的完整城牆小鎮。",
+   "town": "德國/丁克爾斯比爾",
+   "rank": 0,
+   "lng": 10.3194,
+   "lat": 49.0708,
+   "wiki": "丁克尔斯比尔",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Dinkelsbuehl_Kirchturm_West.jpg/500px-Dinkelsbuehl_Kirchturm_West.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "丁克爾斯比爾（德語：Dinkelsbühl，發音：[ˈdɪŋkl̩sˌbyːl] ）是德國巴伐利亞邦中法蘭克尼亞行政區安斯巴赫郡的城市，面積75.16平方公里，2025年12月31日人口為12,398人。"
+  },
+  {
+   "n": "諾德林根",
+   "d": "建在隕石坑裡的圓形古城。",
+   "town": "德國/諾德林根",
+   "rank": 0,
+   "lng": 10.4883,
+   "lat": 48.8511,
+   "wiki": "讷德林根",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/N%C3%B6rdlingenRathausGasthausSonne.jpg/500px-N%C3%B6rdlingenRathausGasthausSonne.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "諾德林根（德語：Nördlingen，發音：[ˈnœʁtlɪŋən] ；阿勒曼尼語：Nearle、Nerle）是德國巴伐利亞邦士瓦本行政區多瑙-里斯郡的城市，面積68.09平方公里，2025年12月31日人口為20,442人。 這個小鎮特別之處是建立在一個1500萬年前直徑1.5公里的隕石坑中，是個獨一無二的隕石坑古鎮。"
+  },
+  {
+   "n": "富格社區",
+   "d": "世界最古老的社會住宅，至今有人居住。",
+   "town": "德國/奧格斯堡",
+   "rank": 0,
+   "lng": 10.9042,
+   "lat": 48.3689,
+   "wiki": "福格社區",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/GER_Augsburg%2C_Fuggerei_0028.jpg/500px-GER_Augsburg%2C_Fuggerei_0028.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "福格社區（德語：Fuggerei）是德國巴伐利亞州奧古斯堡的一個社區，為現存最古老的社會住宅區之一。 該排屋定居點是由雅各布·富格爾（Jakob Fugger \"der Reiche\"）在 1521 年捐贈的。今天，奧格斯堡 150 名貧困的天主教徒公民住在 67 棟房屋的 140 套公寓中，年租金為約 0.88 歐元。"
+  },
+  {
+   "n": "帕紹聖史蒂芬主教座堂",
+   "d": "三河之城，擁有世界級大管風琴。",
+   "town": "德國/帕紹",
+   "rank": 0,
+   "lng": 13.4653,
+   "lat": 48.5742,
+   "wiki": "圣斯德望主教座堂 (帕绍)",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Passauer_Dom.jpg/500px-Passauer_Dom.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "聖斯德望主教座堂 (德語：Dom St. Stephan) 是天主教帕紹教區的主教座堂，巴洛克風格，建於1688年，位於德國帕紹，敬禮聖斯德望。該堂長達100米，擁有世界最大的風琴。"
+  },
+  {
+   "n": "侯爵歌劇院",
+   "d": "保存完整的巴洛克木造劇院，世界遺產。",
+   "town": "德國/拜羅伊特",
+   "rank": 0,
+   "lng": 11.5786,
+   "lat": 49.9444,
+   "wiki": "侯爵歌剧院",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Bayreuth_Markgr%C3%A4fliches_Opernhaus_2019-07-20.jpg/500px-Bayreuth_Markgr%C3%A4fliches_Opernhaus_2019-07-20.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "侯爵歌劇院（德語：Markgräfliches Opernhaus）是一座巴洛克歌劇院，位於德國巴伐利亞邦城市拜魯特。它是歐洲這一時期少數倖存劇院之一，已被廣泛地修復。它興建於1744年到1748年，建築師為約瑟夫·聖皮埃爾；室內設計師為來自義大利博洛尼亞的Giuseppe Galli Bibiena和他的兒子卡羅，風格為晚期巴洛克。"
+  },
+  {
+   "n": "拜羅伊特節日劇院",
+   "d": "華格納音樂節的殿堂。",
+   "town": "德國/拜羅伊特",
+   "rank": 1,
+   "lng": 11.5797,
+   "lat": 49.96,
+   "wiki": "拜罗伊特节日剧院",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Bayr_Festspielhaus_1995_Frontansicht.jpg/500px-Bayr_Festspielhaus_1995_Frontansicht.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "拜魯特節日劇院（德語：Bayreuth Festspielhaus）為1871年理察·瓦格納為了上演其作品《尼伯龍根的指環》全劇，開始在德國南部小城拜魯特籌建專為該劇設計的歌劇院。在其保護人巴伐利亞國王路德維希二世的資助下，劇院於1876年建成。"
+  },
+  {
+   "n": "海倫基姆湖宮",
+   "d": "路德維希二世仿凡爾賽的湖島宮殿。",
+   "town": "德國/基姆湖",
+   "rank": 0,
+   "lng": 12.3981,
+   "lat": 47.8606,
+   "wiki": "海伦基姆湖宫",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Schloss_Herrenchiemsee.jpg/500px-Schloss_Herrenchiemsee.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "海倫基姆湖宮（德語：Schloss Herrenchiemsee）位於德國巴伐利亞州基姆湖（Chiemsee）最大的島嶼——男人島（Herreninsel）上，因島上曾有「男人修道院」而得名。基姆湖中共有三座主要島嶼：男人島、女人島以及至今無人居住的香草島（Krautinsel）。"
+  },
+  {
+   "n": "施派爾主教座堂",
+   "d": "現存最大的羅馬式教堂。",
+   "town": "德國/施派爾",
+   "rank": 0,
+   "lng": 8.4424,
+   "lat": 49.3172,
+   "wiki": "施派尔主教座堂",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Speyer---Cathedral---South-View---%28Gentry%29.jpg/500px-Speyer---Cathedral---South-View---%28Gentry%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "斯派爾主教座堂（德語：Speyerer Dom），正式名稱為聖母升天聖史蒂芬聖殿皇帝主教座堂（拉丁文：Domus sanctae Mariae Spirae；德文：Dom zu Unserer lieben Frau in Speyer；英語：Imperial Cathedral Basilica of the Assumption an…"
+  },
+  {
+   "n": "古騰堡博物館",
+   "d": "收藏最早的活字印刷聖經。",
+   "town": "德國/美因茲",
+   "rank": 0,
+   "lng": 8.2753,
+   "lat": 49.9997,
+   "wiki": "古腾堡博物馆",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Gutenberg-Museum_Mainz_585-vh.jpg/500px-Gutenberg-Museum_Mainz_585-vh.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "古騰堡博物館(英文：Gutenberg Museum）是世界上最古老的印刷博物館之一，位於德國美因茨舊城區的大教堂對面。它以西歐金屬活字印刷術的發明者約翰內斯·古騰堡命名。館藏包括印刷設備和來自多種文化的印刷材料實例。"
+  },
+  {
+   "n": "美因茲主教座堂",
+   "d": "紅砂岩的千年教堂。",
+   "town": "德國/美因茲",
+   "rank": 1,
+   "lng": 8.2739,
+   "lat": 49.9989,
+   "wiki": "美茵茨主教座堂",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Mainzer_Dom_nw.jpg/500px-Mainzer_Dom_nw.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "美因茲主教座堂（德語：Mainzer Dom），全名美茵茲聖瑪爾定主教座堂（Hohe Dom St. Martin zu Mainz），是天主教美因茲教區的主教座堂，位於德國美因茲舊城中心的集市廣場附近，已有千年歷史。美因茲是政教古都，在神聖羅馬帝國時代，美因茲大主教身兼帝國七大選帝侯之一、並駐蹕在此，政治與宗教勢力權傾一時。"
+  },
+  {
+   "n": "貝恩卡斯特爾-庫斯",
+   "d": "摩澤爾河畔最迷人的酒鎮。",
+   "town": "德國/貝恩卡斯特爾",
+   "rank": 0,
+   "lng": 7.0694,
+   "lat": 49.9161,
+   "wiki": "贝恩卡斯特尔-库斯",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Aerial_image_of_the_Moselle_in_Bernkastel-Kues_%28view_from_the_southeast%29.jpg/500px-Aerial_image_of_the_Moselle_in_Bernkastel-Kues_%28view_from_the_southeast%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "貝恩卡斯特爾-庫斯（德語：Bernkastel-Kues，發音：[ˌbɛʁnkastl̩ˈkuːs] ）是德國萊因蘭-法爾茲州貝恩卡斯特爾-維特利希郡的城市，面積23.71平方公里，2025年12月31日人口為6,682人。"
+  },
+  {
+   "n": "蒙紹",
+   "d": "溪谷中的木筋屋小鎮。",
+   "town": "德國/蒙紹",
+   "rank": 0,
+   "lng": 6.2564,
+   "lat": 50.56,
+   "wiki": "蒙绍",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Burg_Monschau_2.jpg/500px-Burg_Monschau_2.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "蒙紹（德語：Monschau，發音：[ˈmɔnʃaʊ] ；法語：Montjoie，發音：[mɔ̃ʒwa]）是德國北萊因-威斯特法連邦科隆行政區亞琛城市區的城市，面積94.6平方公里，2025年12月31日人口為12,303人。"
+  },
+  {
+   "n": "弗爾克林根鋼鐵廠",
+   "d": "可走進高爐的工業世界遺產。",
+   "town": "德國/弗爾克林根",
+   "rank": 0,
+   "lng": 6.85,
+   "lat": 49.2444,
+   "wiki": "弗爾克林根鋼鐵廠",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/VH_pano5_1.jpg/500px-VH_pano5_1.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "弗爾克林根鋼鐵廠（德語：Völklinger Hütte）是一座位於德國薩爾蘭邦弗爾克林根、擁有超過百年歷史的煉鋼廠。1873年由Julius Buch計劃興建，但未能完工，1881年卡爾·勒希林（Carl Röchling）繼續建設，1986年停產。"
+  },
+  {
+   "n": "薩爾河曲",
+   "d": "樹頂步道俯瞰的馬蹄形河灣。",
+   "town": "德國/梅特拉赫",
+   "rank": 0,
+   "lng": 6.5494,
+   "lat": 49.5011,
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Saarschleife_vomTurm_Baumwipfelpfad.jpg/500px-Saarschleife_vomTurm_Baumwipfelpfad.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+   "n": "烏帕塔懸吊電車",
+   "d": "百年歷史的倒掛式電車。",
+   "town": "德國/烏帕塔",
+   "rank": 0,
+   "lng": 7.1814,
+   "lat": 51.2671,
+   "wiki": "烏帕塔爾懸空纜車",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Schwebebahn_G15.jpg/500px-Schwebebahn_G15.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "烏帕塔單軌電車（德語：Die Wuppertaler Schwebebahn），是一條位於德國烏帕塔的懸吊式單軌鐵路，簡稱「Schwebebahn」，是一個德語複合名詞。"
+  },
+  {
+   "n": "普林西帕爾市場",
+   "d": "山牆拱廊的老街。",
+   "town": "德國/明斯特",
+   "rank": 0,
+   "lng": 7.6281,
+   "lat": 51.9622,
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/MuensterPrinzipalmarkt09.JPG/500px-MuensterPrinzipalmarkt09.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+   "n": "威廉高地公園",
+   "d": "海克力士像與階梯水景，世界遺產。",
+   "town": "德國/卡塞爾",
+   "rank": 0,
+   "lng": 9.3931,
+   "lat": 51.3158,
+   "wiki": "威廉丘山地公园",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Kaskaden1.JPG/500px-Kaskaden1.JPG?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "威廉高丘公園（德語：Bergpark Wilhelmshöhe），是德國的一處獨特的景觀公園，位於黑森邦的卡瑟爾市。公園的面積為2.4平方公里，是歐洲最大的依山而建的公園，並且是世界第二大的建在山坡上的公園。威廉高丘公園開始建設於1696年，並且花了大約150年才完成。2013年，威廉高丘公園被列入世界文化遺產名單。"
+  },
+  {
+   "n": "馬爾堡城堡",
+   "d": "格林兄弟求學的山城。",
+   "town": "德國/馬爾堡",
+   "rank": 0,
+   "lng": 8.767,
+   "lat": 50.8102,
+   "wiki": "馬伯格城堡",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Marburg_asv2022-02_img18_Castle.jpg/500px-Marburg_asv2022-02_img18_Castle.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "馬伯格城堡（德語：Marburger Schloss），或稱領地城堡（Landgrafenschloss），是位於德國城市馬爾堡的一座城堡。馬伯格城堡修建於11世紀，現在是一座博物館。"
+  },
+  {
+   "n": "戈斯拉爾皇宮",
+   "d": "薩利安王朝的皇帝行宮。",
+   "town": "德國/戈斯拉爾",
+   "rank": 0,
+   "lng": 10.4258,
+   "lat": 51.9028,
+   "wiki": "戈斯拉爾皇宮",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Goslar_kaiserpfalz.jpg/500px-Goslar_kaiserpfalz.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "戈斯拉爾皇宮（德語：Kaiserpfalz Goslar）是位於德國城市戈斯拉爾的一座歷史建築。戈斯拉爾皇宮是德國保存狀態最完好的11世紀建築。自1992年以來，戈斯拉爾皇宮被列入世界文化遺產。"
+  },
+  {
+   "n": "拉默爾斯貝格礦山",
+   "d": "開採千年的世界遺產礦山。",
+   "town": "德國/戈斯拉爾",
+   "rank": 1,
+   "lng": 10.4189,
+   "lat": 51.8903,
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Rammelsberg_Bergwerksanlagen.jpg/500px-Rammelsberg_Bergwerksanlagen.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+   "n": "奎德林堡",
+   "d": "上千棟木筋屋的世界遺產古城。",
+   "town": "德國/奎德林堡",
+   "rank": 0,
+   "lng": 11.1472,
+   "lat": 51.7917,
+   "wiki": "奎德林堡",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Quedlinburg_asv2018-10_img06_Lange_Gasse_from_Schlossberg.jpg/500px-Quedlinburg_asv2018-10_img06_Lange_Gasse_from_Schlossberg.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "奎德林堡（德語：Quedlinburg，發音：[ˈkveːtlɪnbʊʁk] ）是德國薩克森-安哈特邦哈茨郡的城市，面積164.68平方公里，2025年12月31日人口為23,069人。"
+  },
+  {
+   "n": "韋尼格羅德城堡",
+   "d": "俯瞰彩色老城的城堡。",
+   "town": "德國/韋尼格羅德",
+   "rank": 0,
+   "lng": 10.795,
+   "lat": 51.8303,
+   "wiki": "韋尼格羅德城堡",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/WernigerodeCastleWinter.jpg/500px-WernigerodeCastleWinter.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "韋尼格羅德城堡（德語：Schloss Wernigerode）是位於德國城市韋尼格羅德附近的一座城堡。現在的韋尼格羅德城堡竣工於15世紀後期，風格類似新天鵝堡。韋尼格羅德城堡是薩克森-安哈特州遊客最多的景點之一。"
+  },
+  {
+   "n": "布羅肯山",
+   "d": "搭蒸汽火車登上的女巫之山。",
+   "town": "德國/韋尼格羅德",
+   "rank": 1,
+   "lng": 10.6172,
+   "lat": 51.8006,
+   "wiki": "布罗肯峰",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Brocken_vom_Torfhaus.jpg/500px-Brocken_vom_Torfhaus.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "布羅肯峰（Brocken，發音：[ˈbʁɔkn̩] ）是德國哈茲山最高峰，也是德國北部最高峰。它坐落在薩克森-安哈特邦內威悉河和易北河之間。其海拔為1,141公尺，低於阿爾卑斯山脈，但是它的微氣象類似於海拔2000公尺的山脈。峰頂從每年9月到次年5月覆蓋著白雪，並且一年中有300天霧氣環繞。年平均溫度僅2.9°C。"
+  },
+  {
+   "n": "希爾德斯海姆主教座堂",
+   "d": "千年青銅門與千年玫瑰。",
+   "town": "德國/希爾德斯海姆",
+   "rank": 0,
+   "lng": 9.9472,
+   "lat": 52.1489,
+   "wiki": "希爾德斯海姆主教座堂",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Hildesheimer_Dom_2015.JPG/500px-Hildesheimer_Dom_2015.JPG?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "希爾德斯海姆主教座堂（德語：Hildesheimer Dom）是位於德國城市希爾德斯海姆的一座天主教教堂。"
+  },
+  {
+   "n": "汽車城",
+   "d": "福斯汽車的主題園區與玻璃車塔。",
+   "town": "德國/沃爾夫斯堡",
+   "rank": 0,
+   "lng": 10.8,
+   "lat": 52.4333,
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Autostadt_Hauptgebaeude_April_2015.JPG/500px-Autostadt_Hauptgebaeude_April_2015.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+   "n": "策勒城堡",
+   "d": "四百多棟木筋屋環繞的公爵城堡。",
+   "town": "德國/策勒",
+   "rank": 0,
+   "lng": 10.0775,
+   "lat": 52.6239,
+   "wiki": "策勒城堡",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Das_Schloss_in_Celle.jpg/500px-Das_Schloss_in_Celle.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "策勒城堡（德語：Schloss Celle）是位於德國下薩克森州城市策勒的一座城堡。策勒城堡是呂訥堡石楠草原南部地區規模最大的城堡。"
+  },
+  {
+   "n": "呂訥堡",
+   "d": "因鹽致富的紅磚漢薩城。",
+   "town": "德國/呂訥堡",
+   "rank": 0,
+   "lng": 10.4144,
+   "lat": 53.2525,
+   "wiki": "吕讷堡",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Kirche_St_Johannis_Lueneburg.jpg/500px-Kirche_St_Johannis_Lueneburg.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "呂內堡（德語：Lüneburg；低地德語：Lümborg；波拉布語：Glain），官方稱呼為漢薩城呂內堡（Hansestadt Lüneburg，發音：[ˈhanzəʃtat ˈlyːnəbʊɐ̯k]），是位於德國下薩克森邦北部的一座漢薩同盟城市，距離最近的另一最漢薩同盟城市為西北方45公里（28英里）處的漢堡，它實際也是漢堡大都會區的一…"
+  },
+  {
+   "n": "呂訥堡石楠草原",
+   "d": "八、九月染成紫色。",
+   "town": "德國/呂訥堡",
+   "rank": 1,
+   "lng": 9.9397,
+   "lat": 53.1686,
+   "wiki": "呂訥堡石楠草原",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/L%C3%BCneburger_Heide_-_038.jpg/500px-L%C3%BCneburger_Heide_-_038.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "呂內堡石楠草原（德語：Lüneburger Heide，發音：[ˈlyːnəbʊʁɡɐ ˈhaɪdə] ），是德國下薩克森的一個地域。該草原地帶覆蓋了漢堡、漢諾威和不來梅等幾個德國主要城市，現在下薩克森的北部地區都普遍被視為是「呂內堡石楠草原」的主要地域。"
+  },
+  {
+   "n": "德紹包浩斯校舍",
+   "d": "葛羅培斯設計的現代主義聖地。",
+   "town": "德國/德紹",
+   "rank": 0,
+   "lng": 12.2251,
+   "lat": 51.8395,
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Bauhaus.JPG/500px-Bauhaus.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+   "n": "沃利茨園林",
+   "d": "歐陸最早的英式風景園。",
+   "town": "德國/德紹",
+   "rank": 1,
+   "lng": 12.4167,
+   "lat": 51.85,
+   "wiki": "沃利茨",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/W%C3%B6rlitzer_See_mit_St._Petri.jpg/500px-W%C3%B6rlitzer_See_mit_St._Petri.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "沃利茨（德語：Wörlitz，發音：[ˈvœʁlɪts] ）是德國薩克森-安哈特邦威登堡郡曾經的一個市鎮，面積28.05平方公里，2014年12月31日人口為1,430人。2011年1月1日，沃利茨與奧拉寧鮑姆及另外8個市鎮合併為新市鎮奧拉寧鮑姆-沃利茨。"
+  },
+  {
+   "n": "維滕貝格諸聖堂",
+   "d": "馬丁·路德張貼九十五條論綱之地。",
+   "town": "德國/維滕貝格",
+   "rank": 0,
+   "lng": 12.6378,
+   "lat": 51.8664,
+   "wiki": "诸圣堂 (维滕贝格)",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Wittenberg_Schlosskirche.JPG/500px-Wittenberg_Schlosskirche.JPG?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "諸聖堂，俗稱城堡教堂（Schlosskirche），與「城市教堂」（Stadtkirche）即聖瑪利亞教堂相區別，有時稱為宗教改革紀念教堂或維登堡教堂，是德國維滕貝格的一座路德宗教堂。它被稱為「維滕貝格最著名的建築」。1517年10月31日，馬丁·路德在此教堂門前張貼《九十五條論綱》，被視為宗教改革的開始。"
+  },
+  {
+   "n": "瑙姆堡主教座堂",
+   "d": "烏塔雕像所在的世界遺產。",
+   "town": "德國/瑙姆堡",
+   "rank": 0,
+   "lng": 11.8039,
+   "lat": 51.1547,
+   "wiki": "瑙姆堡大教堂",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Naumburger_Dom_Ostseite.jpg/500px-Naumburger_Dom_Ostseite.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "瑙姆堡大教堂（德語：Naumburger Dom）是德國的一座教堂，紀念聖彼得和聖保羅，位於薩克森-安哈特州的瑙姆堡。瑙姆堡大教堂融合了晚期羅馬式建築和哥德式建築的特徵。瑙姆堡大教堂始建於1028年，現在仍然是一座福音派的教堂。大教堂內有一座存世超過800年的雕像。2018年列入聯合國教科文組織世界文化遺產。"
+  },
+  {
+   "n": "商人橋",
+   "d": "橋上仍有人居住的木筋屋老橋。",
+   "town": "德國/埃爾福特",
+   "rank": 0,
+   "lng": 11.0308,
+   "lat": 50.9786,
+   "wiki": "克雷默橋",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Kr%C3%A4merbr%C3%BCcke_Erfurt.jpg/500px-Kr%C3%A4merbr%C3%BCcke_Erfurt.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "克雷默橋（德語：Krämerbrücke）是位於德國圖林根州城市愛爾福特的一座橋梁。橋的兩側建有多座木質建築，且實際有人居住，頗為獨特。克雷默橋始建於1117年，最初是一座木質橋梁，在歷史上曾多次遭遇火災，但也得到了重建。"
+  },
+  {
+   "n": "埃爾福特主教座堂",
+   "d": "大階梯上的雙教堂。",
+   "town": "德國/埃爾福特",
+   "rank": 1,
+   "lng": 11.0233,
+   "lat": 50.9759,
+   "wiki": "埃爾福特主教座堂",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Erfurt_cathedral_and_severi_church-2.jpg/500px-Erfurt_cathedral_and_severi_church-2.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "埃爾福特主教座堂（德語：Erfurter Dom）是位於德國圖林根州埃爾福特的一座教堂，正式名稱為埃爾福特聖瑪利亞主教座堂（Hohe Domkirche St. Marien zu Erfurt），為國際哥德式藝術建築。教堂的地點頗為獨特，位於一座山坡上。教堂也是天主教埃爾福特教區的主教座堂。"
+  },
+  {
+   "n": "格爾利茨",
+   "d": "四千棟古蹟，《歡迎來到布達佩斯大飯店》的外景地。",
+   "town": "德國/格爾利茨",
+   "rank": 0,
+   "lng": 14.9872,
+   "lat": 51.1528,
+   "wiki": "格尔利茨",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Altstadtbr%C3%BCcke_und_Peterskirche_in_G%C3%B6rlitz.jpg/500px-Altstadtbr%C3%BCcke_und_Peterskirche_in_G%C3%B6rlitz.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "哥利茲（德語：Görlitz，發音：[ˈɡœʁlɪts] ；上索布語：Zhorjelc，發音：[ˈzhɔʁʲɛlts] ；波蘭語：Zgorzelec，發音：[zɡɔˈʐɛlɛt͡s] ，茲戈熱萊茨；捷克語：Zhořelec）是德國薩克森邦哥利茲郡的城市，也是哥利茲郡的郡治；位於尼斯河畔，面積67.52平方公里，2025年12月31日人口為…"
+  },
+  {
+   "n": "包岑",
+   "d": "塔樓林立的索布人古城。",
+   "town": "德國/包岑",
+   "rank": 0,
+   "lng": 14.4242,
+   "lat": 51.1814,
+   "wiki": "包岑",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/City_Bautzen_Germany_104.JPG/500px-City_Bautzen_Germany_104.JPG?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "包森（德語：Bautzen，發音：[ˈbaʊtsn̩] ，1868年之前官方名稱為布迪辛 (Budissin)；上索布語：Budyšin，發音：[ˈbudɨʃin] ）是德國薩克森邦包森郡的城市，也是包森郡的郡治，位於史普雷河畔，面積66.67平方公里，2025年12月31日人口為37,306人，是盧薩蒂亞地區繼科特布斯和哥利茲之後的第三…"
+  },
+  {
+   "n": "施普雷瓦爾德",
+   "d": "搭平底船穿梭的水鄉森林。",
+   "town": "德國/呂伯瑙",
+   "rank": 0,
+   "lng": 13.9264,
+   "lat": 51.9139,
+   "wiki": "施普雷瓦尔德",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Spreewaldkanal_near_L%C3%BCbbenau.jpg/500px-Spreewaldkanal_near_L%C3%BCbbenau.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "史普雷瓦爾德（德語：Spreewald，發音：[ˈʃpʁeːˌvalt] ，意為「史普雷河森林」；下索布語：Błota，發音：[ˈbwɔta]，意為「沼澤」）是德國布蘭登堡邦東南的低地，史普雷河和支流形成網狀河道。1991年，由聯合國教科文組織登陸為生物圈保護區。區域內的主要都市是呂伯瑙。索布人的文化是當地特別的景觀。"
+  },
+  {
+   "n": "維斯馬",
+   "d": "紅磚哥德式的世界遺產港城。",
+   "town": "德國/維斯馬",
+   "rank": 0,
+   "lng": 11.4667,
+   "lat": 53.9,
+   "wiki": "维斯马",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Wismar_Rathaus_2010-01-26_081.jpg/500px-Wismar_Rathaus_2010-01-26_081.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "維斯馬（德語：Wismar，發音：[ˈvɪsmaʁ] ；低地德語：Wismer）是德國麥克倫堡-佛波門邦西北麥克倫堡郡的城市，也是西北麥克倫堡郡的郡治，面積41.72平方公里，2025年12月31日人口為43,103人，是該邦第六大城市，也是麥克倫堡地區繼羅斯托克、施威林和新布蘭登堡之後的第四大城市。"
+  },
+  {
+   "n": "敘爾特島",
+   "d": "沙丘、紅崖與茅草屋的度假島。",
+   "town": "德國/敘爾特島",
+   "rank": 0,
+   "lng": 8.3333,
+   "lat": 54.9,
+   "wiki": "叙尔特岛",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/SyltSat.jpg/500px-SyltSat.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "敘爾特島（德語：Sylt，發音：[zʏlt] ；丹麥語：Sild；敘爾特北菲士蘭語：Söl）是北非里西亞群島的一部分，北菲士蘭最大的島嶼，也是德國最北的島嶼和第四大島，面積99平方公里，長超過35公里，最窄處僅1公里寬，東岸中部有一鳥嘴狀半島伸向大陸。通過長11公里的興登堡鐵路堤道與大陸相連。"
+  },
+  {
+   "n": "黑爾戈蘭",
+   "d": "北海上的紅色斷崖與海豹。",
+   "town": "德國/黑爾戈蘭",
+   "rank": 0,
+   "lng": 7.8853,
+   "lat": 54.1825,
+   "wiki": "黑尔戈兰",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Helgoland_2909.jpg/500px-Helgoland_2909.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "黑爾戈蘭（德語：Helgoland，發音：[ˈhɛlɡoˌlant] ；北菲士蘭蘭語：deät Lun；英語：Heligoland）是德國什列斯威-霍爾斯坦邦平訥貝格郡的市鎮，下轄同名海島及迪訥島，面積4.21平方公里，2023年12月31日；2025年12月31日人口為1,253人。 這些島嶼在1807年之前為丹麥的領土。"
   }
  ],
  "foods": [
@@ -1715,6 +2522,84 @@
    "town": "德國/呂根島",
    "lng": 13.64412,
    "lat": 54.51673
+  },
+  {
+   "n": "博登湖白鮭",
+   "town": "德國/林道",
+   "lng": 9.69619,
+   "lat": 47.57287
+  },
+  {
+   "n": "毛爾布龍德式大餃",
+   "town": "德國/毛爾布龍",
+   "lng": 8.80381,
+   "lat": 48.99869
+  },
+  {
+   "n": "奧格斯堡李子蛋糕",
+   "town": "德國/奧格斯堡",
+   "lng": 10.89795,
+   "lat": 48.36903
+  },
+  {
+   "n": "基姆湖煙燻湖魚",
+   "town": "德國/基姆湖",
+   "lng": 12.34555,
+   "lat": 47.85417
+  },
+  {
+   "n": "普法爾茨豬肚",
+   "town": "德國/施派爾",
+   "lng": 8.43361,
+   "lat": 49.31656
+  },
+  {
+   "n": "美因茲麗絲玲",
+   "town": "德國/美因茲",
+   "lng": 8.27363,
+   "lat": 49.99952
+  },
+  {
+   "n": "摩澤爾麗絲玲",
+   "town": "德國/貝恩卡斯特爾",
+   "lng": 7.07082,
+   "lat": 49.91574
+  },
+  {
+   "n": "蒙紹芥末",
+   "town": "德國/蒙紹",
+   "lng": 6.2408,
+   "lat": 50.55447
+  },
+  {
+   "n": "呂訥堡石楠羊肉",
+   "town": "德國/呂訥堡",
+   "lng": 10.40785,
+   "lat": 53.24871
+  },
+  {
+   "n": "圖林根烤香腸",
+   "town": "德國/埃爾福特",
+   "lng": 11.02874,
+   "lat": 50.9778
+  },
+  {
+   "n": "包岑芥末",
+   "town": "德國/包岑",
+   "lng": 14.4276,
+   "lat": 51.18091
+  },
+  {
+   "n": "施普雷瓦爾德醃黃瓜",
+   "town": "德國/呂伯瑙",
+   "lng": 13.96895,
+   "lat": 51.86801
+  },
+  {
+   "n": "敘爾特生蠔",
+   "town": "德國/敘爾特島",
+   "lng": 8.33115,
+   "lat": 54.90266
   }
  ],
  "towns": {
@@ -2049,6 +2934,348 @@
     54.5837742,
     13.525794,
     13.6812683
+   ]
+  },
+  "德國/林道": {
+   "osm": "relation959426",
+   "bb": [
+    47.5336565,
+    47.6120659,
+    9.6362276,
+    9.7408416
+   ]
+  },
+  "德國/黑欣根": {
+   "osm": "relation2779005",
+   "bb": [
+    48.3001104,
+    48.3908091,
+    8.8907469,
+    9.0622175
+   ]
+  },
+  "德國/圖賓根": {
+   "osm": "relation2778914",
+   "bb": [
+    48.4505844,
+    48.5937717,
+    8.9645157,
+    9.1310745
+   ]
+  },
+  "德國/毛爾布龍": {
+   "osm": "relation358098",
+   "bb": [
+    48.9714319,
+    49.0229075,
+    8.7567234,
+    8.881125
+   ]
+  },
+  "德國/席爾塔赫": {
+   "osm": "relation943748",
+   "bb": [
+    48.2430903,
+    48.3055973,
+    8.2766786,
+    8.3921489
+   ]
+  },
+  "德國/丁克爾斯比爾": {
+   "osm": "relation534177",
+   "bb": [
+    49.0286323,
+    49.1299597,
+    10.2039944,
+    10.4316132
+   ]
+  },
+  "德國/諾德林根": {
+   "osm": "relation962465",
+   "bb": [
+    48.7945929,
+    48.9225568,
+    10.4264462,
+    10.5939782
+   ]
+  },
+  "德國/奧格斯堡": {
+   "osm": "relation62407",
+   "bb": [
+    48.2581444,
+    48.4586541,
+    10.7633615,
+    10.9593328
+   ]
+  },
+  "德國/帕紹": {
+   "osm": "relation62629",
+   "bb": [
+    48.5404501,
+    48.6134154,
+    13.3023403,
+    13.514393
+   ]
+  },
+  "德國/拜羅伊特": {
+   "osm": "relation62640",
+   "bb": [
+    49.8881942,
+    49.9772589,
+    11.4751181,
+    11.6728262
+   ]
+  },
+  "德國/基姆湖": {
+   "osm": "relation2186932",
+   "bb": [
+    47.8226677,
+    47.8753536,
+    12.2817113,
+    12.3754511
+   ]
+  },
+  "德國/施派爾": {
+   "osm": "relation62352",
+   "bb": [
+    49.2830644,
+    49.3760142,
+    8.3768474,
+    8.4918311
+   ]
+  },
+  "德國/美因茲": {
+   "osm": "relation62630",
+   "bb": [
+    49.8954762,
+    50.0352817,
+    8.1430883,
+    8.3431435
+   ]
+  },
+  "德國/貝恩卡斯特爾": {
+   "osm": "relation1258355",
+   "bb": [
+    49.892016,
+    49.9584881,
+    6.9761188,
+    7.1050003
+   ]
+  },
+  "德國/蒙紹": {
+   "osm": "relation158020",
+   "bb": [
+    50.4943501,
+    50.6117095,
+    6.174068,
+    6.3802019
+   ]
+  },
+  "德國/弗爾克林根": {
+   "osm": "relation1184868",
+   "bb": [
+    49.1636722,
+    49.2742608,
+    6.7112786,
+    6.9111163
+   ]
+  },
+  "德國/梅特拉赫": {
+   "osm": "relation1184405",
+   "bb": [
+    49.4461018,
+    49.5444856,
+    6.4472808,
+    6.65761
+   ]
+  },
+  "德國/烏帕塔": {
+   "osm": "relation62478",
+   "bb": [
+    51.1657181,
+    51.3180951,
+    7.0140725,
+    7.31343
+   ]
+  },
+  "德國/明斯特": {
+   "osm": "relation62591",
+   "bb": [
+    51.8401448,
+    52.0600251,
+    7.4737853,
+    7.7743634
+   ]
+  },
+  "德國/卡塞爾": {
+   "osm": "relation62598",
+   "bb": [
+    51.2603806,
+    51.369403,
+    9.3510229,
+    9.5700842
+   ]
+  },
+  "德國/馬爾堡": {
+   "osm": "relation225494",
+   "bb": [
+    50.7380315,
+    50.8587282,
+    8.6274763,
+    8.8581239
+   ]
+  },
+  "德國/戈斯拉爾": {
+   "osm": "relation1421453",
+   "bb": [
+    51.8439848,
+    52.0059949,
+    10.3159001,
+    10.6511904
+   ]
+  },
+  "德國/奎德林堡": {
+   "osm": "relation153832",
+   "bb": [
+    51.6641625,
+    51.8456114,
+    11.0544973,
+    11.2587029
+   ]
+  },
+  "德國/韋尼格羅德": {
+   "osm": "relation1352965",
+   "bb": [
+    51.7522001,
+    51.8870409,
+    10.5738521,
+    10.9004944
+   ]
+  },
+  "德國/希爾德斯海姆": {
+   "osm": "relation1176503",
+   "bb": [
+    52.0935785,
+    52.1939078,
+    9.8465845,
+    10.0427951
+   ]
+  },
+  "德國/沃爾夫斯堡": {
+   "osm": "relation62418",
+   "bb": [
+    52.3159561,
+    52.4951587,
+    10.6471493,
+    10.9066648
+   ]
+  },
+  "德國/策勒": {
+   "osm": "relation1797918",
+   "bb": [
+    52.5630221,
+    52.7282559,
+    9.9829619,
+    10.2128963
+   ]
+  },
+  "德國/呂訥堡": {
+   "osm": "relation2420744",
+   "bb": [
+    53.1916432,
+    53.2864775,
+    10.3310047,
+    10.5143837
+   ]
+  },
+  "德國/德紹": {
+   "osm": "relation62526",
+   "bb": [
+    51.7334028,
+    51.9706092,
+    12.1097954,
+    12.3518038
+   ]
+  },
+  "德國/維滕貝格": {
+   "osm": "relation1060610",
+   "bb": [
+    51.8186838,
+    52.013282,
+    12.484923,
+    12.7767377
+   ]
+  },
+  "德國/瑙姆堡": {
+   "osm": "relation2403974",
+   "bb": [
+    51.0727766,
+    51.2020157,
+    11.6475882,
+    11.8734958
+   ]
+  },
+  "德國/埃爾福特": {
+   "osm": "relation62745",
+   "bb": [
+    50.8904895,
+    51.079877,
+    10.8546679,
+    11.1751358
+   ]
+  },
+  "德國/格爾利茨": {
+   "osm": "relation409676",
+   "bb": [
+    51.052564,
+    51.2275531,
+    14.911811,
+    15.0179219
+   ]
+  },
+  "德國/包岑": {
+   "osm": "relation1309674",
+   "bb": [
+    51.137272,
+    51.2321202,
+    14.3240672,
+    14.4926393
+   ]
+  },
+  "德國/呂伯瑙": {
+   "osm": "relation1322898",
+   "bb": [
+    51.7615405,
+    51.9026761,
+    13.8273245,
+    14.0882552
+   ]
+  },
+  "德國/維斯馬": {
+   "osm": "relation62599",
+   "bb": [
+    53.864659,
+    53.9430109,
+    11.3907964,
+    11.53379
+   ]
+  },
+  "德國/敘爾特島": {
+   "osm": "relation1576925",
+   "bb": [
+    54.7461959,
+    55.0586617,
+    8.2784628,
+    8.489955
+   ]
+  },
+  "德國/黑爾戈蘭": {
+   "osm": "relation1157962",
+   "bb": [
+    54.1693031,
+    54.1931864,
+    7.8651057,
+    7.9228441
    ]
   }
  }

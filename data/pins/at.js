@@ -429,6 +429,26 @@
    "x": "維也納大學（德語：Universität Wien）位於奧地利首都維也納，始建於1365年，是奧地利最大的教學和研究機構，也是德語世界現存最古老的大學。 維也納大學共設有178個學位，擁有約9,800名員工，90,000名學生，迄今已有21位校友及教職工曾獲得諾貝爾獎，學術聲譽顯赫。"
   },
   {
+   "n": "克洛斯特新堡修道院",
+   "d": "有凡爾登祭壇與酒窖的修道院。",
+   "town": "奧地利/維也納",
+   "rank": 40,
+   "lng": 16.3258,
+   "lat": 48.3072,
+   "wiki": "克洛斯特新堡修道院",
+   "x": "克洛斯特新堡修道院（德語：Stift Klosterneuburg）是位於奧地利下奧地利州城鎮克洛斯特新堡的一座修道院。克洛斯特新堡修道院於1114年由利奧波德三世和他的第二任妻子主持修建，也是中國手機遊戲「崩壞3」中，537聖堂的原型。",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Klosterneuburg_-_Stift_%283%29.JPG/500px-Klosterneuburg_-_Stift_%283%29.JPG?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+   "n": "克羅伊岑施泰因城堡",
+   "d": "多瑙河畔的夢幻騎士城堡。",
+   "town": "奧地利/維也納",
+   "rank": 41,
+   "lng": 16.3089,
+   "lat": 48.3792,
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Leobendorf_-_Burg_Kreuzenstein_%282%29.JPG/500px-Leobendorf_-_Burg_Kreuzenstein_%282%29.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
    "n": "薩爾斯堡城堡",
    "d": "歐洲最大的中世紀城堡之一。",
    "town": "奧地利/薩爾斯堡",
@@ -599,6 +619,15 @@
    "x": "雷翁波德斯克恩宮（德語：Schloss Leopoldskron）是位於奧地利城市薩爾斯堡的一座洛可可式宮殿建築，也是奧地利的國家歷史紀念建築。自1947年以來，雷翁波德斯克恩宮是薩爾斯堡全球研討會的舉辦地。宮殿始建於1736年。"
   },
   {
+   "n": "哈萊因鹽礦",
+   "d": "搭木滑梯下礦的古老鹽礦。",
+   "town": "奧地利/薩爾斯堡",
+   "rank": 16,
+   "lng": 13.0903,
+   "lat": 47.667,
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/D%C3%BCrrnberg_%28Salzwelten%29.jpg/500px-D%C3%BCrrnberg_%28Salzwelten%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
    "n": "哈爾施塔特",
    "d": "湖畔的世界遺產小鎮。",
    "town": "奧地利/哈爾施塔特",
@@ -759,6 +788,26 @@
    "lat": 47.2806
   },
   {
+   "n": "施圖拜冰川",
+   "d": "奧地利最大的冰川滑雪區。",
+   "town": "奧地利/因斯布魯克",
+   "rank": 11,
+   "lng": 11.1172,
+   "lat": 46.9919,
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Schaufelspitze_links%2C_Stubaier_Wildspitze_rechts.jpg/500px-Schaufelspitze_links%2C_Stubaier_Wildspitze_rechts.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+   "n": "哈爾",
+   "d": "保存完整的鑄幣中世紀小城。",
+   "town": "奧地利/因斯布魯克",
+   "rank": 12,
+   "lng": 11.5,
+   "lat": 47.2833,
+   "wiki": "蒂罗尔州哈尔",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/AUT_Hall_in_Tirol%2C_Burg_Hasegg_004.jpg/500px-AUT_Hall_in_Tirol%2C_Burg_Hasegg_004.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "提洛邦哈爾（德語：Hall in Tirol）是奧地利提洛邦的市鎮，位於州府茵斯布魯克以東約5公里，面積5.54平方公里，最高點海拔高度574米，2012年人口12,895。"
+  },
+  {
    "n": "格拉茨鐘樓",
    "d": "城堡山上的地標。",
    "town": "奧地利/格拉茨",
@@ -824,6 +873,24 @@
    "x": "格拉茲主教座堂（德語：Grazer Dom），也稱聖基爾斯主教座堂（德語：Dom St. Ägidius），是位於奧地利城市格拉茲的一座教堂，也是天主教格拉茲-塞考教區的主教座堂。教堂修建於1438年至1462年期間，為哥德式建築。"
   },
   {
+   "n": "里格斯堡",
+   "d": "火山岩上從未被攻陷的要塞。",
+   "town": "奧地利/格拉茨",
+   "rank": 6,
+   "lng": 15.9325,
+   "lat": 47.0047,
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Riegersburg_Burg_Q1.jpg/500px-Riegersburg_Burg_Q1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+   "n": "巴恩巴赫聖芭芭拉教堂",
+   "d": "百水改造的彩色教堂。",
+   "town": "奧地利/格拉茨",
+   "rank": 7,
+   "lng": 15.1256,
+   "lat": 47.0702,
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Hundertwasser_Barbarakirche_B%C3%A4rnbach_1.jpg/500px-Hundertwasser_Barbarakirche_B%C3%A4rnbach_1.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
    "n": "電子藝術中心",
    "d": "未來博物館。",
    "town": "奧地利/林茲",
@@ -870,6 +937,28 @@
    "lat": 48.3086
   },
   {
+   "n": "聖弗洛里安修道院",
+   "d": "布魯克納長眠的巴洛克修道院。",
+   "town": "奧地利/林茲",
+   "rank": 5,
+   "lng": 14.3788,
+   "lat": 48.2073,
+   "wiki": "聖弗洛里安修道院",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Aerial_image_of_St._Florian_Monastery_%28view_from_the_south%29.jpg/500px-Aerial_image_of_St._Florian_Monastery_%28view_from_the_south%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "聖弗洛里安修道院（德語：Stift Sankt Florian）是位於奧地利城鎮聖弗洛里安的一座修道院，創建於9世紀早期。聖弗洛里安修道院是奧地利巴洛克建築的代表作。"
+  },
+  {
+   "n": "毛特豪森集中營紀念館",
+   "d": "沉重但重要的歷史現場。",
+   "town": "奧地利/林茲",
+   "rank": 6,
+   "lng": 14.5011,
+   "lat": 48.2569,
+   "wiki": "毛特豪森-古森集中營",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Bundesarchiv_Bild_192-334%2C_KZ_Mauthausen%2C_Garagenhofeinfahrt.jpg/500px-Bundesarchiv_Bild_192-334%2C_KZ_Mauthausen%2C_Garagenhofeinfahrt.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "茂特豪森-古森集中營（德語：Das Konzentrationslager Mauthausen）是一個位於上奧地利茂特豪森村與古森河畔聖格奧爾根村的大型納粹集中營群落，位於林茨市以東20公里處。 最初，該集中營只在茂特豪森單獨存在，後來在1940年夏逐步擴展，使茂特豪森-古森集中營成為納粹德國在歐洲最大的集中營之一。"
+  },
+  {
    "n": "梅爾克修道院",
    "d": "多瑙河畔的巴洛克修道院。",
    "town": "奧地利/梅爾克",
@@ -903,6 +992,17 @@
    "x": "迪恩施泰因（德語：Dürnstein，德語發音：[ˈdʏʁnˌʃtaɪ̯n]），又稱杜倫施坦，是奧地利下奧地利邦克雷姆斯蘭縣多瑙河畔的一個市鎮。該市鎮是瓦豪河谷一個非常熱門的觀光景點，風景宜人、建築優美，此外也是也是知名的葡萄酒產區。"
   },
   {
+   "n": "阿格斯坦城堡",
+   "d": "俯瞰多瑙河的險峻廢墟。",
+   "town": "奧地利/梅爾克",
+   "rank": 3,
+   "lng": 15.4217,
+   "lat": 48.3139,
+   "wiki": "阿格斯泰因城堡",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Ruine_Aggstein_02.JPG/500px-Ruine_Aggstein_02.JPG?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "阿格斯泰因城堡（德語：Burgruine Aggstein）是位於奧地利瓦豪的一座城堡。阿格斯泰因城堡的歷史可以追溯至12世紀，修建在一座高480公尺的小山上。"
+  },
+  {
    "n": "大格洛克納山",
    "d": "奧地利最高峰與高山公路。",
    "town": "奧地利/大鐘山",
@@ -912,6 +1012,28 @@
    "wiki": "大格洛克納山",
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Compton_Gro%C3%9Fglockner.jpg/500px-Compton_Gro%C3%9Fglockner.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "x": "大格洛克納山（德語：Großglockner），又意譯作大鐘山，是奧地利的最高峰，海拔高度為3798米。大格洛克納山隸屬於高地陶恩山脈中部的格洛克納山脈，被認為是東阿爾卑斯山脈最重要的山峰之一。大格洛克納山是奧地利最著名的地標之一，也是大格洛克納阿爾卑斯高山公路沿線的主要景點。"
+  },
+  {
+   "n": "大鐘山高山公路",
+   "d": "三十六個髮夾彎的觀景公路。",
+   "town": "奧地利/大鐘山",
+   "rank": 1,
+   "lng": 12.8428,
+   "lat": 47.0833,
+   "wiki": "大格洛克纳阿尔卑斯高山公路",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Grossglockner_road.jpg/500px-Grossglockner_road.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "大格洛克納阿爾卑斯高山公路（德語：Großglockner-Hochalpenstraße）是奧地利海拔最高的一條山嶽公路，兩端分別連接薩爾茨堡州的大格洛克納施特拉瑟地區布魯克和克恩頓州的海利根布盧特，海拔2504米. 這條公路得名於奧地利最高的山峰大格洛克納山。這是一條景觀道路，也是一條收費道路。"
+  },
+  {
+   "n": "聖血鎮",
+   "d": "尖塔教堂與大鐘山的經典構圖。",
+   "town": "奧地利/大鐘山",
+   "rank": 2,
+   "lng": 12.8369,
+   "lat": 47.0414,
+   "wiki": "海利根布卢特",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Heiligenblut_von_der_Alten_Glocknerstrasse.jpg/500px-Heiligenblut_von_der_Alten_Glocknerstrasse.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "大格洛克納山麓海利根布盧特（德語：Heiligenblut am Großglockner），通稱海利根布盧特，是奧地利卡林西亞邦德勞河畔施皮塔爾縣的一個市鎮。總面積193.5平方公里，總人口1020人，人口密度5.3人/平方公里（2018年1月1日）。"
   },
   {
    "n": "采爾湖",
@@ -1023,6 +1145,17 @@
    "x": "霍恩韋爾芬城堡（德語：Festung Hohenwerfen）是奧地利的一座中世紀城堡，位於薩爾茨堡以南40公里（25英里）處，地處一個高623公尺（2,044英尺）的山峰上。霍恩韋爾芬城堡修建於11世紀時期。"
   },
   {
+   "n": "列支敦士登峽谷",
+   "d": "螺旋梯深入的壯觀峽谷。",
+   "town": "奧地利/韋爾芬",
+   "rank": 2,
+   "lng": 13.1908,
+   "lat": 47.3108,
+   "wiki": "列支敦士登峡谷",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Liechtensteinklamm-2.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "x": "列支敦斯登峽谷（Liechtensteinklamm）是一個非常狹窄的峽谷，位於奧地利薩爾茨堡州南50公里處的阿爾卑斯山。峽谷大約長4公里、深300米。峽谷的得名是為了紀念列支敦斯登王子約翰內斯二世，因為他在1875年為峽谷修建了一條道路。"
+  },
+  {
    "n": "布雷根茨音樂節",
    "d": "波登湖上的水上舞台。",
    "town": "奧地利/布雷根茨",
@@ -1050,6 +1183,17 @@
    "rank": 2,
    "lng": 9.7478,
    "lat": 47.5047
+  },
+  {
+   "n": "布雷根茨森林",
+   "d": "現代木建築與起司之路。",
+   "town": "奧地利/布雷根茨",
+   "rank": 3,
+   "lng": 9.88,
+   "lat": 47.2656,
+   "wiki": "布雷根茨森林",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Juppentracht_08a.JPG/500px-Juppentracht_08a.JPG?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "布雷根茲林山（德語：Bregenzerwald）是奧地利福拉爾貝格邦的主要地區之一。從地質學看，布雷根茲林山是北石灰岩山脈的一個山脈，尤其是北面的復理層區。它是布雷根茲河流域。 布雷根茲林山的居民成兩個區域，前林山（Vorderwald）和後林山（Hinterwald）。前林山為小山和丘陵，靠近盡萊茵山谷。"
   },
   {
    "n": "克里姆爾瀑布",
@@ -1116,6 +1260,28 @@
    "wiki": "迷你世界 (奥地利)",
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Minimundus116.jpg/500px-Minimundus116.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "x": "迷你世界（Minimundus）是位於奧地利克拉根福的一座迷你模型公園，擁有超過150座微縮世界各地景觀的模型，微縮比例是25分之1。迷你世界於1958年開幕，面積26,000平方公尺，已有超過1500萬遊客參觀。"
+  },
+  {
+   "n": "霍赫奧斯特維茨城堡",
+   "d": "十四道城門盤繞的岩山城堡。",
+   "town": "奧地利/克拉根福",
+   "rank": 2,
+   "lng": 14.4536,
+   "lat": 46.755,
+   "wiki": "上奧斯特維茨城堡",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/St._Georgen_am_L%C3%A4ngsee_-_Burg_Hochosterwitz_%28e%29.JPG/500px-St._Georgen_am_L%C3%A4ngsee_-_Burg_Hochosterwitz_%28e%29.JPG?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "上奧斯特維茨城堡（德語：Burg Hochosterwitz）是奧地利最著名的中世紀城堡之一，位於一塊高160公尺的巨岩上。上奧斯特維茨城堡是奧地利的象徵性建築之一，在天氣晴朗時遠在30公里外就可以看到城堡。上奧斯特維茨城堡的高度是664米。現在城堡的部分區域對遊客開放。"
+  },
+  {
+   "n": "金字塔科格爾觀景塔",
+   "d": "世界最高的木造觀景塔之一。",
+   "town": "奧地利/克拉根福",
+   "rank": 3,
+   "lng": 14.1453,
+   "lat": 46.6089,
+   "wiki": "皮拉米登科格爾山",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Maria_Woerth_01.jpg/500px-Maria_Woerth_01.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "皮拉米登科格爾山（德語：Pyramidenkogel），是奧地利的山峰，位於該國南部，由克恩頓州負責管轄，屬於薩特尼茨山的一部分，海拔高度850米，每年平均降雨量2,054毫米。"
   },
   {
    "n": "埃斯特哈齊宮",
@@ -1197,6 +1363,187 @@
    "wiki": "格特维克修道院",
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Goettweig_z00.jpg/500px-Goettweig_z00.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "x": "格特維克修道院（德語：Stift Göttweig）是一座本篤會修道院，位於奧地利下奧地利州克雷姆斯鄉村縣的富爾特（Furth bei Göttweig），多瑙河以南的山麓丘陵，靠近多瑙河畔克雷姆斯。1083年由帕紹主教阿爾特曼創建。"
+  },
+  {
+   "n": "奧爾特城堡",
+   "d": "木橋相連的特勞恩湖水上城堡。",
+   "town": "奧地利/格蒙登",
+   "rank": 0,
+   "lng": 13.7922,
+   "lat": 47.9117,
+   "wiki": "沃特城堡",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Schloss_Ort_003.jpg/500px-Schloss_Ort_003.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "沃特城堡（德語：Schloss Ort）是位於奧地利格蒙登特勞恩湖中的一座城堡。沃特城堡始建於1080年。現在沃特城堡由奧地利政府所有。"
+  },
+  {
+   "n": "阿爾陶塞湖",
+   "d": "環湖步道優美的高山湖。",
+   "town": "奧地利/阿爾陶塞",
+   "rank": 0,
+   "lng": 13.7861,
+   "lat": 47.6417,
+   "wiki": "阿尔陶塞湖",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Aerial_image_of_the_Altausseer_See_%28view_from_the_west%29.jpg/500px-Aerial_image_of_the_Altausseer_See_%28view_from_the_west%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "阿爾陶塞湖（德語：Altausseer See或Altausseersee）是奧地利薩爾茨卡默古特境內隸屬史泰爾馬克部分的山湖，地處托特斯山脈西南麓，海拔712公尺。其西岸即市鎮阿爾陶塞的地方中心。特勞恩河流經此處，並最終匯入多瑙河。"
+  },
+  {
+   "n": "阿爾陶塞鹽礦",
+   "d": "二戰藏匿名畫之地。",
+   "town": "奧地利/阿爾陶塞",
+   "rank": 1,
+   "lng": 13.7392,
+   "lat": 47.6514,
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Knappenhaus_Altaussee.JPG/500px-Knappenhaus_Altaussee.JPG?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+   "n": "庫夫施泰因要塞",
+   "d": "岩山上的要塞與戶外大管風琴。",
+   "town": "奧地利/庫夫施泰因",
+   "rank": 0,
+   "lng": 12.169,
+   "lat": 47.58,
+   "wiki": "庫夫施泰因城堡",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/6/66/Kufstein-festung.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "x": "庫夫斯坦城堡（德語：Festung Kufstein）是位於奧地利城市庫夫斯坦的一座城堡，也是庫夫斯坦的地標。庫夫斯坦城堡修建在一座高507米的山峰上。"
+  },
+  {
+   "n": "阿爾普巴赫",
+   "d": "常被選為奧地利最美村莊。",
+   "town": "奧地利/阿爾普巴赫",
+   "rank": 0,
+   "lng": 11.9439,
+   "lat": 47.3985,
+   "wiki": "阿尔卑巴赫",
+   "x": "阿爾卑巴赫（德語：Alpbach）是奧地利蒂羅爾州庫夫施泰因縣的一個市鎮。總面積58.38平方公里，總人口2585人，人口密度44.3人/平方公里（2005年）。",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Alpbach_im_Bezirk_KU.png/500px-Alpbach_im_Bezirk_KU.png?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+   "n": "拉滕貝格",
+   "d": "奧地利最小的城，玻璃工藝聞名。",
+   "town": "奧地利/拉滕貝格",
+   "rank": 0,
+   "lng": 11.8941,
+   "lat": 47.4399,
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Rattenberg_im_Bezirk_KU.png/500px-Rattenberg_im_Bezirk_KU.png?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+   "n": "阿亨湖",
+   "d": "提洛最大的湖，可搭蒸汽齒軌火車。",
+   "town": "奧地利/阿亨湖",
+   "rank": 0,
+   "lng": 11.7167,
+   "lat": 47.4333,
+   "wiki": "阿亨湖",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Achensee.jpg/500px-Achensee.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "阿亨湖（德語：Achen）是奧地利的湖泊，由提洛邦負責管轄，長9.4公里、寬1公里，面積6.8平方公里，海拔高度929米，最大水深133米，是該國最深的湖泊，蓄水量0.48立方公里。"
+  },
+  {
+   "n": "欣特圖克斯冰川",
+   "d": "全年可滑雪，有天然冰宮。",
+   "town": "奧地利/圖克斯",
+   "rank": 0,
+   "lng": 11.6678,
+   "lat": 47.0753,
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Zillertal3.jpg/500px-Zillertal3.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+   "n": "高空179吊橋",
+   "d": "連接城堡廢墟的行人吊橋。",
+   "town": "奧地利/羅伊特",
+   "rank": 0,
+   "lng": 10.7178,
+   "lat": 47.4654,
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Highline_179_%2827153543865%29.jpg/500px-Highline_179_%2827153543865%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+   "n": "施圖本瀑布",
+   "d": "提洛最高的瀑布，有階梯步道。",
+   "town": "奧地利/烏姆豪森",
+   "rank": 0,
+   "lng": 10.9491,
+   "lat": 47.1266
+  },
+  {
+   "n": "萊希",
+   "d": "頂級的阿爾貝格滑雪村。",
+   "town": "奧地利/萊希",
+   "rank": 0,
+   "lng": 10.1404,
+   "lat": 47.1827,
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Lech_im_Bezirk_BZ.png/500px-Lech_im_Bezirk_BZ.png?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+   "n": "施泰爾",
+   "d": "兩河交會的哥德式廣場老城。",
+   "town": "奧地利/施泰爾",
+   "rank": 0,
+   "lng": 14.4167,
+   "lat": 48.0333,
+   "wiki": "施泰爾",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Blick_ueber_die_Steyrer_Altstadt_29-06-2011.jpg/500px-Blick_ueber_die_Steyrer_Altstadt_29-06-2011.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "斯泰爾（德語：Steyr，德語發音：[ˈʃtaɪ̯ɐ] ）是奧地利上奧地利邦的一個法定城市，位於斯泰爾河與恩斯河的匯流處，長期以來都是一個製造業中心，亦是原斯太爾-戴姆勒-普赫和現今斯太爾動力的總部所在地。"
+  },
+  {
+   "n": "綠湖",
+   "d": "春天融雪淹沒草地形成的碧湖。",
+   "town": "奧地利/特拉格斯",
+   "rank": 0,
+   "lng": 15.0558,
+   "lat": 47.5417,
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/3256Gr%C3%BCnerSee.JPG/500px-3256Gr%C3%BCnerSee.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+   "n": "塞默靈鐵路",
+   "d": "世界第一條列入遺產的高山鐵路。",
+   "town": "奧地利/塞默靈",
+   "rank": 0,
+   "lng": 15.831,
+   "lat": 47.643,
+   "wiki": "塞默灵铁路",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Semmering_-_Semmeringbahn%2C_20-Schilling-Blick.JPG/500px-Semmering_-_Semmeringbahn%2C_20-Schilling-Blick.JPG?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "塞默靈鐵路（德語：Semmeringbahn）是奧地利的一處人文名勝遺蹟，在早期的鐵路修建中體現了高超的技術，被認為是鐵路建築史上的里程碑。今天已經發展成為當地風景名勝區，並形成了一處文化景區。 該鐵路在塞默靈關口穿越阿爾卑斯山海拔898米的山頂，這一高度直到1860年都是世界公共鐵路所達到的最高點。"
+  },
+  {
+   "n": "巴登",
+   "d": "貝多芬常來的溫泉小城，世界遺產。",
+   "town": "奧地利/巴登",
+   "rank": 0,
+   "lng": 16.2344,
+   "lat": 48.0075,
+   "wiki": "巴登 (奥地利)",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Baden_bei_Wien_-_Rathaus_%282%29.JPG/500px-Baden_bei_Wien_-_Rathaus_%282%29.JPG?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "巴登（德語：Baden；斯洛維尼亞語：Kopanje pri Dunaju），又稱維也納附近巴登（德語：Baden bei Wien），是一座位於奧地利下奧地利邦的療養城市。巴登距離維也納約有26公里，城市坐落在維也納森林之中，市內有眾多的療養設施。巴登也是貝多芬曾經居住過的地方，在城市內可以看到很多貝多芬居住生活過的地方。"
+  },
+  {
+   "n": "卡農圖姆",
+   "d": "原地重建的古羅馬城市。",
+   "town": "奧地利/卡農圖姆",
+   "rank": 0,
+   "lng": 16.8614,
+   "lat": 48.1133,
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Carnuntum_map_Roman_city.png/500px-Carnuntum_map_Roman_city.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+   "n": "新錫德爾湖",
+   "d": "草原湖泊與候鳥天堂。",
+   "town": "奧地利/魯斯特",
+   "rank": 0,
+   "lng": 16.75,
+   "lat": 47.8333,
+   "wiki": "新錫德爾湖",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Neusiedler_Lake_satellite.png/500px-Neusiedler_Lake_satellite.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "新錫德爾湖（德語：Neusiedler See），匈牙利語稱費爾特湖（匈牙利語：Fertő tó），是歐洲中部的湖泊，位於奧地利和匈牙利接壤的邊境，長36公里、寬12公里，面積315平方公里，海拔高度115.45米，平均水深1米，最大水深1.8米。"
+  },
+  {
+   "n": "魯斯特",
+   "d": "屋頂住滿白鸛的酒鎮。",
+   "town": "奧地利/魯斯特",
+   "rank": 1,
+   "lng": 16.6667,
+   "lat": 47.8,
+   "wiki": "鲁斯特",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Rust_Hauptplatz_DSC02206.jpg/500px-Rust_Hauptplatz_DSC02206.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "魯斯特（德語：Rust，奧地利德語發音：[rʊst] ；克羅埃西亞語：Rušta；匈牙利語：Ruszt）是奧地利布根蘭邦的市鎮，位於新錫德爾湖西岸，靠近匈牙利邊界，人口約1900，是該國最小的法定城市。"
   }
  ],
  "foods": [
@@ -1307,6 +1654,30 @@
    "town": "奧地利/克雷姆斯",
    "lng": 15.60037,
    "lat": 48.41084
+  },
+  {
+   "n": "炭烤紅點鮭",
+   "town": "奧地利/阿爾陶塞",
+   "lng": 13.76406,
+   "lat": 47.6399
+  },
+  {
+   "n": "齊勒河谷炸餅",
+   "town": "奧地利/圖克斯",
+   "lng": 11.73606,
+   "lat": 47.16086
+  },
+  {
+   "n": "維也納林區新酒",
+   "town": "奧地利/巴登",
+   "lng": 16.23437,
+   "lat": 48.00767
+  },
+  {
+   "n": "魯斯特貴腐甜酒",
+   "town": "奧地利/魯斯特",
+   "lng": 16.68901,
+   "lat": 47.8037
   }
  ],
  "towns": {
@@ -1515,6 +1886,150 @@
     48.4512373,
     15.5250325,
     15.7286571
+   ]
+  },
+  "奧地利/格蒙登": {
+   "osm": "relation60687",
+   "bb": [
+    47.8185803,
+    47.9402012,
+    13.7747725,
+    13.9003021
+   ]
+  },
+  "奧地利/阿爾陶塞": {
+   "osm": "relation50637",
+   "bb": [
+    47.60205,
+    47.7272162,
+    13.694062,
+    13.895919
+   ]
+  },
+  "奧地利/庫夫施泰因": {
+   "osm": "relation85918",
+   "bb": [
+    47.5521737,
+    47.6145846,
+    12.1328161,
+    12.3195748
+   ]
+  },
+  "奧地利/阿爾普巴赫": {
+   "osm": "relation554947",
+   "bb": [
+    47.3214087,
+    47.4174896,
+    11.9122285,
+    12.0270465
+   ]
+  },
+  "奧地利/拉滕貝格": {
+   "osm": "relation408174",
+   "bb": [
+    47.4371269,
+    47.4413076,
+    11.8894352,
+    11.895631
+   ]
+  },
+  "奧地利/阿亨湖": {
+   "osm": "relation80229",
+   "bb": [
+    47.3807438,
+    47.5678672,
+    11.4493318,
+    11.781989
+   ]
+  },
+  "奧地利/圖克斯": {
+   "osm": "relation80119",
+   "bb": [
+    47.0528962,
+    47.2050089,
+    11.6327066,
+    11.7816266
+   ]
+  },
+  "奧地利/羅伊特": {
+   "osm": "relation28754",
+   "bb": [
+    47.3758665,
+    47.5373146,
+    10.6130541,
+    10.9185975
+   ]
+  },
+  "奧地利/烏姆豪森": {
+   "osm": "relation77764",
+   "bb": [
+    47.0777025,
+    47.1898422,
+    10.8252107,
+    11.0649012
+   ]
+  },
+  "奧地利/萊希": {
+   "osm": "relation74794",
+   "bb": [
+    47.1480322,
+    47.2516612,
+    10.0321336,
+    10.2137523
+   ]
+  },
+  "奧地利/施泰爾": {
+   "osm": "relation90143",
+   "bb": [
+    48.0235758,
+    48.0889081,
+    14.3762242,
+    14.4699257
+   ]
+  },
+  "奧地利/特拉格斯": {
+   "osm": "relation3913847",
+   "bb": [
+    47.438653,
+    47.607411,
+    14.9314937,
+    15.209401
+   ]
+  },
+  "奧地利/塞默靈": {
+   "osm": "relation103769",
+   "bb": [
+    47.6181002,
+    47.6573411,
+    15.781324,
+    15.8500222
+   ]
+  },
+  "奧地利/巴登": {
+   "osm": "relation111479",
+   "bb": [
+    47.9638558,
+    48.0245041,
+    16.1720341,
+    16.303201
+   ]
+  },
+  "奧地利/卡農圖姆": {
+   "osm": "relation960779",
+   "bb": [
+    48.0732839,
+    48.1484643,
+    16.8210034,
+    16.9031922
+   ]
+  },
+  "奧地利/魯斯特": {
+   "osm": "relation78752",
+   "bb": [
+    47.781776,
+    47.8258821,
+    16.6420333,
+    16.7317835
    ]
   }
  }

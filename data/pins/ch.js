@@ -166,6 +166,26 @@
    "x": "蘇黎世聯邦理工學院（德語：Eidgenössische Technische Hochschule Zürich），簡稱ETH或ETH Zürich，中文簡稱蘇黎世理工，是瑞士的兩所聯邦理工學院之一，位於德語區的蘇黎世，另一所是位於法語區的洛桑聯邦理工學院。"
   },
   {
+   "n": "拉珀斯維爾",
+   "d": "蘇黎世湖畔的玫瑰與城堡小鎮。",
+   "town": "瑞士/蘇黎世",
+   "rank": 16,
+   "lng": 8.8167,
+   "lat": 47.2267,
+   "wiki": "拉珀斯维尔",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Rapperswil_-_Seedamm_-_Holzbr%C3%BCcke_-_Etzel_Kulm_2010-10-21_16-39-22.JPG/500px-Rapperswil_-_Seedamm_-_Holzbr%C3%BCcke_-_Etzel_Kulm_2010-10-21_16-39-22.JPG?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "拉珀斯維爾（瑞士標準德語：Rapperswil）是瑞士聖加侖州的前自治市，2007年1月被劃入拉珀斯維爾-約納自治市。位於蘇黎世湖東部。 這個鎮的主要景點都集中在拉珀斯維爾老城，其中世紀的小巷保留完好。"
+  },
+  {
+   "n": "柯比意館",
+   "d": "柯比意的最後一件作品。",
+   "town": "瑞士/蘇黎世",
+   "rank": 17,
+   "lng": 8.5511,
+   "lat": 47.3563,
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Centre_Le_Corbusier_2011-06-18_18-10-04.jpg/500px-Centre_Le_Corbusier_2011-06-18_18-10-04.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
    "n": "卡貝爾橋",
    "d": "歐洲最古老的木造廊橋。",
    "town": "瑞士/琉森",
@@ -314,6 +334,15 @@
    "x": "比爾根山（德語：Bürgenstock，德語發音：[ˈbʏʁɡn̩ʃtɔk]）是瑞士中部的一座山峰（海拔1,127.8米，相對高度683米），位於琉森湖中的比爾根山半島。比爾根山也是山上一個著名的觀光小鎮，海拔874米。 從山頂的觀景台可以看到琉森湖及周圍群山的絕美風光。 比爾根山是瑞士的熱門旅遊目的地。"
   },
   {
+   "n": "艾因西德倫修道院",
+   "d": "黑聖母的華麗巴洛克修道院。",
+   "town": "瑞士/琉森",
+   "rank": 14,
+   "lng": 8.7515,
+   "lat": 47.1267,
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Trachslau%2C_Schweiz_%28Unsplash%29.jpg/500px-Trachslau%2C_Schweiz_%28Unsplash%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
    "n": "少女峰",
    "d": "歐洲之巔的火車站。",
    "town": "瑞士/因特拉肯",
@@ -423,6 +452,35 @@
    "rank": 10,
    "lng": 8.0864,
    "lat": 46.7494
+  },
+  {
+   "n": "吉斯巴赫瀑布",
+   "d": "落入布里恩茨湖的階梯瀑布。",
+   "town": "瑞士/因特拉肯",
+   "rank": 11,
+   "lng": 8.0238,
+   "lat": 46.7336,
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/20080512Y078r_Giessbachfaelle.jpg/500px-20080512Y078r_Giessbachfaelle.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+   "n": "徐尼格觀景台",
+   "d": "百年齒軌火車與高山花園。",
+   "town": "瑞士/因特拉肯",
+   "rank": 12,
+   "lng": 7.9069,
+   "lat": 46.6561,
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Schynige_Platte.jpg/500px-Schynige_Platte.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+   "n": "尼森山",
+   "d": "金字塔形的圖恩湖觀景山。",
+   "town": "瑞士/因特拉肯",
+   "rank": 13,
+   "lng": 7.6525,
+   "lat": 46.6461,
+   "wiki": "尼森峰",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Niesen2.jpg/500px-Niesen2.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "尼森峰（德語：Niesen）是瑞士伯恩邦的山峰，位於該國南部，屬於伯恩山的一部分，處於伯恩高地，海拔高度2,362米。"
   },
   {
    "n": "艾格峰",
@@ -544,6 +602,15 @@
    "x": "文根（德語：Wengen，發音：[ˈvɛŋən] ；又譯「翁根」）是瑞士中部伯恩邦因特拉肯縣勞特布倫嫩鎮的一個山村，屬於少女峰地區，海拔1,274米（4,180英尺）。常年居民約1,300人，夏季居民5,000人，冬季居民10,000人。"
   },
   {
+   "n": "金默瓦德",
+   "d": "沒有汽車的懸崖小村。",
+   "town": "瑞士/勞特布龍嫩",
+   "rank": 5,
+   "lng": 7.8936,
+   "lat": 46.5469,
+   "img": "https://upload.wikimedia.org/wikipedia/en/2/20/Gimmelwald.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  {
    "n": "馬特洪峰",
    "d": "瑞士的象徵。",
    "town": "瑞士/策馬特",
@@ -610,6 +677,15 @@
    "rank": 6,
    "lng": 7.7461,
    "lat": 46.0197
+  },
+  {
+   "n": "查爾斯庫恩吊橋",
+   "d": "近五百公尺長的高山吊橋。",
+   "town": "瑞士/策馬特",
+   "rank": 7,
+   "lng": 7.8021,
+   "lat": 46.1012,
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/H%C3%A4ngebr%C3%BCcke_Randa.jpg/500px-H%C3%A4ngebr%C3%BCcke_Randa.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
    "n": "伯恩舊城",
@@ -917,6 +993,17 @@
    "lat": 46.4756
   },
   {
+   "n": "沃韋",
+   "d": "湖中大叉子與食品博物館。",
+   "town": "瑞士/蒙特勒",
+   "rank": 5,
+   "lng": 6.85,
+   "lat": 46.4667,
+   "wiki": "沃韦",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/1/13/Picswiss_VD-43-16.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "x": "沃韋（法語：Vevey，法語發音：[vəvɛ] ）是瑞士沃邦的城市，位於萊芒湖東北岸，西距洛桑不遠。最早曾是羅馬帝國的居民點，後來發展成貿易中心。雀巢公司的總部設在這里。沃韋景色優美，吸引許多名人在此居住。截至2010年底，總人口為018394 !18,394。"
+  },
+  {
    "n": "巴塞爾大教堂",
    "d": "紅色砂岩的教堂。",
    "town": "瑞士/巴塞爾",
@@ -981,6 +1068,17 @@
    "wiki": "維特拉設計博物館",
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Vitra_Design_Museum%2C_front_view.jpg/500px-Vitra_Design_Museum%2C_front_view.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "x": "維特拉設計博物館（德語：Vitra Design Museum），或譯威察設計博物館，是一座私人博物館，位於德國萊茵河畔魏爾。弗蘭克·蓋里設計。 維特拉（Vitra）首席執行官Rolf Fehlbaum於1989年成立維特拉設計博物館，作為獨立的私人基金會。維特拉公司提供財政補貼。"
+  },
+  {
+   "n": "奧古斯塔勞里卡",
+   "d": "瑞士最重要的古羅馬遺址。",
+   "town": "瑞士/巴塞爾",
+   "rank": 6,
+   "lng": 7.7214,
+   "lat": 47.5339,
+   "wiki": "奧古斯塔-勞里卡",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Theater_Kaiseraugst.jpg/500px-Theater_Kaiseraugst.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "奧古斯塔-勞里卡（拉丁語：Augusta Raurica，亦作Colonia Augusta Rauricorum），是一個古羅馬遺蹟，位於瑞士的萊茵河南岸的奧格斯特和凱撒奧格斯特，距離巴塞爾20公里。它是萊茵河畔迄今爲止爲人所知的最古老的古羅馬遺蹟。 奧古斯都·勞里卡殖民地是以凱爾特人的勞里克部落和羅馬帝國的皇帝奧古斯都命名的。"
   },
   {
    "n": "聖加侖修道院",
@@ -1056,6 +1154,28 @@
    "lat": 46.4333
   },
   {
+   "n": "莫特拉奇冰川",
+   "d": "沿著退縮標記走到冰川前。",
+   "town": "瑞士/聖莫里茲",
+   "rank": 5,
+   "lng": 9.9317,
+   "lat": 46.4094,
+   "wiki": "莫特拉奇冰川",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Morteratsch-_und_Persgletscher.jpg/500px-Morteratsch-_und_Persgletscher.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "莫特拉奇冰川（羅曼什語：Vadret da Morteratsch；德語：Morteratschgletscher）是瑞士貝爾尼納山脈中面積最大的冰川。截至1973年，莫特拉奇冰川的冰面面積約為16平方公里。在春季，冰川上會出現一條10公里長的滑雪雪道，有滑雪愛好者會在此滑雪。"
+  },
+  {
+   "n": "瑞士國家公園",
+   "d": "阿爾卑斯最古老的國家公園。",
+   "town": "瑞士/聖莫里茲",
+   "rank": 6,
+   "lng": 10.2,
+   "lat": 46.6667,
+   "wiki": "瑞士国家公园",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Swiss_National_Park_002.JPG/500px-Swiss_National_Park_002.JPG?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "瑞士國家公園（德語：Schweizerischer Nationalpark；法語：Parc National Suisse；義大利語：Parco Nazionale Svizzero；羅曼什語：Parc Naziunal Svizzer），位於瑞士東部格勞賓登邦西雷蒂亞山脈，成立於1914年8月1日。"
+  },
+  {
    "n": "盧加諾湖",
    "d": "瑞士義語區的湖泊。",
    "town": "瑞士/盧加諾",
@@ -1109,6 +1229,16 @@
    "wiki": "洛迦诺",
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Locarno_porto_-_panoramio.jpg/500px-Locarno_porto_-_panoramio.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "x": "洛迦諾（義大利語：Locarno，義大利語發音：[loˈkarno]，德語發音：[loˈkaʁno] ；提契諾方言：Locarno，發音：[loˈkɑːrno]）是瑞士提契諾邦的一個市鎮，位於馬焦雷湖北邊湖畔，而洛迦諾東北方連接阿爾卑斯山脈的南方山腳。"
+  },
+  {
+   "n": "傑內羅索山",
+   "d": "搭齒軌火車俯瞰湖區，有博塔的石之花。",
+   "town": "瑞士/盧加諾",
+   "rank": 5,
+   "lng": 9.02,
+   "lat": 45.9312,
+   "wiki": "格訥羅索山",
+   "x": "格訥羅索山（義大利語：Monte Generoso），是南歐的山峰，位於義大利和瑞士接壤的邊境，屬於勒蓬廷山的一部分，處於盧加諾湖和科莫湖之間，海拔高度1,701米。"
   },
   {
    "n": "格呂耶爾城堡",
@@ -1177,6 +1307,17 @@
    "wiki": "森蒂斯峰",
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/S%C3%A4ntisLuftbild.JPG/500px-S%C3%A4ntisLuftbild.JPG?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "x": "森蒂斯峰（德語：Säntis）一譯聖提斯峰，位於瑞士東北部，海拔2502米，為瑞士東部最高的山峰。頂峰建有觀景台、餐廳以及傳送電視廣播信號的傳輸塔。乘坐索道可以到達頂峰。"
+  },
+  {
+   "n": "塞阿爾卑湖",
+   "d": "森蒂斯山腳的倒影湖。",
+   "town": "瑞士/阿彭策爾",
+   "rank": 3,
+   "lng": 9.4,
+   "lat": 47.2689,
+   "wiki": "塞阿爾普湖",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Seealpsee_from_above.jpg/500px-Seealpsee_from_above.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "塞阿爾普湖（Seealpsee），是瑞士的湖泊，位於該國東北部，由內阿彭策爾州負責管轄，處於阿爾卑斯坦山脈，面積0.01平方公里，海拔高度1,143米，最大水深15米。"
   },
   {
    "n": "萊茵河畔施泰因",
@@ -1256,6 +1397,28 @@
    "x": "拉紹德封（法語：La Chaux-de-Fonds，法語發音：[la ʃo də fɔ̃]）是位於瑞士西北部諾夏特邦的一座城市，位於侏羅山區內，距法國邊境非常近。拉紹德封是瑞士法語區中的第三大城市。知名人物有路易斯·雪佛蘭。"
   },
   {
+   "n": "克魯德凡",
+   "d": "圓形劇場般的巨大岩壁。",
+   "town": "瑞士/納沙泰爾",
+   "rank": 2,
+   "lng": 6.7236,
+   "lat": 46.9325,
+   "wiki": "馬蹄谷",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/1/14/Creux_du_Van.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "x": "馬蹄谷（法語：Creux du Van），位於瑞士諾夏特邦，是一個闊1,400公尺（4,600英尺），深150公尺（490英尺），由冰川沖刷而成的天然岩石冰斗。"
+  },
+  {
+   "n": "穆爾滕",
+   "d": "可走上城牆的湖畔古城。",
+   "town": "瑞士/納沙泰爾",
+   "rank": 3,
+   "lng": 7.1167,
+   "lat": 46.9167,
+   "wiki": "穆爾滕",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Blick_von_der_Stadtmauer_auf_Murten_mit_Schloss_und_Murtensee_%282008%29.jpg/500px-Blick_von_der_Stadtmauer_auf_Murten_mit_Schloss_und_Murtensee_%282008%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "穆爾滕（德語：Murten [ˈmuːɐ̯tn̩] ；法語：Morat [mɔʁa]；法蘭克-普羅旺斯語：Morât [mɔˈʁa] ）是瑞士弗里堡邦的一個市鎮。該市鎮總面積為12.02平方千米，截至2018年12月31日總人口為8,278人。"
+  },
+  {
    "n": "弗里堡主教座堂",
    "d": "哥德式的聖尼各老主教座堂。",
    "town": "瑞士/弗里堡",
@@ -1265,6 +1428,229 @@
    "wiki": "圣尼各老主教座堂 (弗里堡)",
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Picswiss_FR-13-13.jpg/500px-Picswiss_FR-13-13.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "x": "聖尼各老主教座堂是一座哥德式教堂，位於瑞士弗里堡中世紀城市的中心，高出Sarine河50米的山岩上。"
+  },
+  {
+   "n": "厄希嫩湖",
+   "d": "高山環抱的世界遺產碧湖。",
+   "town": "瑞士/坎德施泰格",
+   "rank": 0,
+   "lng": 7.7269,
+   "lat": 46.4983,
+   "wiki": "厄希嫩湖",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Oeschinensee.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "x": "厄希嫩湖（德語：Oeschinensee）是瑞士的湖泊，位於該國西部伯恩州，長1.6公里、寬1公里，面積1.11平方公里，集水區面積22平方公里，海拔高度1,578米，平均水深34米，最大水深56米。"
+  },
+  {
+   "n": "藍湖",
+   "d": "清澈見底的鱒魚小湖。",
+   "town": "瑞士/坎德施泰格",
+   "rank": 1,
+   "lng": 7.6647,
+   "lat": 46.5325,
+   "wiki": "布勞湖",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Blausee_Lake_Boat_2015.jpg/500px-Blausee_Lake_Boat_2015.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "布勞湖（Blausee），是瑞士的湖泊，處於伯爾尼台地，面積0.6平方公里，海拔高度887米，最大水深12米，是旅遊業的熱門地點。"
+  },
+  {
+   "n": "賴興巴赫瀑布",
+   "d": "福爾摩斯與莫里亞蒂決鬥之地。",
+   "town": "瑞士/邁林根",
+   "rank": 0,
+   "lng": 8.1831,
+   "lat": 46.7136,
+   "wiki": "萊辛巴赫瀑布",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Schattenhalb_Reichenbachfall_7-05-2024_10-56-28.jpg/500px-Schattenhalb_Reichenbachfall_7-05-2024_10-56-28.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "萊辛巴赫瀑布（德語：Reichenbachfall），或意譯作萊辛河瀑布是一處位於瑞士伯爾尼高地地區的瀑布，其落差高達250公尺（820英尺）。在文學作品中，上萊辛巴赫大瀑布正是阿瑟·柯南·道爾爵士筆下的虛構人物夏洛克·福爾摩斯與其宿敵詹姆斯·莫里亞蒂教授在《最後一案》中展開最終對決的地點。"
+  },
+  {
+   "n": "阿勒河峽谷",
+   "d": "走在懸空步道的深窄峽谷。",
+   "town": "瑞士/邁林根",
+   "rank": 1,
+   "lng": 8.2136,
+   "lat": 46.7178,
+   "wiki": "阿勒河峽谷",
+   "x": "阿爾河峽谷（德語：Aareschlucht）是位於瑞士伯爾尼高原，由阿爾河雕琢而成的一個石灰岩峽谷。阿爾河峽谷是冰川作用的產物，現在是瑞士著名的觀光景點。",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Aareschlucht_159_7_8.jpg/500px-Aareschlucht_159_7_8.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+   "n": "冰川3000",
+   "d": "兩座山峰間的高空吊橋。",
+   "town": "瑞士/格施塔德",
+   "rank": 0,
+   "lng": 7.204,
+   "lat": 46.3259
+  },
+  {
+   "n": "韋爾扎斯卡谷",
+   "d": "翡翠溪水與雙拱石橋。",
+   "town": "瑞士/拉韋爾泰佐",
+   "rank": 0,
+   "lng": 8.8351,
+   "lat": 46.2582,
+   "wiki": "塞斯卡山谷",
+   "x": "塞斯卡山谷（Valle Verzasca）是瑞士提契諾州洛迦諾區的一個山谷。境內城鎮有梅爾戈斯恰、沃戈爾諾、科里波、拉韋爾泰佐、布廖內、傑拉、弗拉斯科和索諾尼奧。",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Valle_Verzasca_Gordola.JPG/500px-Valle_Verzasca_Gordola.JPG?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+   "n": "孔特拉水壩",
+   "d": "〇〇七《黃金眼》的高空彈跳點。",
+   "town": "瑞士/拉韋爾泰佐",
+   "rank": 1,
+   "lng": 8.8478,
+   "lat": 46.1967,
+   "wiki": "孔特拉坝",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/BarrageDeContra.JPG/500px-BarrageDeContra.JPG?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "孔特拉壩（義大利語：diga di Contra），又稱韋爾扎斯卡大壩（義大利語：diga della Verzasca）或洛迦諾大壩（英語：Locarno Dam）， 是位於瑞士提契諾州塞斯卡山谷韋爾扎斯卡河上的一座拱壩。受到該拱壩攔截的影響，馬焦雷湖上游2公里處形成了一個名為沃戈爾諾湖的湖泊。該拱壩於1961年至1965年間建造。"
+  },
+  {
+   "n": "布里薩戈群島",
+   "d": "湖中的亞熱帶植物園。",
+   "town": "瑞士/阿斯科納",
+   "rank": 0,
+   "lng": 8.735,
+   "lat": 46.1333,
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Isoledibrissago.jpg/500px-Isoledibrissago.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+   "n": "瓦萊爾聖殿",
+   "d": "山頂要塞教堂，有世界最古老可彈奏的管風琴之一。",
+   "town": "瑞士/錫永",
+   "rank": 0,
+   "lng": 7.3644,
+   "lat": 46.2339,
+   "wiki": "瓦莱里圣母圣殿",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Val%C3%A8re_et_Haut_de_Cry.jpg/500px-Val%C3%A8re_et_Haut_de_Cry.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "瓦萊里聖母聖殿（法語：Basilique de Valère），又名瓦萊里城堡（法語：Château de Valère），是一座設防的羅馬天主教宗座聖殿，位於瑞士瓦萊州錫永。位於陶魯比永城堡對面的山上。已入列瑞士國家和區域重要文化財產名錄。"
+  },
+  {
+   "n": "吉亞納達基金會",
+   "d": "名畫特展與雕塑公園。",
+   "town": "瑞士/馬蒂尼",
+   "rank": 0,
+   "lng": 7.071,
+   "lat": 46.095,
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Fondation_Gianadda.jpg/500px-Fondation_Gianadda.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+   "n": "大聖伯納山口",
+   "d": "聖伯納犬的故鄉修道院。",
+   "town": "瑞士/馬蒂尼",
+   "rank": 1,
+   "lng": 7.1706,
+   "lat": 45.8689,
+   "wiki": "大圣伯纳德山口",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Great_St_Bernard-700px.jpg/500px-Great_St_Bernard-700px.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "大聖伯納山口 （德語：Grosser Sankt Bernhard；法語：Col du Grand-Saint-Bernard；義大利語：Gran San Bernardo）是瑞士-義大利邊界上一座跨越西阿爾卑斯山的山口，海拔2469米。"
+  },
+  {
+   "n": "洛伊克巴德",
+   "d": "峭壁下的高山溫泉村。",
+   "town": "瑞士/洛伊克巴德",
+   "rank": 0,
+   "lng": 7.6333,
+   "lat": 46.3833,
+   "wiki": "洛伊克巴德",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Leukerbad_vom_Gemmipass.JPG/500px-Leukerbad_vom_Gemmipass.JPG?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "洛伊克巴德（德語：Leukerbad，法語：Loèche-les-Bains）是瑞士瓦萊邦洛伊克區的一個市鎮，該地擁有65處溫泉每日可湧出共計390萬升的溫泉水，是世界著名的溫泉度假勝地。"
+  },
+  {
+   "n": "考瑪湖",
+   "d": "森林裡的藍綠色湖泊。",
+   "town": "瑞士/弗利姆斯",
+   "rank": 0,
+   "lng": 9.2958,
+   "lat": 46.8203,
+   "wiki": "考馬湖",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Caumasee_Sommer08.jpg/500px-Caumasee_Sommer08.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "考馬湖（Caumasee），是瑞士的湖泊，位於該國東南部，由格勞賓登州負責管轄，長0.6公里、寬0.3公里，面積0.1平方公里，海拔高度997米，最大水深30米，湖岸線長度2公里。"
+  },
+  {
+   "n": "萊茵峽谷",
+   "d": "瑞士的大峽谷，可搭紅色火車穿越。",
+   "town": "瑞士/弗利姆斯",
+   "rank": 1,
+   "lng": 9.3149,
+   "lat": 46.8081,
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Il_Spir_panorama_20210614.jpg/500px-Il_Spir_panorama_20210614.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+   "n": "維亞馬拉峽谷",
+   "d": "三百公尺深的窄谷。",
+   "town": "瑞士/蒂西斯",
+   "rank": 0,
+   "lng": 9.4489,
+   "lat": 46.6629,
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Via_Mala.jpg/500px-Via_Mala.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+   "n": "瓦爾斯溫泉浴場",
+   "d": "彼得·祖姆托的石造建築名作。",
+   "town": "瑞士/瓦爾斯",
+   "rank": 0,
+   "lng": 9.181,
+   "lat": 46.622,
+   "wiki": "瓦尔斯温泉浴场",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Therme_Vals_facade%2C_Vals%2C_Graub%C3%BCnden%2C_Switzerland_-_20090809.jpg/500px-Therme_Vals_facade%2C_Vals%2C_Graub%C3%BCnden%2C_Switzerland_-_20090809.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "瓦爾斯溫泉浴場（德語：Therme Vals），也稱瓦爾斯溫泉建築，建於1994年至1996年，是位於瑞士東南部格勞賓登州小鎮瓦爾斯的溫泉酒店，是2009年普利茲克獎得主、瑞士建築師彼得·卒姆托的代表作。該建築在建成2年後，即被列為保護建築。"
+  },
+  {
+   "n": "米施泰爾聖約翰修道院",
+   "d": "保存加洛林王朝壁畫的世界遺產。",
+   "town": "瑞士/米施泰爾",
+   "rank": 0,
+   "lng": 10.4478,
+   "lat": 46.6292,
+   "wiki": "米施泰尔的本笃会圣约翰女修道院",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Kloster_Muestair.jpg/500px-Kloster_Muestair.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "米施泰爾的本篤會聖約翰女修道院（Benediktinerinnenkloster St. Johann）為瑞士的一處世界文化遺產，位於東部格勞賓登州的小村莊瓦爾米施泰爾。修道院建於780年查理曼時期，擁有保存完好的具有卡洛林藝術風格的壁畫和建築。1983年被列為世界遺產。"
+  },
+  {
+   "n": "海蒂村",
+   "d": "《海蒂》故事的舞台。",
+   "town": "瑞士/邁恩費爾德",
+   "rank": 0,
+   "lng": 9.5451,
+   "lat": 47.0132,
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Heididorf_Heidihaus.jpeg/500px-Heididorf_Heidihaus.jpeg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+   "n": "塔米納峽谷",
+   "d": "走進岩縫看溫泉源頭。",
+   "town": "瑞士/巴德拉加茲",
+   "rank": 0,
+   "lng": 9.4882,
+   "lat": 46.9725,
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Taminaschlucht.jpg/500px-Taminaschlucht.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+   "n": "魔鬼橋",
+   "d": "舍倫嫩峽谷上的傳奇石橋。",
+   "town": "瑞士/安德馬特",
+   "rank": 0,
+   "lng": 8.59,
+   "lat": 46.6475,
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/%28Barcelona%29_The_devil%27s_Bridge_and_Sch%C3%B6llen_Gorge_1802_-_William_Turner_-_Tate_Britain.jpg/500px-%28Barcelona%29_The_devil%27s_Bridge_and_Sch%C3%B6llen_Gorge_1802_-_William_Turner_-_Tate_Britain.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+   "n": "聖烏爾蘇斯主教座堂",
+   "d": "瑞士最美的巴洛克城市地標。",
+   "town": "瑞士/索洛圖恩",
+   "rank": 0,
+   "lng": 7.5394,
+   "lat": 47.2082,
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Solothurn_-_St._Ursen_von_Osten.jpg/500px-Solothurn_-_St._Ursen_von_Osten.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+   "n": "楚格",
+   "d": "湖畔老城與著名夕陽。",
+   "town": "瑞士/楚格",
+   "rank": 0,
+   "lng": 8.5169,
+   "lat": 47.1681,
+   "wiki": "楚格",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Zug_Zytturm_1.jpg/500px-Zug_Zytturm_1.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "x": "楚格（德語：Zug、法語：Zoug、義大利語：Zugo、新拉丁語：Tugium）是瑞士聯邦楚格邦的市鎮和首府，2018年12月31日人口數為30,535。有直通火車連接兩大城市蘇黎世及日內瓦。"
   }
  ],
  "foods": [
@@ -1387,6 +1773,36 @@
    "town": "瑞士/弗里堡",
    "lng": 7.10271,
    "lat": 46.67891
+  },
+  {
+   "n": "坎德施泰格藍湖鱒魚",
+   "town": "瑞士/坎德施泰格",
+   "lng": 7.67566,
+   "lat": 46.49759
+  },
+  {
+   "n": "邁林根蛋白霜",
+   "town": "瑞士/邁林根",
+   "lng": 8.18709,
+   "lat": 46.72855
+  },
+  {
+   "n": "石屋燉肉玉米粥",
+   "town": "瑞士/拉韋爾泰佐",
+   "lng": 8.88932,
+   "lat": 46.17857
+  },
+  {
+   "n": "瓦萊烤起司",
+   "town": "瑞士/錫永",
+   "lng": 7.35888,
+   "lat": 46.23117
+  },
+  {
+   "n": "楚格櫻桃蛋糕",
+   "town": "瑞士/楚格",
+   "lng": 8.55394,
+   "lat": 47.14861
   }
  ],
  "towns": {
@@ -1595,6 +2011,159 @@
     47.0068059,
     6.7418691,
     7.3802098
+   ]
+  },
+  "瑞士/坎德施泰格": {
+   "osm": "relation1682502",
+   "bb": [
+    46.4112172,
+    46.5201372,
+    7.5831966,
+    7.8434872
+   ]
+  },
+  "瑞士/邁林根": {
+   "osm": "relation1682552",
+   "bb": [
+    46.654897,
+    46.7703724,
+    8.0743133,
+    8.2224105
+   ]
+  },
+  "瑞士/格施塔德": {
+   "osm": "relation1682641",
+   "bb": [
+    46.416159,
+    46.5841108,
+    7.1925415,
+    7.3877196
+   ]
+  },
+  "瑞士/拉韋爾泰佐": {
+   "osm": "relation1684693",
+   "bb": [
+    46.174379,
+    46.1827889,
+    8.8791119,
+    8.8991442
+   ]
+  },
+  "瑞士/阿斯科納": {
+   "osm": "relation1684618",
+   "bb": [
+    46.1307742,
+    46.1661671,
+    8.6958974,
+    8.8020779
+   ]
+  },
+  "瑞士/錫永": {
+   "osm": "relation2757528",
+   "bb": [
+    46.1780448,
+    46.2558485,
+    7.3053488,
+    7.4252667
+   ]
+  },
+  "瑞士/馬蒂尼": {
+   "osm": "relation1685332",
+   "bb": [
+    46.0733883,
+    46.1406744,
+    7.0284491,
+    7.1572536
+   ]
+  },
+  "瑞士/洛伊克巴德": {
+   "osm": "relation1685329",
+   "bb": [
+    46.3515235,
+    46.4450853,
+    7.5286076,
+    7.7078437
+   ]
+  },
+  "瑞士/弗利姆斯": {
+   "osm": "relation1684080",
+   "bb": [
+    46.8061999,
+    46.916268,
+    9.2130403,
+    9.3415119
+   ]
+  },
+  "瑞士/蒂西斯": {
+   "osm": "relation1684187",
+   "bb": [
+    46.6483307,
+    46.7158672,
+    9.4089353,
+    9.5140121
+   ]
+  },
+  "瑞士/瓦爾斯": {
+   "osm": "relation1684202",
+   "bb": [
+    46.4939473,
+    46.6821237,
+    9.0166383,
+    9.2434163
+   ]
+  },
+  "瑞士/米施泰爾": {
+   "osm": "relation1684200",
+   "bb": [
+    46.5306824,
+    46.6905592,
+    10.2382873,
+    10.4921713
+   ]
+  },
+  "瑞士/邁恩費爾德": {
+   "osm": "relation1684110",
+   "bb": [
+    46.9686947,
+    47.0651462,
+    9.510222,
+    9.6365491
+   ]
+  },
+  "瑞士/巴德拉加茲": {
+   "osm": "relation1683862",
+   "bb": [
+    46.9605944,
+    47.033574,
+    9.3978053,
+    9.5455826
+   ]
+  },
+  "瑞士/安德馬特": {
+   "osm": "relation1683057",
+   "bb": [
+    46.5641279,
+    46.6770524,
+    8.5465475,
+    8.6819248
+   ]
+  },
+  "瑞士/索洛圖恩": {
+   "osm": "relation1701133",
+   "bb": [
+    47.0743437,
+    47.5027007,
+    7.3404169,
+    8.0313762
+   ]
+  },
+  "瑞士/楚格": {
+   "osm": "relation1686447",
+   "bb": [
+    47.0810303,
+    47.2483746,
+    8.3948456,
+    8.7011687
    ]
   }
  }
