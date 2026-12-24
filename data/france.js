@@ -25,8 +25,8 @@ window.CURATED_FR = {
   },
   '法國/馬賽': {
     q: 'Marseille',
-    spots: [['守護聖母聖殿', '山頂上的馬賽地標。'], ['馬賽舊港', '漁船與遊艇停泊的港灣。', '馬賽老港'], ['伊夫堡', '《基度山恩仇記》的舞台，位於外海小島。'], ['歐洲與地中海文明博物館', '海邊的鏤空外牆博物館。', '歐洲和地中海文明博物館', [43.2953, 5.3619]], ['馬賽主教座堂', '條紋外觀的新拜占庭式教堂。', '马赛主教座堂', [43.2997, 5.365]], ['卡蘭克國家公園', '白色石灰岩峽灣與碧藍海水。', '蔚藍海岸國家公園', [43.2167, 5.4667]], ['隆尚宮', '有噴泉水景的宮殿式建築。', '隆尚宫', [43.3043, 5.3945]], ['馬賽公寓', '柯比意設計的集合住宅。', '居住单元', [43.2613, 5.3963]], ['老救濟院', '巴洛克式的拱廊建築。', '老济贫院', [43.3003, 5.3678]]],
-    foods: [['馬賽魚湯', '多種魚類熬煮的番紅花湯。'], ['鷹嘴豆薯條', '馬賽的街頭小吃。'], ['茴香酒', '加水變乳白的開胃酒。'], ['船形餅乾', '橙花味的硬餅乾。']]
+    spots: [['守護聖母聖殿', '山頂上的馬賽地標。'], ['馬賽舊港', '漁船與遊艇停泊的港灣。', '馬賽老港'], ['伊夫堡', '《基度山恩仇記》的舞台，位於外海小島。'], ['歐洲與地中海文明博物館', '海邊的鏤空外牆博物館。', '歐洲和地中海文明博物館', [43.2953, 5.3619]], ['馬賽主教座堂', '條紋外觀的新拜占庭式教堂。', '马赛主教座堂', [43.2997, 5.365]], ['卡蘭克國家公園', '白色石灰岩峽灣與碧藍海水。', '蔚藍海岸國家公園', [43.2167, 5.4667]], ['隆尚宮', '有噴泉水景的宮殿式建築。', '隆尚宫', [43.3043, 5.3945]], ['馬賽公寓', '柯比意設計的集合住宅。', '居住单元', [43.2613, 5.3963]], ['老救濟院', '巴洛克式的拱廊建築。', '老济贫院', [43.3003, 5.3678]], ['帕尼耶區', '馬賽最老的街區，彩色窗板與坡道小巷。', '', [43.299, 5.369], 'https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Rue_Panier_Marseille.jpg/500px-Rue_Panier_Marseille.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail'], ['奧夫小漁港', '拱橋下的迷你漁港，傍晚最美。', '', [43.285, 5.3514], 'https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/MarseillesRade.jpg/500px-MarseillesRade.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail'], ['弗留利群島', '舊港搭船三十分鐘，白色岩岸與清澈海灣。', '弗里尤勒群岛', [43.275, 5.3]], ['科斯凱洞窟復原館', '重現海底入口的史前壁畫洞窟。', '', [43.2968, 5.3613], 'https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Logo_Cosquer_M%C3%A9diterran%C3%A9e.png/500px-Logo_Cosquer_M%C3%A9diterran%C3%A9e.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail'], ['聖維克多修道院', '五世紀創建、像堡壘的教堂，有地下墓室。', '', [43.2903, 5.3655], 'https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Marseille-Saint-Victor-bjs180810-01.jpg/500px-Marseille-Saint-Victor-bjs180810-01.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail'], ['朱利安廣場', '整區街頭塗鴉、小酒吧與獨立小店。', '', [43.2937, 5.3835], 'https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Marseille_-_Cours_Julien_%2816272528157%29.jpg/500px-Marseille_-_Cours_Julien_%2816272528157%29.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail']],
+    foods: [['馬賽魚湯', '多種魚類熬煮的番紅花湯。'], ['鷹嘴豆薯條', '馬賽的街頭小吃。'], ['茴香酒', '加水變乳白的開胃酒。'], ['船形餅乾', '橙花味的硬餅乾。'], ['馬賽披薩', '薄脆、放鯷魚與橄欖，披薩餐車是當地特色。'], ['羊蹄羊肚包', '番茄白酒燉的老派菜 pieds paquets，口味重。'], ['炸小墨魚', '大蒜香芹快炒或酥炸的 supions。'], ['海膽', '冬季限定，藍色海岸二月有海膽節。'], ['魯夫山羊凝乳', '新鮮羊乳酪 brousse du Rove，淋蜂蜜或橄欖油。'], ['蔬菜青醬湯', '夏天的普羅旺斯家常湯 soupe au pistou。']]
   },
   '法國/史特拉斯堡': {
     q: 'Strasbourg',
@@ -185,7 +185,7 @@ window.CURATED_FR = {
   },
   '法國/艾克斯': {
     q: 'Aix-en-Provence',
-    spots: [['米拉波大道', '梧桐成蔭的林蔭大道。', '米拉波大道', [43.5267, 5.4486]], ['塞尚畫室', '保留塞尚晚年的工作室。', '', [43.5263, 5.4454]]],
+    spots: [['米拉波大道', '梧桐成蔭的林蔭大道。', '米拉波大道', [43.5267, 5.4486]], ['塞尚畫室', '保留塞尚晚年的工作室。', '', [43.5263, 5.4454]], ['聖維克多山', '塞尚畫了幾十次的那座山，可健行。', '聖維克多山', [43.5392, 5.6453]], ['拉科斯特酒莊', '葡萄園裡散落安藤忠雄等人的建築與戶外藝術。', '', [43.6359, 5.4198], 'https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Ch%C3%A2teau_La_Coste_-_Pavillon_de_musique.jpg/500px-Ch%C3%A2teau_La_Coste_-_Pavillon_de_musique.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail']],
     foods: [['杏仁糖', '菱形的卡里頌杏仁糖。'], ['普羅旺斯橄欖醬', '酸豆橄欖醬。']]
   },
   '法國/比亞里茨': {
@@ -335,7 +335,7 @@ window.CURATED_FR = {
   },
   '法國/卡西斯': {
     q: 'Cassis, Bouches-du-Rhône',
-    spots: [['卡西斯', '通往卡蘭克峽灣的漁港。', '卡西 (罗讷河口省)', [43.2167, 5.5389]]],
+    spots: [['卡西斯', '通往卡蘭克峽灣的漁港。', '卡西 (罗讷河口省)', [43.2167, 5.5389]], ['恩沃峽灣', '卡蘭克中最美的一個，需健行或搭船。', '', [43.2025, 5.499], 'https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/En-Vau_calanque_1.jpg/500px-En-Vau_calanque_1.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail'], ['卡奈爾角', '稜線公路上的海岸大斷崖，看夕陽的好地方。', '', [43.1939, 5.5533]]],
     foods: [['卡西斯白酒', '搭配海鮮的產區白酒。']]
   },
   '法國/聖保羅德旺斯': {
@@ -541,6 +541,26 @@ window.CURATED_FR = {
   '法國/萊塞佩斯': {
     q: 'Les Epesses, Vendée',
     spots: [['狂人國', '以大型歷史實景秀聞名的主題樂園。', '', [46.8933, -0.9321], 'https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Le_Secret_de_la_Lance.jpg/500px-Le_Secret_de_la_Lance.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail']],
+    foods: []
+  },
+  '法國/拉西奧塔': {
+    q: 'La Ciotat, Bouches-du-Rhône',
+    spots: [['拉西奧塔', '盧米埃兄弟拍出早期電影的港口，有世界最老的電影院。', '拉西奥塔', [43.1769, 5.6086]]],
+    foods: []
+  },
+  '法國/馬蒂格': {
+    q: 'Martigues, Bouches-du-Rhône',
+    spots: [['馬蒂格', '運河與彩色小船，被稱作普羅旺斯的威尼斯。', '马蒂格', [43.4053, 5.0475]]],
+    foods: [['馬蒂格烏魚子', '鹽漬風乾的 poutargue，切薄片配橄欖油。']]
+  },
+  '法國/邦多勒': {
+    q: 'Bandol, Var',
+    spots: [['邦多勒', '普羅旺斯最好的紅酒產區與海濱小鎮。', '邦多勒', [43.1371, 5.7316]], ['濱海薩納里', '停滿傳統尖頭漁船的上相小漁港。', '滨海萨纳里', [43.118, 5.8014]]],
+    foods: [['邦多勒紅酒與粉紅酒', '慕維得爾葡萄釀造，粉紅酒常配馬賽魚湯。']]
+  },
+  '法國/耶爾': {
+    q: 'Hyères, Var',
+    spots: [['波克羅勒島', '沒有汽車、騎單車逛的海島，沙灘水色清澈。', '波克羅勒島', [43, 6.2167]]],
     foods: []
   }
 };
