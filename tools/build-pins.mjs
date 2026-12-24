@@ -83,12 +83,14 @@ console.log('處理：' + RUN_CC.join(' ') + (FRESH ? '（不使用快取）' : 
 const loadCache = (name) => {
   const f = path.join(root, 'tools', name);
   const data = existsSync(f) ? JSON.parse(readFileSync(f, 'utf8')) : {};
-  return { data, save: () => writeFileSync(f, JSON.stringify(data)) };
+  // 一筆一行：git 比對與備份時只會看到有變動的那幾行
+  return { data, save: () => writeFileSync(f, '{\n' + Object.entries(data).map(([k, v]) => JSON.stringify(k) + ':' + JSON.stringify(v)).join(',\n') + '\n}\n') };
 };
 
 // 對外請求：有快取就不連線；被限流（429／5xx）會等一下重試
 const apiCache = loadCache('api.cache.json');
 let apiDirty = 0;
+const NO_RAW = /action=wbgetentities|prop=coordinates/;
 const fetched = new Set();   // --fresh 時，這次已經重新查過的網址
 async function api(url) {
   if (apiCache.data[url] && !(FRESH && !fetched.has(url))) return apiCache.data[url];
@@ -99,7 +101,8 @@ async function api(url) {
     catch (e) { console.warn('連線失敗，10 秒後重試'); apiCache.save(); await sleep(10000); continue; }
     if (res.ok) {
       const j = await res.json();
-      apiCache.data[url] = j;
+      // Wikidata 與條目批次查詢的回應很大，而且結果會整理進 wiki.cache.json，這裡不留原始回應
+      if (!NO_RAW.test(url)) apiCache.data[url] = j;
       fetched.add(url);
       if (++apiDirty % 20 === 0) apiCache.save();
       // 維基：沒附聯絡方式的程式每分鐘限 10 次；Nominatim 每秒 1 次
@@ -326,14 +329,15 @@ for (const s of spots) {
   if (!s.coord) { report.dropped.push(s.key + ' ' + s.name); continue; }
   if (s.viaSearch) report.viaSearch.push(`${s.key} ${s.name} → ${s.page.title}`);
   if (s.viaOsm) report.viaOsm.push(`${s.key} ${s.name} → ${s.viaOsm}`);
-  const pin = { n: s.name, d: s.desc, town: s.key, rank: s.rank, lng: +s.coord[1].toFixed(5), lat: +s.coord[0].toFixed(5) };
+  // 說明文字不放進來：頁面從各國資料檔（data/<國家>.js）取，避免同一段字存兩份
+  const pin = { n: s.name, town: s.key, rank: s.rank, lng: +s.coord[1].toFixed(5), lat: +s.coord[0].toFixed(5) };
   if (s.page) {
     pin.wiki = s.page.title;
-    if (s.page.thumb) pin.img = s.page.thumb;
+    if (s.page.thumb) pin.img = s.page.thumb.replace(/\?utm_[^?]*$/, '');   // 去掉維基附的追蹤參數
     // 靠搜尋對到的條目主題可能和景點不完全相同，摘要就不放進卡片
     if (s.page.extract && !s.viaSearch) pin.x = s.page.extract;
   }
-  if (!pin.img && s.img) pin.img = s.img;
+  if (!pin.img && s.img) pin.img = s.img.replace(/\?utm_[^?]*$/, '');
   pins.push(pin);
 }
 
@@ -360,6 +364,9 @@ for (const [key, v] of Object.entries(CURATED)) {
 apiCache.save();
 
 // ---- 4) 各國詳細檔 data/pins/<cc>.js ----
+// 不縮排、一個圖釘一行：檔案小，git 比對時也只會看到有變動的那幾行
+const rows = (a) => '[\n' + a.map((x) => JSON.stringify(x)).join(',\n') + '\n]';
+const compact = (d) => '{\n"pins": ' + rows(d.pins) + ',\n"foods": ' + rows(d.foods) + ',\n"towns": ' + JSON.stringify(d.towns) + '\n}';
 mkdirSync(path.join(root, 'data/pins'), { recursive: true });
 for (const cc of RUN_CC) {
   const mine = (x) => CC[x.town] === cc;
@@ -371,7 +378,7 @@ for (const cc of RUN_CC) {
   };
   writeFileSync(path.join(root, 'data/pins', cc + '.js'),
     '/* 由 tools/build-pins.mjs 自動產生，請勿手動編輯；要增減圖釘請改 data/ 內各國資料檔後重跑腳本 */\n'
-    + '(window.TT_PINS = window.TT_PINS || {}).' + cc + ' = ' + JSON.stringify(data, null, 1) + ';\n', 'utf8');
+    + '(window.TT_PINS = window.TT_PINS || {}).' + cc + ' = ' + compact(data) + ';\n', 'utf8');
 }
 
 // ---- 5) 索引：讀回所有國家的詳細檔來組（沒重跑的國家沿用原本的檔） ----

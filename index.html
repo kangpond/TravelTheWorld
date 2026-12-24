@@ -264,7 +264,7 @@
 <div id="hint">拖曳旋轉地球，點一下國家即可放大；再點一次可往下到縣市、鄉鎮</div>
 
 <script src="https://unpkg.com/maplibre-gl@5/dist/maplibre-gl.js"></script>
-<script src="data/index.js?v=my15r0w1"></script>
+<script src="data/index.js?v=my169hxk"></script>
 <script>
 /* 資料分三層（都由 tools/build-pins.mjs 產生或讀取）：
    - data/index.js：總索引，開頁就載入，很小。只有「有哪些國家、各屬於哪一區、範圍與圖釘數」。
@@ -343,7 +343,12 @@ function ensureCountry(cc) {
     const all = Object.assign({}, ...Object.keys(window).filter((k) => k.startsWith('CURATED_')).map((k) => window[k]));
     for (const k of TOWN_KEYS) if (TOWNS[k].c === cc && all[k]) CURATED[k] = all[k];
     const d = (window.TT_PINS || {})[cc] || { pins: [] };
-    d.pins.forEach((p, j) => { const t = PINS[c.at + j]; if (t && t.n === p.n && t.town === p.town) Object.assign(t, p); });
+    // 說明文字存在各國資料檔裡（圖釘檔不重複存），依「城市＋景點名」補上
+    d.pins.forEach((p, j) => {
+      const t = PINS[c.at + j]; if (!t || t.n !== p.n || t.town !== p.town) return;
+      Object.assign(t, p);
+      if (!t.d) { const sp = ((all[p.town] || {}).spots || []).find((x) => x[0] === p.n); if (sp) t.d = sp[1]; }
+    });
   }).catch((e) => { delete countryLoads[cc]; throw e; }));
 }
 const ensureTown = (key) => (TOWNS[key] ? ensureCountry(TOWNS[key].c) : Promise.resolve());
